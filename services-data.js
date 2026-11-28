@@ -386,7 +386,7 @@
       ],
       planFor: [
         'Fixture count, transformer size, wire runs, controls, and access drive pricing.',
-        'Nighttime aiming matters; small adjustments can change the whole feel of the yard.',
+        'Nighttime aiming matters. Small adjustments can change the whole feel of the yard.',
         'Lighting should be serviceable later, not buried in a way that makes maintenance painful.'
       ],
       proofBlurbs: [
@@ -860,7 +860,7 @@
       ],
       planFor: [
         'Square footage, base depth, edge complexity, drainage, and turf product drive pricing.',
-        'Heat exposure matters; layout and product choice should match how the space is used.',
+        'Heat exposure matters. Layout and product choice should match how the space is used.',
         'Old grass, rock, concrete, or irrigation may need removal or adjustment first.'
       ],
       whatYouGet: [

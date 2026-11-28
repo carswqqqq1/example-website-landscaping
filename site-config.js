@@ -63,7 +63,7 @@
       zip: ''
     },
     businessHours: {
-      weekday: 'Mon–Fri: 8:00 AM – 4:00 PM',
+      weekday: 'Mon to Fri: 8:00 AM to 4:00 PM',
       saturday: 'Sat: By appointment',
       sunday: 'Sun: Closed'
     },
