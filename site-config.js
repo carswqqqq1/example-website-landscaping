@@ -68,7 +68,7 @@
       sunday: 'Sun: Closed'
     },
     footer: {
-      blurb: 'Premium landscape design and construction for Scottsdale, Paradise Valley, Phoenix, and nearby Valley communities.',
+      blurb: 'Landscape design and construction for Scottsdale, Paradise Valley, Phoenix, and nearby Valley communities.',
       note: 'Free on-site estimates across the Valley',
       reviewLabel: 'Read reviews',
       reviewUrl: reviewSourceUrl
@@ -127,7 +127,7 @@
     },
     aiReadability: {
       summary: 'Mesa Wren Landscape Co. is a Scottsdale-based residential landscaping and outdoor living company serving homeowners across Scottsdale, Paradise Valley, Phoenix, and nearby East Valley communities.',
-      homeownerFit: 'Best fit for homeowners who want design-build planning, premium hardscape and outdoor living upgrades, desert-climate durability, and a clear project review path.',
+      homeownerFit: 'Best fit for homeowners who want design-build planning, hardscape and outdoor living upgrades, desert-climate durability, and a clear project review path.',
       quotePath: '/free-consultation',
       consultationPath: '/free-consultation',
       localSearchIntents: [
@@ -183,7 +183,7 @@
         city: 'Scottsdale',
         nearbyAreas: 'North Scottsdale, DC Ranch, McCormick Ranch, and surrounding communities',
         trustBullets: [
-          'Scottsdale plans often center on full backyard transformations, pavers, fire features, and premium lighting.',
+          'Scottsdale plans often center on full backyard transformations, pavers, fire features, and lighting.',
           'Project planning usually needs HOA-aware finish coordination, clear phasing, and stronger shade strategy.',
           'Project reviews focus on layout flow, finish level, and the highest-value first phase before construction starts.'
         ]
@@ -212,7 +212,7 @@
         trustBullets: [
           'Arcadia work usually centers on modernizing older yards without losing character or mature-tree value.',
           'Scope planning often combines shade, entertaining flow, irrigation cleanup, and architectural hardscape detailing.',
-          'The goal is a cleaner design direction before money gets spent on disconnected upgrades.'
+          'The goal is a clearer design direction before money gets spent on disconnected upgrades.'
         ]
       },
       '/mesa-landscaping': {
@@ -228,7 +228,7 @@
         city: 'Chandler',
         nearbyAreas: 'Ocotillo, South Chandler, and nearby East Valley communities',
         trustBullets: [
-          'Chandler projects usually focus on outdoor kitchens, patio upgrades, and cleaner entertaining zones.',
+          'Chandler projects usually focus on outdoor kitchens, patio upgrades, and simpler entertaining zones.',
           'A strong first plan avoids mismatched appliance, patio, and shade decisions later in the build.',
           'We use project reviews to map how the yard is used today and what should be phased first.'
         ]
@@ -316,7 +316,7 @@
       '/mesa-landscaping': {
         eyebrow: 'Mesa Quote Fit',
         title: 'Start With the Practical Upgrade That Changes Daily Use',
-        intro: 'Mesa projects often convert from scattered maintenance problems into cleaner family-use spaces. The quote should identify the most useful first phase before chasing every cosmetic idea.',
+        intro: 'Mesa projects often convert from scattered maintenance problems into simpler family-use spaces. The quote should identify the most useful first phase before chasing every cosmetic idea.',
         bullets: [
           'You want lower maintenance without making the yard feel empty.',
           'Turf, pavers, irrigation, or lighting all touch the same area.',
@@ -403,7 +403,7 @@
         intro: 'This comparison should lead to a better quote conversation: not just pavers versus concrete, but how each option handles cracking, repair, drainage, heat, and the finish level of the yard.',
         bullets: [
           'You are replacing or expanding a patio, walkway, driveway edge, or gathering area.',
-          'You care about repair flexibility, premium finish, or long-term appearance.',
+          'You care about repair flexibility, finish quality, or long-term appearance.',
           'You need to understand whether concrete savings are worth the visual and repair tradeoffs.'
         ],
         questions: [
@@ -423,7 +423,7 @@
         title: 'Make the Turf Quote About Prep, Drainage, and Real Use',
         intro: 'Artificial turf pricing depends on more than square footage. A useful quote should account for base prep, edges, drainage, heat exposure, pets, play, and how turf meets hardscape.',
         bullets: [
-          'You want a cleaner lawn look without constant watering or patch repair.',
+          'You want a tidier lawn look without constant watering or patch repair.',
           'The area needs to work for pets, kids, curb appeal, or a small putting/play zone.',
           'You care about installation quality instead of just the cheapest turf roll.'
         ],

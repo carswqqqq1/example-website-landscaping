@@ -702,7 +702,7 @@
     '/mesa-landscaping': {
       eyebrow: 'Mesa Quote Fit',
       title: 'Start With the Practical Upgrade That Changes Daily Use',
-      intro: 'Mesa projects often convert from scattered maintenance problems into cleaner family-use spaces. The quote should identify the most useful first phase before chasing every cosmetic idea.',
+      intro: 'Mesa projects often convert from scattered maintenance problems into simpler family-use spaces. The quote should identify the most useful first phase before chasing every cosmetic idea.',
       bullets: ['You want lower maintenance without making the yard feel empty.', 'Turf, pavers, irrigation, or lighting all touch the same area.', 'You need a budget-conscious first phase that still supports a long-term plan.'],
       questions: ['Which areas get used by kids, pets, guests, or no one at all.', 'Current irrigation, drainage, grass, rock, or concrete problems.', 'The rough budget range you are comfortable exploring first.'],
       nextSteps: ['Whether turf, pavers, irrigation, or planting should lead the scope.', 'Which items are must-fix function problems versus later visual upgrades.', 'How to phase work without rebuilding the same area twice.'],
@@ -739,7 +739,7 @@
       eyebrow: 'Material Quote Fit',
       title: 'Choose the Surface After You Understand the Tradeoffs',
       intro: 'This comparison should lead to a better quote conversation: not just pavers versus concrete, but how each option handles cracking, repair, drainage, heat, and finish level.',
-      bullets: ['You are replacing or expanding a patio, walkway, driveway edge, or gathering area.', 'You care about repair flexibility, premium finish, or long-term appearance.', 'You need to understand whether concrete savings are worth the visual and repair tradeoffs.'],
+      bullets: ['You are replacing or expanding a patio, walkway, driveway edge, or gathering area.', 'You care about repair flexibility, finish quality, or long-term appearance.', 'You need to understand whether concrete savings are worth the visual and repair tradeoffs.'],
       questions: ['Photos of the existing surface, edges, cracks, grade, and nearby walls or steps.', 'Approximate square footage and how the area will be used.', 'Whether the surface needs to tie into fire, seating, lighting, kitchen, or planting zones.'],
       nextSteps: ['A recommendation based on use, finish expectations, and repair tolerance.', 'Which prep items matter before any square-foot price is meaningful.', 'Whether the patio should be quoted alone or with surrounding outdoor-living features.'],
       ctaHref: '/free-consultation?service=hardscaping&source=conversion_guide&autostart=1'
@@ -748,7 +748,7 @@
       eyebrow: 'Turf Quote Fit',
       title: 'Make the Turf Quote About Prep, Drainage, and Real Use',
       intro: 'Artificial turf pricing depends on more than square footage. A useful quote should account for base prep, edges, drainage, heat exposure, pets, play, and how turf meets hardscape.',
-      bullets: ['You want a cleaner lawn look without constant watering or patch repair.', 'The area needs to work for pets, kids, curb appeal, or a small putting/play zone.', 'You care about installation quality instead of just the cheapest turf roll.'],
+      bullets: ['You want a tidier lawn look without constant watering or patch repair.', 'The area needs to work for pets, kids, curb appeal, or a small putting/play zone.', 'You care about installation quality instead of just the cheapest turf roll.'],
       questions: ['Approximate turf area and whether old grass, rock, concrete, or irrigation must be removed.', 'How the turf will be used: pets, kids, front-yard curb appeal, putting, or low-maintenance green.', 'Photos showing edges, slopes, drainage, and adjacent pavers or planting.'],
       nextSteps: ['A range based on prep, product, drainage, and edge complexity.', 'Whether heat exposure or pet use changes the turf recommendation.', 'How turf should connect to pavers, rock, lighting, or planting beds.'],
       ctaHref: '/free-consultation?city=Peoria&service=artificial-turf&source=conversion_guide&autostart=1'
@@ -1013,7 +1013,7 @@
     var reviewUrl = String(footerConfig.reviewUrl || REVIEW_SOURCE_URL || '').trim();
     var blurb = String(
       footerConfig.blurb ||
-        'Premium landscape design and construction for Scottsdale, Paradise Valley, Phoenix, and nearby Valley communities.'
+        'Landscape design and construction for Scottsdale, Paradise Valley, Phoenix, and nearby Valley communities.'
     ).trim();
     var note = String(footerConfig.note || 'Free on-site estimates across the Valley').trim();
     var reviewSummary = getReviewPresentationCopy(REVIEW_STATE).summary;
@@ -1356,10 +1356,12 @@
       var rating = Number(review.rating || 0);
       var hasWrittenText = String(review.text || review.originalText || '').trim();
       return rating === 5 && hasWrittenText;
-    }).slice(0, 6);
+    }).slice(0, isDemoMode() ? 3 : 6);
 
     function createReviewCard(review, index) {
       var sourceUrl = String(review.sourceUrl || review.googleMapsUri || review.reviewUri || '').trim();
+      // Sample reviews carry no stars or initials, so they do not read as scraped ratings.
+      var isSampleCard = isDemoMode() && !sourceUrl;
       var article = document.createElement('article');
       article.className = 'review-card reveal is-visible';
       if (review.ratingOnly) article.className += ' review-card--rating-only';
@@ -1404,7 +1406,7 @@
       who.className = 'review-card__who';
       who.appendChild(author);
       who.appendChild(location);
-      meta.appendChild(avatar);
+      if (!isSampleCard) meta.appendChild(avatar);
       meta.appendChild(who);
       if (isDemoMode() && !sourceUrl) {
         article.className += ' review-card--sample';
@@ -1424,7 +1426,7 @@
         meta.appendChild(sourceLink);
       }
 
-      article.appendChild(stars);
+      if (!isSampleCard) article.appendChild(stars);
       article.appendChild(text);
 
       if (isReviewsPage && !review.ratingOnly && reviewText.length > 420) {
@@ -1677,13 +1679,14 @@
     var reviewCopy = getReviewPresentationCopy(REVIEW_STATE);
     proofBlock.innerHTML = '' +
       '<div class="local-proof__intro">' +
-      '  <p class="eyebrow">Local Proof</p>' +
-      '  <h3>Why ' + locationData.city + ' homeowners use Mesa Wren</h3>' +
+      '  <h3>What to expect in ' + locationData.city + '</h3>' +
       '  <p>Local Arizona landscape contractor support, clear pricing, and a quote-first process for ' + locationData.nearbyAreas + '.</p>' +
       '</div>' +
       '<div class="local-proof__grid">' +
       '  <article class="local-proof__card local-proof__card--review">' +
-      '    <p class="local-proof__label"><span data-review-state-label>' + (REVIEW_STATE.live ? '' : 'Cached snapshot: ') + '</span><span data-review-rating>' + REVIEW_STATE.rating + '</span>-star <span data-review-source>' + REVIEW_STATE.source + '</span> rating across <span data-review-count>' + REVIEW_STATE.count + '</span> reviews</p>' +
+      (/sample/i.test(REVIEW_STATE.source)
+        ? '    <p class="local-proof__label">Sample reviews</p>'
+        : '    <p class="local-proof__label"><span data-review-state-label>' + (REVIEW_STATE.live ? '' : 'Cached snapshot: ') + '</span><span data-review-rating>' + REVIEW_STATE.rating + '</span>-star <span data-review-source>' + REVIEW_STATE.source + '</span> rating across <span data-review-count>' + REVIEW_STATE.count + '</span> reviews</p>') +
       '    <p class="reviews__proof" data-review-copy-row' + (reviewCopy.badge ? '' : ' hidden') + '><span data-review-live-badge>' + reviewCopy.badge + '</span></p>' +
       '    <blockquote>Read homeowner testimonials, then request a quote for maintenance, a one-time job, or a full project.</blockquote>' +
       '    <p class="local-proof__meta"><a href="' + REVIEW_STATE.sourceUrl + '" target="_blank" rel="noopener noreferrer" data-review-feed-link>Read testimonials</a></p>' +
@@ -1727,7 +1730,6 @@
     section.innerHTML = '' +
       '<div class="container">' +
       '  <header class="page-section__header reveal reveal--left">' +
-      '    <p class="eyebrow">' + (guide.eyebrow || 'Quote Fit') + '</p>' +
       '    <h2 class="section-title">' + (guide.title || 'Know If This Is the Right Next Step') + '</h2>' +
       '    <p>' + (guide.intro || 'Use these notes to decide whether to request a quote now or keep planning first.') + '</p>' +
       '  </header>' +
@@ -3138,7 +3140,6 @@
       '<aside class="consult-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="consult-drawer-title">' +
       '  <button type="button" class="consult-drawer__close" id="consult-drawer-close" aria-label="Close consultation drawer">&#x2715;</button>' +
       '  <div class="consult-drawer__content">' +
-      '    <span class="consult-drawer__eyebrow">Fastest Way to Start</span>' +
       '    <h2 class="consult-drawer__title" id="consult-drawer-title">' + OFFER_FORM_TITLE + '</h2>' +
       '    <p class="consult-drawer__sub" id="consult-drawer-sub">Share the basics only. We use this to understand your yard before calling. No spam, no obligation.</p>' +
       '    <ul class="consult-drawer__proof">' +
