@@ -138,7 +138,7 @@
 
   function fillSampleDetails(form) {
     if (!form) return;
-    if (form.querySelector('input[name="service_type"]')) setFormServiceType(form, 'project');
+    if (form.querySelector('input[name="service_type"]') && !getFormServiceType(form)) setFormServiceType(form, 'project');
     var named = {
       full_name: 'Sample Homeowner',
       phone: '(480) 555-0100',
@@ -401,7 +401,7 @@
       '      <option value="Flexible">Flexible</option>' +
       '    </select>' +
       '  </div>' +
-      '  <p class="service-type-note">Have photos? Reply to your confirmation email with them and we will look before we call.</p>' +
+      '  <p class="service-type-note">Have yard photos? Keep them handy and we can look at them when we reply.</p>' +
       '</div>';
   }
 
@@ -3146,10 +3146,10 @@
       '      <li>Starter phases and full transformations are both welcome when the scope is prioritized.</li>' +
       '      <li>We use your phone only to clarify this request. Prefer text? Choose text below.</li>' +
       '    </ul>' +
-      '    <div class="consult-drawer__trust-row" aria-label="Project review trust signals">' +
-      '      <span>Same-day callback</span>' +
-      '      <span>Written scope review</span>' +
-      '      <span>1-business-day follow-up</span>' +
+      '    <div class="consult-drawer__trust-row" aria-label="Our service promise">' +
+      '      <span>Free on-site estimates</span>' +
+      '      <span>Written scope before work starts</span>' +
+      '      <span>Reply within one business day</span>' +
       '    </div>' +
       '    <div class="consult-drawer__context" id="consult-drawer-context">' +
       '      <strong id="consult-drawer-context-label">Request Context</strong>' +
@@ -3183,110 +3183,154 @@
       '      <input type="hidden" name="form_started_at" id="consult-form-started-at" value="" />' +
       '      <input type="hidden" name="js_check" id="consult-js-check" value="0" />' +
       '      <input type="hidden" name="consent_required" value="1" />' +
-      '      <div class="form-field">' +
-      '        <label for="consult-full-name">Name <span class="field-required">Required</span></label>' +
-      '        <input type="text" id="consult-full-name" name="full_name" placeholder="Your full name" autocomplete="name" required />' +
+      '      <div class="consult-steps" data-consult-progress>' +
+      '        <ol class="consult-steps__track" aria-hidden="true">' +
+      '          <li class="consult-steps__dot is-current" data-consult-dot="1"><span>1</span>Service</li>' +
+      '          <li class="consult-steps__dot" data-consult-dot="2"><span>2</span>Yard and timing</li>' +
+      '          <li class="consult-steps__dot" data-consult-dot="3"><span>3</span>Photos and contact</li>' +
+      '        </ol>' +
+      '        <p class="consult-steps__status" id="consult-step-status" aria-live="polite">Step 1 of 3</p>' +
       '      </div>' +
-      '      <div class="consult-drawer__grid">' +
-      '        <div class="form-field">' +
-      '          <label for="consult-phone">Phone Number <span class="field-required">Required</span></label>' +
-      '          <input type="tel" id="consult-phone" name="phone" placeholder="(480) 555-0000" autocomplete="tel" inputmode="tel" required />' +
-      '        </div>' +
-      '        <div class="form-field">' +
-      '          <label for="consult-city">City <span class="field-required">Required</span></label>' +
-      '          <input type="text" id="consult-city" name="city" placeholder="' + SITE_CITY + '" autocomplete="address-level2" required />' +
-      '        </div>' +
-      '      </div>' +
-      '      <div class="consult-drawer__grid">' +
-      '        <div class="form-field">' +
-      '          <label for="consult-email">Email <span class="field-optional">Optional</span></label>' +
-      '          <input type="email" id="consult-email" name="email_visible" placeholder="you@example.com" autocomplete="email" inputmode="email" />' +
-      '        </div>' +
+      '      <div class="consult-step" data-consult-step="1" role="group" aria-labelledby="consult-step-1-title">' +
+      '        <h3 class="consult-step__title" id="consult-step-1-title" tabindex="-1">Start with the service</h3>' +
+      '        <p class="consult-step__demo" data-consult-demo-note hidden>Demo form. Nothing is sent.</p>' +
+      '        <div data-consult-chooser-anchor></div>' +
       '        <div class="form-field" data-service-type-only="project">' +
       '          <label for="consult-service">Project Type <span class="field-required">Required</span></label>' +
       '          <select id="consult-service" name="service" data-service-select required></select>' +
       '        </div>' +
-      '      </div>' +
-      '      <p class="consult-drawer__talk-note">Prefer to talk it through? Call ' + SITE_PHONE_DISPLAY + ', or choose text below and send only the basics.</p>' +
-      '      <details class="consult-drawer__details" data-service-type-only="project">' +
-      '        <summary>Add optional details</summary>' +
-      '      <div class="consult-drawer__grid">' +
-      '        <div class="form-field">' +
-      '          <label for="consult-project-goal">Project Goal <span class="field-optional">Optional</span></label>' +
-      '          <select id="consult-project-goal" name="project_goal">' +
-      '            <option value="">Select goal</option>' +
-      '            <option value="Focused first phase">Focused first phase</option>' +
-      '            <option value="Whole-yard design-build">Whole-yard design-build</option>' +
-      '            <option value="Private estate project review">Private estate project review</option>' +
-      '            <option value="Fix layout, drainage, or usability">Fix layout, drainage, or usability</option>' +
-      '            <option value="Not sure yet">Not sure yet</option>' +
-      '          </select>' +
-      '        </div>' +
-      '        <div class="form-field">' +
-      '          <label for="consult-priority-zone">Top Priority Zone <span class="field-optional">Optional</span></label>' +
-      '          <select id="consult-priority-zone" name="priority_zone">' +
-      '            <option value="">Select priority zone</option>' +
-      '            <option value="Front yard curb appeal">Front yard curb appeal</option>' +
-      '            <option value="Backyard entertaining">Backyard entertaining</option>' +
-      '            <option value="Patio or pavers">Patio or pavers</option>' +
-      '            <option value="Turf or play zone">Turf or play zone</option>' +
-      '            <option value="Pool-adjacent living">Pool-adjacent living</option>' +
-      '            <option value="Irrigation, drainage, or lighting">Irrigation, drainage, or lighting</option>' +
-      '          </select>' +
+      '        <div class="consult-step__nav">' +
+      '          <button type="button" class="btn btn--submit consult-step__next" data-consult-next="1">Next</button>' +
       '        </div>' +
       '      </div>' +
-      '      <div class="consult-drawer__grid">' +
-      '        <div class="form-field">' +
-      '          <label for="consult-budget-range">Rough Budget <span class="field-optional">Optional</span></label>' +
-      '          <select id="consult-budget-range" name="budget_range">' +
-      '            <option value="">Select a planning range</option>' +
-      '            <option value="$10,000 - $25,000">$10,000 - $25,000</option>' +
-      '            <option value="$25,000 - $60,000">$25,000 - $60,000</option>' +
-      '            <option value="$60,000 - $150,000">$60,000 - $150,000</option>' +
-      '            <option value="$150,000+">$150,000+</option>' +
-      '            <option value="Not sure yet">Not sure yet</option>' +
-      '          </select>' +
+      '      <div class="consult-step" data-consult-step="2" role="group" aria-labelledby="consult-step-2-title" hidden>' +
+      '        <h3 class="consult-step__title" id="consult-step-2-title" tabindex="-1">Your yard and timing</h3>' +
+      '        <div data-consult-groups-anchor></div>' +
+      '        <div class="consult-step__project" data-service-type-only="project">' +
+      '          <div class="consult-drawer__grid">' +
+      '            <div class="form-field">' +
+      '              <label for="consult-project-yard-size">Yard Size <span class="field-optional">Optional</span></label>' +
+      '              <select id="consult-project-yard-size" name="yard_size">' +
+      '                <option value="">Select size</option>' +
+      '                <option value="Small">Small (townhome or small lot)</option>' +
+      '                <option value="Medium">Medium (typical single-family)</option>' +
+      '                <option value="Large">Large (half acre or more)</option>' +
+      '                <option value="Not sure">Not sure</option>' +
+      '              </select>' +
+      '            </div>' +
+      '            <div class="form-field">' +
+      '              <label for="consult-estimated-timeline">Estimated Timeline <span class="field-optional">Optional</span></label>' +
+      '              <select id="consult-estimated-timeline" name="estimated_timeline">' +
+      '                <option value="">Select a timeline</option>' +
+      '                <option value="3-6 months">3 to 6 months</option>' +
+      '                <option value="1-3 months">1 to 3 months</option>' +
+      '                <option value="Within 30 days">Within 30 days</option>' +
+      '                <option value="ASAP">ASAP</option>' +
+      '              </select>' +
+      '            </div>' +
+      '          </div>' +
+      '          <div class="consult-drawer__grid">' +
+      '            <div class="form-field">' +
+      '              <label for="consult-budget-range">Rough Budget <span class="field-optional">Optional</span></label>' +
+      '              <select id="consult-budget-range" name="budget_range">' +
+      '                <option value="">Select a planning range</option>' +
+      '                <option value="$10,000 - $25,000">$10,000 to $25,000</option>' +
+      '                <option value="$25,000 - $60,000">$25,000 to $60,000</option>' +
+      '                <option value="$60,000 - $150,000">$60,000 to $150,000</option>' +
+      '                <option value="$150,000+">$150,000+</option>' +
+      '                <option value="Not sure yet">Not sure yet</option>' +
+      '              </select>' +
+      '            </div>' +
+      '            <div class="form-field">' +
+      '              <label for="consult-project-goal">Project Goal <span class="field-optional">Optional</span></label>' +
+      '              <select id="consult-project-goal" name="project_goal">' +
+      '                <option value="">Select goal</option>' +
+      '                <option value="Focused first phase">Focused first phase</option>' +
+      '                <option value="Whole-yard design-build">Whole-yard design-build</option>' +
+      '                <option value="Private estate project review">Private estate project review</option>' +
+      '                <option value="Fix layout, drainage, or usability">Fix layout, drainage, or usability</option>' +
+      '                <option value="Not sure yet">Not sure yet</option>' +
+      '              </select>' +
+      '            </div>' +
+      '          </div>' +
+      '          <div class="form-field">' +
+      '            <label for="consult-priority-zone">Top Priority Zone <span class="field-optional">Optional</span></label>' +
+      '            <select id="consult-priority-zone" name="priority_zone">' +
+      '              <option value="">Select priority zone</option>' +
+      '              <option value="Front yard curb appeal">Front yard curb appeal</option>' +
+      '              <option value="Backyard entertaining">Backyard entertaining</option>' +
+      '              <option value="Patio or pavers">Patio or pavers</option>' +
+      '              <option value="Turf or play zone">Turf or play zone</option>' +
+      '              <option value="Pool-adjacent living">Pool-adjacent living</option>' +
+      '              <option value="Irrigation, drainage, or lighting">Irrigation, drainage, or lighting</option>' +
+      '            </select>' +
+      '          </div>' +
       '        </div>' +
-      '        <div class="form-field">' +
-      '          <label for="consult-estimated-timeline">Estimated Timeline <span class="field-optional">Optional</span></label>' +
-      '          <select id="consult-estimated-timeline" name="estimated_timeline">' +
-      '            <option value="">Select a timeline</option>' +
-      '            <option value="3-6 months">3-6 months</option>' +
-      '            <option value="1-3 months">1-3 months</option>' +
-      '            <option value="Within 30 days">Within 30 days</option>' +
-      '            <option value="ASAP">ASAP</option>' +
-      '          </select>' +
+      '        <div class="consult-step__nav">' +
+      '          <button type="button" class="btn btn--outline-dark consult-step__back" data-consult-back="2">Back</button>' +
+      '          <button type="button" class="btn btn--submit consult-step__next" data-consult-next="2">Next</button>' +
       '        </div>' +
       '      </div>' +
-      '      <div class="form-field">' +
-      '        <label for="consult-contact-method-choice">Preferred Contact Method <span class="field-optional">Optional</span></label>' +
-      '        <select id="consult-contact-method-choice" aria-describedby="consult-contact-help">' +
-      '          <option value="">No preference</option>' +
-      '          <option value="Phone call">Phone call</option>' +
-      '          <option value="Text message">Text message</option>' +
-      '          <option value="Email">Email</option>' +
-      '        </select>' +
-      '      </div>' +
-      '      <div class="form-field">' +
-      '        <label for="consult-message">Project Notes <span class="field-optional">Optional</span></label>' +
-      '        <textarea id="consult-message" name="message" rows="4" placeholder="Optional: share goals, HOA or access needs, phasing, style preferences, or the kind of yard you want to build."></textarea>' +
-      '      </div>' +
-      '      </details>' +
-      '      <label class="form-consent form-consent--drawer" for="consult-contact-consent">' +
-      '        <input type="checkbox" id="consult-contact-consent" name="contact_consent" value="yes" required />' +
-      '        <span>I agree to be contacted by Mesa Wren about this request by phone, text, or email. No spam, no resale. See our <a href="/privacy-policy">Privacy Policy</a>.</span>' +
-      '      </label>' +
-      '      <label class="form-consent form-consent--drawer form-consent--optin" for="consult-sheet-opt-in">' +
-      '        <input type="checkbox" id="consult-sheet-opt-in" name="sheet_opt_in" value="yes" />' +
-      '        <span>Optional: add me to the Mesa Wren customer list for seasonal yard tips and offers. Unsubscribe anytime.</span>' +
-      '      </label>' +
-      '      <div class="turnstile-field" data-turnstile-container></div>' +
-      '      <p class="turnstile-status" data-turnstile-status role="status" aria-live="polite"></p>' +
-      '      <div class="consult-drawer__actions">' +
-      '        <button type="submit" class="btn btn--submit" id="consult-submit">' + OFFER_SUBMIT_LABEL + '</button>' +
-      '        <p class="consult-drawer__budget-note" id="consult-budget-note">Weekly yard care, one-time jobs, and full design-build projects are all handled by the same local team.</p>' +
-      '        <p class="consult-drawer__note" id="consult-contact-help">Takes about 60 seconds. No obligation. Your phone is used only to follow up about this request, and we do not sell or share it.</p>' +
-      '        <p class="consult-drawer__error" id="consult-drawer-error" role="alert" aria-live="polite"></p>' +
+      '      <div class="consult-step" data-consult-step="3" role="group" aria-labelledby="consult-step-3-title" hidden>' +
+      '        <h3 class="consult-step__title" id="consult-step-3-title" tabindex="-1">Photos and contact details</h3>' +
+      '        <div class="form-field consult-photos" data-consult-photos hidden>' +
+      '          <label for="consult-photos">Yard Photos <span class="field-optional">Optional</span></label>' +
+      '          <input type="file" id="consult-photos" accept="image/*" multiple aria-describedby="consult-photos-help" />' +
+      '          <p class="consult-photos__help" id="consult-photos-help">Demo form. Photos stay on your device and are not uploaded.</p>' +
+      '          <ul class="consult-photos__list" data-consult-photo-list aria-live="polite"></ul>' +
+      '        </div>' +
+      '        <p class="service-type-note" data-consult-photo-tip data-service-type-only="maintenance project" hidden>Have yard photos? Keep them handy and we can look at them when we reply.</p>' +
+      '        <div class="form-field">' +
+      '          <label for="consult-full-name">Name <span class="field-required">Required</span></label>' +
+      '          <input type="text" id="consult-full-name" name="full_name" placeholder="Your full name" autocomplete="name" required />' +
+      '        </div>' +
+      '        <div class="consult-drawer__grid">' +
+      '          <div class="form-field">' +
+      '            <label for="consult-phone">Phone Number <span class="field-required">Required</span></label>' +
+      '            <input type="tel" id="consult-phone" name="phone" placeholder="(480) 555-0000" autocomplete="tel" inputmode="tel" required />' +
+      '          </div>' +
+      '          <div class="form-field">' +
+      '            <label for="consult-city">City <span class="field-required">Required</span></label>' +
+      '            <input type="text" id="consult-city" name="city" placeholder="' + SITE_CITY + '" autocomplete="address-level2" required />' +
+      '          </div>' +
+      '        </div>' +
+      '        <div class="consult-drawer__grid">' +
+      '          <div class="form-field">' +
+      '            <label for="consult-email">Email <span class="field-optional">Optional</span></label>' +
+      '            <input type="email" id="consult-email" name="email_visible" placeholder="you@example.com" autocomplete="email" inputmode="email" />' +
+      '          </div>' +
+      '          <div class="form-field">' +
+      '            <label for="consult-contact-method-choice">Preferred Contact <span class="field-optional">Optional</span></label>' +
+      '            <select id="consult-contact-method-choice" aria-describedby="consult-contact-help">' +
+      '              <option value="">No preference</option>' +
+      '              <option value="Phone call">Phone call</option>' +
+      '              <option value="Text message">Text message</option>' +
+      '              <option value="Email">Email</option>' +
+      '            </select>' +
+      '          </div>' +
+      '        </div>' +
+      '        <div class="form-field" data-service-type-only="project">' +
+      '          <label for="consult-message">Project Notes <span class="field-optional">Optional</span></label>' +
+      '          <textarea id="consult-message" name="message" rows="4" placeholder="Optional: share goals, HOA or access needs, phasing, style preferences, or the kind of yard you want to build."></textarea>' +
+      '        </div>' +
+      '        <p class="consult-drawer__talk-note">Prefer to talk it through? Call ' + SITE_PHONE_DISPLAY + ', or choose text above and send only the basics.</p>' +
+      '        <label class="form-consent form-consent--drawer" for="consult-contact-consent">' +
+      '          <input type="checkbox" id="consult-contact-consent" name="contact_consent" value="yes" required />' +
+      '          <span>I agree to be contacted by Mesa Wren about this request by phone, text, or email. No spam, no resale. See our <a href="/privacy-policy">Privacy Policy</a>.</span>' +
+      '        </label>' +
+      '        <label class="form-consent form-consent--drawer form-consent--optin" for="consult-sheet-opt-in">' +
+      '          <input type="checkbox" id="consult-sheet-opt-in" name="sheet_opt_in" value="yes" />' +
+      '          <span>Optional: add me to the Mesa Wren customer list for seasonal yard tips and offers. Unsubscribe anytime.</span>' +
+      '        </label>' +
+      '        <div class="turnstile-field" data-turnstile-container></div>' +
+      '        <p class="turnstile-status" data-turnstile-status role="status" aria-live="polite"></p>' +
+      '        <div class="consult-drawer__actions">' +
+      '          <button type="submit" class="btn btn--submit" id="consult-submit">' + OFFER_SUBMIT_LABEL + '</button>' +
+      '          <button type="button" class="btn btn--outline-dark consult-step__back" data-consult-back="3">Back</button>' +
+      '          <p class="consult-drawer__budget-note" id="consult-budget-note">Weekly yard care, one-time jobs, and full design-build projects are all handled by the same local team.</p>' +
+      '          <p class="consult-drawer__note" id="consult-contact-help">Takes about 60 seconds. No obligation. Your phone is used only to follow up about this request, and we do not sell or share it.</p>' +
+      '          <p class="consult-drawer__error" id="consult-drawer-error" role="alert" aria-live="polite"></p>' +
+      '        </div>' +
       '      </div>' +
       '    </form>' +
       '    <div class="consult-drawer__success" id="consult-drawer-success" aria-live="polite">' +
@@ -3354,8 +3398,8 @@
     addSampleFormTools(consultDrawerState.form);
     enhanceServiceTypeForm(consultDrawerState.form, {
       prefix: 'consult',
-      chooserAnchor: consultDrawerState.fullName.closest('.form-field'),
-      groupsAnchor: consultDrawerState.service.closest('.consult-drawer__grid'),
+      chooserAnchor: drawer.querySelector('[data-consult-chooser-anchor]'),
+      groupsAnchor: drawer.querySelector('[data-consult-groups-anchor]'),
       titleEl: consultDrawerState.title,
       submitEl: consultDrawerState.submit,
       projectCopy: function () { return consultDrawerState.projectCopy || null; },
@@ -3372,6 +3416,8 @@
     consultDrawerState.focusTrap = createFocusTrap(consultDrawerState.panel, function () {
       closeConsultDrawer();
     });
+
+    setupConsultSteps(consultDrawerState);
 
     function syncDrawerContactMethod(value) {
       var next = String(value || '').trim();
@@ -3542,6 +3588,213 @@
     return consultDrawerState;
   }
 
+  /* ---- Three-step estimate request in the quote drawer ----
+     Step 1 service, step 2 yard and timing, step 3 photos and contact.
+     All steps live in one form, so every field name and option value the
+     lead routing reads stays exactly as it was. Next checks the required
+     fields of the current step only. Back never loses what was typed. */
+  var CONSULT_STEP_COUNT = 3;
+
+  function setupConsultSteps(state) {
+    var form = state.form;
+    var steps = Array.prototype.slice.call(form.querySelectorAll('[data-consult-step]'));
+    var dots = Array.prototype.slice.call(form.querySelectorAll('[data-consult-dot]'));
+    var status = form.querySelector('#consult-step-status');
+    var content = state.drawer.querySelector('.consult-drawer__content');
+    var progress = form.querySelector('[data-consult-progress]');
+    state.currentStep = 1;
+
+    var demoNote = form.querySelector('[data-consult-demo-note]');
+    var photoField = form.querySelector('[data-consult-photos]');
+    var photoTip = form.querySelector('[data-consult-photo-tip]');
+    if (isDemoMode()) {
+      if (demoNote) demoNote.hidden = false;
+      if (photoField) photoField.hidden = false;
+      /* The live-site tip stays off in the demo, whatever the service type says. */
+      if (photoTip) {
+        photoTip.removeAttribute('data-service-type-only');
+        photoTip.hidden = true;
+      }
+    }
+
+    function stepEl(n) { return steps[n - 1] || null; }
+
+    function requiredIn(n) {
+      var el = stepEl(n);
+      if (!el) return [];
+      return Array.prototype.slice.call(el.querySelectorAll('[required]')).filter(function (field) {
+        return !field.disabled && field.type !== 'hidden';
+      });
+    }
+
+    function isFilled(field) {
+      if (field.type === 'checkbox') return field.checked;
+      if (field.type === 'radio') return Boolean(form.querySelector('input[type="radio"][name="' + field.name + '"]:checked'));
+      return String(field.value || '').trim() !== '';
+    }
+
+    function getStepFocusTarget(n) {
+      var el = stepEl(n);
+      if (!el) return state.close;
+      if (n === 1) {
+        var checked = el.querySelector('input[name="service_type"]:checked');
+        if (checked) return checked;
+        var firstRadio = el.querySelector('input[name="service_type"]');
+        if (firstRadio) return firstRadio;
+      }
+      return el.querySelector('.consult-step__title') || state.close;
+    }
+
+    function clearStepErrors() {
+      /* Visibility of the summary is driven by .is-visible, so keep the
+         hidden attribute off for the drawer's own submit handler. */
+      state.error.textContent = '';
+      state.error.hidden = false;
+      state.error.classList.remove('is-visible');
+    }
+
+    function showStep(n, moveFocus) {
+      var next = Math.min(CONSULT_STEP_COUNT, Math.max(1, n));
+      state.currentStep = next;
+      steps.forEach(function (el, index) {
+        el.hidden = index + 1 !== next;
+      });
+      dots.forEach(function (dot) {
+        var value = Number(dot.getAttribute('data-consult-dot'));
+        dot.classList.toggle('is-current', value === next);
+        dot.classList.toggle('is-done', value < next);
+      });
+      if (status) status.textContent = 'Step ' + next + ' of ' + CONSULT_STEP_COUNT;
+      form.setAttribute('data-consult-current-step', String(next));
+      if (moveFocus) {
+        if (content && progress) content.scrollTop = Math.max(0, progress.offsetTop - 72);
+        var target = getStepFocusTarget(next);
+        if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+      }
+    }
+
+    function validateStep(n) {
+      clearStepErrors();
+      var ok = validateRequiredFields(requiredIn(n), state.error, 'Please complete the required fields to continue.');
+      if (!ok) {
+        state.error.hidden = false;
+        state.error.classList.add('is-visible');
+        /* The summary lives at the end of step 3, so on steps 1 and 2 the
+           message sits next to the button that was pressed. */
+        var nav = stepEl(n) && stepEl(n).querySelector('.consult-step__nav');
+        if (nav && state.error.parentNode !== nav) nav.appendChild(state.error);
+      }
+      return ok;
+    }
+
+    function restoreErrorHome() {
+      var actions = form.querySelector('.consult-drawer__actions');
+      if (actions && state.error.parentNode !== actions) actions.appendChild(state.error);
+    }
+
+    function goNext(from) {
+      if (!validateStep(from)) return;
+      restoreErrorHome();
+      clearStepErrors();
+      showStep(from + 1, true);
+    }
+
+    form.querySelectorAll('[data-consult-next]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        goNext(Number(button.getAttribute('data-consult-next')));
+      });
+    });
+    form.querySelectorAll('[data-consult-back]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        restoreErrorHome();
+        clearStepErrors();
+        showStep(Number(button.getAttribute('data-consult-back')) - 1, true);
+      });
+    });
+
+    /* Clear a field's "required" message as soon as it is answered, so a
+       message from an earlier Next press does not linger. */
+    form.addEventListener('change', function (event) {
+      var field = event.target;
+      if (!field || !field.name) return;
+      if (field.type === 'radio') {
+        var first = form.querySelector('input[type="radio"][name="' + field.name + '"]');
+        if (first && first.getAttribute('aria-invalid') === 'true' && isFilled(first)) setFieldValidationState(first, true);
+        return;
+      }
+      if (field.getAttribute('aria-invalid') === 'true' && field.required && isFilled(field) && !isPhoneField(field)) {
+        setFieldValidationState(field, true);
+      }
+    });
+
+    /* Runs before the drawer's own submit handler. Enter on steps 1 and 2
+       means Next. On step 3, a required field left empty on an earlier
+       step (for example after switching service) sends the visitor back there. */
+    form.addEventListener('submit', function (event) {
+      if (state.currentStep < CONSULT_STEP_COUNT) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        goNext(state.currentStep);
+        return;
+      }
+      for (var n = 1; n < CONSULT_STEP_COUNT; n += 1) {
+        if (requiredIn(n).some(function (field) { return !isFilled(field); })) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          showStep(n, true);
+          validateStep(n);
+          return;
+        }
+      }
+      restoreErrorHome();
+    });
+
+    /* Photos: demo only. The picker shows what was chosen and keeps the
+       files on the device. The input has no name, so nothing is sent. */
+    var photoInput = form.querySelector('#consult-photos');
+    var photoList = form.querySelector('[data-consult-photo-list]');
+    var photoUrls = [];
+    function clearPhotoPreviews() {
+      photoUrls.forEach(function (url) { URL.revokeObjectURL(url); });
+      photoUrls = [];
+      if (photoList) photoList.innerHTML = '';
+    }
+    state.clearPhotos = function () {
+      clearPhotoPreviews();
+      if (photoInput) photoInput.value = '';
+    };
+    if (photoInput && photoList) {
+      photoInput.addEventListener('change', function () {
+        clearPhotoPreviews();
+        var files = Array.prototype.slice.call(photoInput.files || []).filter(function (file) {
+          return /^image\//.test(file.type);
+        });
+        files.slice(0, 6).forEach(function (file) {
+          var url = URL.createObjectURL(file);
+          photoUrls.push(url);
+          var item = document.createElement('li');
+          var img = document.createElement('img');
+          img.src = url;
+          img.alt = 'Preview of ' + file.name;
+          img.width = 96;
+          img.height = 72;
+          item.appendChild(img);
+          photoList.appendChild(item);
+        });
+        if (files.length) {
+          var count = document.createElement('li');
+          count.className = 'consult-photos__count';
+          count.textContent = files.length === 1 ? '1 photo added' : files.length + ' photos added';
+          photoList.appendChild(count);
+        }
+      });
+    }
+
+    state.showStep = showStep;
+    state.getStepFocusTarget = getStepFocusTarget;
+    showStep(1, false);
+  }
+
   function getConsultDrawerFallbackFocus() {
     var candidates = [
       consultDrawerReturnFocus,
@@ -3605,6 +3858,7 @@
     }
 
     state.form.reset();
+    if (typeof state.clearPhotos === 'function') state.clearPhotos();
     safeResetTurnstile(state.form);
     state.form.hidden = false;
     state.success.classList.remove('is-visible');
@@ -3720,7 +3974,8 @@
        gets focus; on touch screens the close button does, so the keyboard does not
        jump open (2.09). */
     var prefersFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
-    state.focusTrap.activate(prefersFinePointer ? state.fullName : state.close);
+    state.showStep(1, false);
+    state.focusTrap.activate(prefersFinePointer ? state.getStepFocusTarget(1) : state.close);
     updateStickyBar();
     updateScrollTop();
 
