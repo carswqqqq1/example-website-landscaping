@@ -119,6 +119,23 @@ publicRuntimeFiles.forEach((file) => {
   });
 });
 
+// Phrases that imply past work or past clients must not sit in the page source,
+// even when a script swaps them after load. Search engines and visitors without
+// scripts read the source.
+const impliedHistoryPattern = /local project experience|years of experience|years in business|trusted by|past clients|our clients|happy customers|we spec them correctly/i;
+const impliedHistoryFiles = [
+  ...fs.readdirSync(root).filter((name) => name.endsWith('.html')),
+  ...['services', 'emails'].flatMap((dir) => (fs.existsSync(path.join(root, dir))
+    ? fs.readdirSync(path.join(root, dir)).filter((name) => name.endsWith('.html')).map((name) => `${dir}/${name}`)
+    : []))
+];
+impliedHistoryFiles.forEach((file) => {
+  const match = read(file).match(impliedHistoryPattern);
+  if (match) {
+    failures.push(`${file}: "${match[0]}" implies past work or clients in the page source`);
+  }
+});
+
 // The reply promise is "within one business day" everywhere. Block 24hr,
 // 24 hr, 24 hour, 24-hour and 24 hours in visitor and client copy.
 const replyPromisePattern = /\b24\s*-?\s*h(?:rs?|ours?)?\b/i;
@@ -127,6 +144,7 @@ const replyPromiseFiles = [
   ...['services', 'emails'].flatMap((dir) => (fs.existsSync(path.join(root, dir))
     ? fs.readdirSync(path.join(root, dir)).filter((name) => name.endsWith('.html')).map((name) => `${dir}/${name}`)
     : [])),
+  'README.md',
   'site-config.js',
   'script.js',
   'services.js',

@@ -65,8 +65,8 @@ Every lead form (homepage form, quote drawer, `/free-consultation` starter, chec
 
 | `service_type` | Form fields | Client email | Owner email tag |
 | --- | --- | --- | --- |
-| `maintenance` | name, phone, email, city, `service_address`, `yard_size`, `service_frequency`, `preferred_start_date` | "Your quote request", 24-hour callback | `[MAINTENANCE]` |
-| `one_time` | name, phone, email, city, `service_address`, `job_description`, `job_timing` (photos by email reply) | "Your quote request", 24-hour callback | `[ONE-TIME]` |
+| `maintenance` | name, phone, email, city, `service_address`, `yard_size`, `service_frequency`, `preferred_start_date` | "Your quote request", reply within one business day | `[MAINTENANCE]` |
+| `one_time` | name, phone, email, city, `service_address`, `job_description`, `job_timing` (photos by email reply) | "Your quote request", reply within one business day | `[ONE-TIME]` |
 | `project` | original project review flow | original project email | `[PROJECT]` |
 
 Shared logic lives in `lib/lead-service-types.js` and is used by both the Cloudflare handler and the Netlify function. A missing `service_type` is treated as `project`; an unknown value is rejected with 422. Links can preselect a type with `?type=maintenance|one_time|project`. The recurring care page is `/yard-maintenance`.
