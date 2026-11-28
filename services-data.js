@@ -879,9 +879,9 @@
         'Cleanup and maintenance walkthrough'
       ],
       proofBlurbs: [
-        'North Scottsdale: turf plus paver border with clean seam lines and drainage correction.',
-        'Arcadia backyard upgrade: low-maintenance turf layout designed to stay usable through summer heat.',
-        'Phoenix front-yard refresh: premium turf paired with drought-tolerant planting for curb appeal.'
+        'Example: North Scottsdale turf with a paver border, clean seam lines and drainage correction.',
+        'Example: Arcadia backyard with a low-maintenance turf layout planned to stay usable through summer heat.',
+        'Example: Phoenix front yard with premium turf and drought-tolerant planting for curb appeal.'
       ],
       serviceAreaText: 'Mesa Wren installs artificial turf across Scottsdale, Paradise Valley, Phoenix, and nearby Valley neighborhoods for both front-yard and backyard projects.',
       featuredProject: {

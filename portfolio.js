@@ -210,7 +210,7 @@
     lightboxImg.src = image.getAttribute('src') || image.currentSrc || image.src;
     lightboxImg.alt = image.alt || 'Project image preview';
     lightboxType.textContent = item.dataset.type || 'Landscape Project';
-    lightboxLocation.textContent = item.dataset.location || 'Scottsdale / Phoenix Area';
+    lightboxLocation.textContent = (item.dataset.location || 'Scottsdale / Phoenix Area') + ' \u00b7 Example project';
     lightboxDetail.textContent = item.dataset.detail || 'Design-build landscape project by Mesa Wren.';
     updateRequestLinks(item);
   }

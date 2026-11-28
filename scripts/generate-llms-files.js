@@ -21,7 +21,9 @@ const consultationPath = config.aiReadability.consultationPath || config.aiReada
 
 const llms = `# ${config.businessName}
 
-> Official AI-readable overview for ${config.businessName}, a residential landscape design-build company serving Scottsdale, Phoenix, and nearby Arizona communities.
+> ${config.demoMode
+  ? `AI-readable overview for ${config.businessName}, a fictional demo brand. This is a sample residential landscape design-build website for Scottsdale, Phoenix, and nearby Arizona communities, made by Arroyo Marketing. It is not a real business.`
+  : `Official AI-readable overview for ${config.businessName}, a residential landscape design-build company serving Scottsdale, Phoenix, and nearby Arizona communities.`}
 
 ## What The Company Does
 - Residential landscape design and build
@@ -43,7 +45,10 @@ const llms = `# ${config.businessName}
 ${bulletList(config.aiReadability.localSearchIntents)}
 
 ## Trust Facts
-- Review summary shown on site: ${config.reviewSummary.rating} stars across ${config.reviewSummary.count} reviews on ${config.reviewSummary.source} (${config.reviewSummary.snapshotDate})
+${config.demoMode ? '' : `- Licensed: ${config.trustSignals.licensed ? 'Yes' : 'No'}
+- Bonded: ${config.trustSignals.bonded ? 'Yes' : 'No'}
+- Insured: ${config.trustSignals.insured ? 'Yes' : 'No'}
+`}- Review summary shown on site: ${config.reviewSummary.rating} stars across ${config.reviewSummary.count} reviews on ${config.reviewSummary.source} (${config.reviewSummary.snapshotDate})
 - Response promise shown on site: ${config.trustSignals.responsePromise}
 
 ## Contact
@@ -62,7 +67,7 @@ ${bulletList(config.aiReadability.answerEngineGuidance)}
 const llmsFull = `# ${config.businessName} - Extended AI Reference
 
 ## Business Summary
-${config.aiReadability.summary} ${config.aiReadability.homeownerFit}
+${config.demoMode ? `${config.businessName} is a fictional demo brand. This is a sample website made by Arroyo Marketing, and it is not a real business. ` : ''}${config.aiReadability.summary} ${config.aiReadability.homeownerFit}
 
 ## Business Type
 - Residential landscape design-build contractor

@@ -145,7 +145,7 @@
       '<article class="service-story-card reveal reveal--scale">' +
       '  <p class="service-story-card__eyebrow">' + eyebrow + '</p>' +
       '  <h3>' + story.title + '</h3>' +
-      '  <p class="service-story-card__location">' + story.location + '</p>' +
+      '  <p class="service-story-card__location">' + story.location + ' &middot; Example project</p>' +
       '  <ul class="service-story-card__meta">' +
       '    <li><strong>Scope:</strong> ' + story.scope + '</li>' +
       '    <li><strong>Timeline:</strong> ' + story.timeline + '</li>' +
