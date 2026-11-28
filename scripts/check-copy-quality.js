@@ -119,6 +119,32 @@ publicRuntimeFiles.forEach((file) => {
   });
 });
 
+// The reply promise is "within one business day" everywhere. Block 24hr,
+// 24 hr, 24 hour, 24-hour and 24 hours in visitor and client copy.
+const replyPromisePattern = /\b24\s*-?\s*h(?:rs?|ours?)?\b/i;
+const replyPromiseFiles = [
+  ...fs.readdirSync(root).filter((name) => name.endsWith('.html')),
+  ...['services', 'emails'].flatMap((dir) => (fs.existsSync(path.join(root, dir))
+    ? fs.readdirSync(path.join(root, dir)).filter((name) => name.endsWith('.html')).map((name) => `${dir}/${name}`)
+    : [])),
+  'site-config.js',
+  'script.js',
+  'services.js',
+  'services-data.js',
+  'projects-data.js',
+  'portfolio.js',
+  'lib/lead-service-types.js',
+  'lib/landscape-lead-handler.mjs'
+];
+replyPromiseFiles.forEach((file) => {
+  const fullPath = path.join(root, file);
+  if (!fs.existsSync(fullPath)) return;
+  const match = read(file).match(replyPromisePattern);
+  if (match) {
+    failures.push(`${file}: "${match[0]}" conflicts with the reply within one business day promise`);
+  }
+});
+
 if (failures.length) {
   console.error('Copy quality check failed:');
   failures.forEach((failure) => console.error(`  - ${failure}`));

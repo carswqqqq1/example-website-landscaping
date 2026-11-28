@@ -6097,6 +6097,8 @@ body.has-nav-overlay-open .cookie-banner {
 .process__steps {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2rem;
+  max-width: none;
+  margin-inline: 0;
 }
 .process__connector,
 .process__step-num { display: none; }
@@ -6803,6 +6805,7 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-auto-rows: clamp(190px, 17vw, 250px);
+  grid-template-rows: none;
   gap: clamp(.75rem, 1.4vw, 1.25rem);
 }
 .portfolio__grid--editorial .portfolio__item {
@@ -6815,8 +6818,8 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   background: #d9cfc1;
   aspect-ratio: auto;
 }
-.portfolio__grid--editorial .portfolio__item--tall { grid-row: span 2; }
-.portfolio__grid--editorial .portfolio__item--wide { grid-column: span 2; }
+.portfolio__grid--editorial .portfolio__item--tall { grid-column: span 1; grid-row: span 2; }
+.portfolio__grid--editorial .portfolio__item--wide { grid-column: span 2; grid-row: span 1; }
 .portfolio__grid--editorial .portfolio__item img {
   width: 100%;
   height: 100%;

@@ -525,7 +525,7 @@ async function assertServiceTypeBranching(handleLeadRequest) {
   assert(/Yard Size<\/th><td>Large/.test(pOwner.html), "project owner email must show the optional yard size");
   assert(pClient.html.includes("one business day"), "project client email must promise a reply within one business day");
   for (const email of [mClient, pClient]) {
-    assert(!/24 hours|1-2 business days/i.test(email.html), "client emails must not mention 24 hours or 1-2 business days");
+    assert(!/\b24\s*-?\s*h(?:rs?|ours?)?\b|1-2 business days/i.test(email.html), "client emails must not mention 24hr, 24 hours or 1-2 business days");
   }
 
   const invalid = await captureEmails(handleLeadRequest, validLeadPayload({ ticket_id: "TG-SAFETY-TEST-004", service_type: "landscaping-please" }));

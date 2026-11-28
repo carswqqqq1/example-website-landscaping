@@ -1105,7 +1105,7 @@
     { label: 'Free on-site estimates', icon: 'shield' },
     { label: 'Premium Outdoor Living Focus', icon: 'projects' },
     { label: 'Design to Build', icon: 'plan' },
-    { label: '24hr Response', icon: 'clock' }
+    { label: 'Reply Within One Business Day', icon: 'clock' }
   ];
 
   window.getServiceBySlug = function getServiceBySlug(slug) {
