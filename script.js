@@ -3667,7 +3667,7 @@
       if (status) status.textContent = 'Step ' + next + ' of ' + CONSULT_STEP_COUNT;
       form.setAttribute('data-consult-current-step', String(next));
       if (moveFocus) {
-        if (content && progress) content.scrollTop = Math.max(0, progress.offsetTop - 16);
+        if (content && progress) content.scrollTop = Math.max(0, progress.offsetTop - 72);
         var target = getStepFocusTarget(next);
         if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
       }
