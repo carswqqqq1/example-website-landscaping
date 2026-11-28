@@ -483,7 +483,7 @@
         ctaHref: '/free-consultation?source=cost_guide_conversion&autostart=1'
       }
     },
-    businessYears: '15+ years of Arizona residential landscape experience',
+    businessYears: 'Free on-site estimates across Scottsdale and the East Valley',
     brand: {
       logoPath: 'img/logo-160.png',
       sampleLabel: 'Demo site by Arroyo Marketing',
