@@ -325,7 +325,7 @@
         },
         {
           q: 'Can you combine kitchens with fire features and patios?',
-          a: 'Absolutely. We often integrate kitchens with patios, seating areas, pergolas, and fire features for one cohesive outdoor living zone.'
+          a: 'Yes. We can integrate kitchens with patios, seating areas, pergolas, and fire features for one cohesive outdoor living zone.'
         },
         {
           q: 'How do we start the design process?',
@@ -787,7 +787,7 @@
         },
         {
           q: 'Can you redesign an older high-maintenance yard into something water-smart?',
-          a: 'Yes. We often replace dated planting and inefficient layouts with cleaner, lower-maintenance desert-smart plans that still deliver strong curb appeal.'
+          a: 'Yes. We can replace dated planting and inefficient layouts with cleaner, lower-maintenance desert-smart plans that still deliver strong curb appeal.'
         }
       ],
       gallery: [
@@ -1033,7 +1033,7 @@
         },
         {
           q: 'Can you convert old spray zones to drip irrigation?',
-          a: 'Yes. We often retrofit legacy systems to improve water efficiency and direct hydration where plants need it most.'
+          a: 'Yes. We can retrofit legacy systems to improve water efficiency and direct hydration where plants need it most.'
         },
         {
           q: 'Do you troubleshoot uneven watering and runoff?',

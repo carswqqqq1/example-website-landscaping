@@ -502,7 +502,7 @@ async function assertServiceTypeBranching(handleLeadRequest) {
   assert(mOwner.html.includes("[MAINTENANCE]"), "maintenance owner header must carry the type tag");
   assert(mOwner.html.includes("Biweekly") && mOwner.html.includes("Medium"), "maintenance owner email must show frequency and yard size");
   assert(!/Budget|Client Vision/.test(mOwner.html), "maintenance owner email must not show budget or vision");
-  assert(/quote request/i.test(mClient.subject) && mClient.html.includes("24 hours"), "maintenance client email must be a quote request with 24-hour callback");
+  assert(/quote request/i.test(mClient.subject) && mClient.html.includes("one business day"), "maintenance client email must be a quote request with a one-business-day reply");
 
   const oneTime = await captureEmails(handleLeadRequest, validLeadPayload({
     ...base,
@@ -517,11 +517,16 @@ async function assertServiceTypeBranching(handleLeadRequest) {
   assert(oOwner && oOwner.subject.startsWith("[ONE-TIME] "), "one-time owner subject must carry the type tag");
   assert(oOwner.html.includes("Broken drip line in the backyard"), "one-time owner email must show the job description");
 
-  const project = await captureEmails(handleLeadRequest, validLeadPayload({ ticket_id: "TG-SAFETY-TEST-003", service_type: "project" }));
+  const project = await captureEmails(handleLeadRequest, validLeadPayload({ ticket_id: "TG-SAFETY-TEST-003", service_type: "project", yard_size: "Large" }));
   const pOwner = project.emails.find((email) => email.to === "owner@example.com");
   const pClient = project.emails.find((email) => email.to === "client@example.com");
   assert(pOwner && pOwner.subject.startsWith("[PROJECT] "), "project owner subject must carry the type tag");
   assert(/project request/i.test(pClient.subject), "project client email keeps the project copy");
+  assert(/Yard Size<\/th><td>Large/.test(pOwner.html), "project owner email must show the optional yard size");
+  assert(pClient.html.includes("one business day"), "project client email must promise a reply within one business day");
+  for (const email of [mClient, pClient]) {
+    assert(!/24 hours|1-2 business days/i.test(email.html), "client emails must not mention 24 hours or 1-2 business days");
+  }
 
   const invalid = await captureEmails(handleLeadRequest, validLeadPayload({ ticket_id: "TG-SAFETY-TEST-004", service_type: "landscaping-please" }));
   assert.strictEqual(invalid.response.status, 422, "unknown service type must be rejected");
