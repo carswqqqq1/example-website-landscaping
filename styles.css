@@ -7606,3 +7606,184 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   .consult-step__nav .btn { flex: 1 1 0; }
   .consult-drawer__actions .consult-step__back { justify-self: stretch; }
 }
+
+/* ============================================================
+   De-AI pass 1: fewer cards, no icon tiles, no counters
+   Promise row is one line, estimate paths and process steps are
+   ruled rows, sample reviews are plain quotes, areas are links.
+   ============================================================ */
+.promise-row { padding-block: 1rem; }
+.promise-row__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 0;
+}
+.promise-row__list li {
+  margin: 0;
+  padding: .35rem 1.25rem;
+  border-left: 1px solid var(--dp-line);
+  font-size: .9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.promise-row__list li:first-child { padding-left: 0; border-left: 0; }
+@media (max-width: 700px) {
+  .promise-row__list { flex-direction: column; }
+  .promise-row__list li { padding: .3rem 0; border-left: 0; }
+}
+
+.estimate-route__grid {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid #ded2c4;
+}
+.estimate-route__card {
+  min-height: 0;
+  padding: 1.25rem 0;
+  border: 0;
+  border-bottom: 1px solid #ded2c4;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.estimate-route__card:hover { transform: none; box-shadow: none; border-color: #ded2c4; }
+.estimate-route__card:hover strong { color: var(--green); }
+.estimate-route__card strong { margin-top: 0; }
+.estimate-route__card p { font-size: .9375rem; max-width: 52ch; }
+.estimate-route__cta {
+  padding-top: .6rem;
+  font-size: .9375rem;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.process__header { text-align: left; }
+.process__steps {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--dp-line);
+}
+.process__step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: .5rem 2.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--dp-line);
+}
+.process__step h3 { margin: 0; }
+.process__step p { margin: 0; max-width: 60ch; }
+@media (max-width: 700px) {
+  .process__step { grid-template-columns: 1fr; padding: 1.25rem 0; }
+}
+
+/* Sample reviews: plain quotes, no stars, no initials */
+.reviews .reviews__grid,
+.reviews-page .reviews__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(2rem, 5vw, 4rem);
+  row-gap: 0;
+}
+.reviews .review-card--sample,
+.reviews-page .review-card--sample {
+  padding: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--dp-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.review-card--sample .review-card__sample {
+  position: static;
+  order: -1;
+  align-self: flex-start;
+  margin: 0 0 .75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-light);
+  font-size: .8125rem;
+  font-weight: 500;
+}
+.reviews .review-card--sample .review-card__text,
+.reviews-page .review-card--sample .review-card__text {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+.reviews .reviews__grid .review-card--sample:first-child {
+  grid-row: span 2;
+}
+.reviews .reviews__grid .review-card--sample:first-child .review-card__text {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.35;
+}
+.review-card--sample .review-card__meta { padding-top: 1rem; }
+.review-card--sample .review-card__who strong { font-size: .9375rem; }
+@media (max-width: 800px) {
+  .reviews .reviews__grid,
+  .reviews-page .reviews__grid { grid-template-columns: 1fr; }
+  .reviews .reviews__grid .review-card--sample:first-child { grid-row: auto; }
+  .reviews .reviews__grid .review-card--sample:first-child .review-card__text { font-size: 1.35rem; }
+}
+
+/* Service areas: plain links, not pills */
+.areas__chips { gap: .15rem 1.5rem; }
+.areas__chips a {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.areas__chips a:hover,
+.areas__chips a:focus-visible { border-color: transparent; }
+@media (max-width: 480px) { .areas__chips a { padding: 0; } }
+
+/* Section headers read left, like the rest of the page */
+.reviews__header,
+.cost-expectations__header,
+.faq__header { text-align: left; }
+.reviews__sub,
+.cost-expectations__sub { margin-left: 0; margin-right: 0; }
+.faq__list { margin-inline: 0; }
+
+/* Planning ranges: a ruled list, not five equal tiles */
+.cost-expectations__grid {
+  display: block;
+  border-top: 1px solid var(--dp-line);
+}
+.cost-expectations__grid .cost-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, 2fr);
+  gap: .25rem 2rem;
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--dp-line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.cost-expectations__grid .cost-card__label {
+  display: block;
+  width: auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 500;
+  color: var(--ink);
+}
+.cost-expectations__grid .cost-card strong { margin: 0; font-size: 1.25rem; font-weight: 600; }
+.cost-expectations__grid .cost-card p { margin: 0; font-size: .9375rem; }
+@media (max-width: 800px) {
+  .cost-expectations__grid .cost-card { grid-template-columns: 1fr; padding: 1rem 0; }
+}
+.reviews__proof { text-align: left; justify-content: flex-start; }

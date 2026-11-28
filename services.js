@@ -137,13 +137,13 @@
 
     var story = service.featuredProject;
     var isHub = !!(options && options.isHub);
-    var eyebrow = isHub ? service.title : 'Project Story';
+    var eyebrow = isHub ? '  <p class="service-story-card__eyebrow">' + service.title + '</p>' : '';
     var detailLinkLabel = isHub ? 'See the ' + service.title.toLowerCase() + ' page' : 'See example projects';
     var detailLinkHref = isHub ? normalizeDisplayPath(service.path) : servicePortfolioHref(service);
 
     return '' +
       '<article class="service-story-card reveal reveal--scale">' +
-      '  <p class="service-story-card__eyebrow">' + eyebrow + '</p>' +
+      eyebrow +
       '  <h3>' + story.title + '</h3>' +
       '  <p class="service-story-card__location">' + story.location + ' &middot; Example project</p>' +
       '  <ul class="service-story-card__meta">' +
@@ -308,12 +308,10 @@
     section.id = 'service-quote-guide';
     section.innerHTML = '' +
       '<article class="service-quote-guide__panel service-quote-guide__panel--dark">' +
-      '  <p class="eyebrow">Why Prices Move</p>' +
       '  <h3>What Changes ' + service.title + ' Pricing</h3>' +
       '  <ul>' + buildFitList(pricingDriversFor(service).slice(0, 3)) + '</ul>' +
       '</article>' +
       '<article class="service-quote-guide__panel">' +
-      '  <p class="eyebrow">Before You Request a Quote</p>' +
       '  <h3>What Helps Us Respond Faster</h3>' +
       '  <ul>' + buildFitList(quotePrepFor(service).slice(0, 3)) + '</ul>' +
       '  <a class="text-link" href="' + serviceConsultationHref(service) + '">' + offerLabel + ' &rarr;</a>' +
@@ -491,7 +489,6 @@
         rangeCard.id = 'service-typical-range';
         rangeCard.innerHTML = '' +
           '<div class="service-range__intro">' +
-          '  <p class="eyebrow">Planning Range</p>' +
           '  <h3>Typical Project Range</h3>' +
           '</div>' +
           '<div class="service-range__content">' +
@@ -504,11 +501,11 @@
         fitCard.id = 'service-fit';
         fitCard.innerHTML = '' +
           '<article class="service-fit__panel">' +
-          '  <p class="eyebrow">Good Fit If</p>' +
+          '  <h3>Good fit if</h3>' +
           '  <ul>' + buildFitList(serviceFitItems(service)) + '</ul>' +
           '</article>' +
           '<article class="service-fit__panel">' +
-          '  <p class="eyebrow">Plan For</p>' +
+          '  <h3>Plan for</h3>' +
           '  <ul>' + buildFitList(servicePlanningItems(service)) + '</ul>' +
           '</article>';
         rangeCard.insertAdjacentElement('afterend', fitCard);
@@ -563,7 +560,6 @@
         storySection.innerHTML = '' +
           '<div class="container">' +
           '  <header class="service-block__header reveal reveal--left">' +
-          '    <p class="eyebrow">Project Story</p>' +
           '    <h2 class="section-title">One Example ' + service.title + ' Project</h2>' +
           '    <p>A quick snapshot of how this service usually gets scoped, timed, and used in Arizona backyards.</p>' +
           '  </header>' +
@@ -621,7 +617,7 @@
         if (!relatedContainer) return;
         resourceBlock.className = 'service-related__resources reveal';
         resourceBlock.innerHTML =
-          '<p class="service-related__eyebrow">Related Guides</p>' +
+          '<h3 class="service-related__eyebrow">Related guides</h3>' +
           '<ul class="service-related__resource-list">' +
           service.resources.map(function (item) {
             return '<li><a href="' + normalizeDisplayPath(item.path) + '">' + item.title + '</a></li>';

@@ -136,7 +136,7 @@
       title: 'Hardscaping',
       formValue: 'Hardscaping',
       metaTitle: 'Hardscaping in Scottsdale & Phoenix | Patios, Pavers, Walls',
-      metaDescription: 'Premium hardscaping in Scottsdale and Phoenix, including patios, paver systems, retaining walls, seating walls, and drainage-aware layout planning.',
+      metaDescription: 'Hardscaping in Scottsdale and Phoenix, including patios, paver systems, retaining walls, seating walls, and drainage-aware layout planning.',
       heroHeadline: 'Hardscaping in Scottsdale and Phoenix',
       heroSubtext: 'We build pavers, patios, walkways, and structural stonework that look clean, perform in Arizona heat, and hold up for years.',
       typicalRange: '$10k-$40k',
@@ -169,13 +169,13 @@
         'Base prep, grading, and structural install',
         'Jointing, cleanup, and final quality walkthrough'
       ],
-      serviceAreaText: 'Our hardscaping team serves Scottsdale, Paradise Valley, Phoenix, and surrounding Valley neighborhoods with premium patio and stonework installations.',
+      serviceAreaText: 'Our hardscaping team serves Scottsdale, Paradise Valley, Phoenix, and surrounding Valley neighborhoods with patio and stonework installations.',
       featuredProject: {
         title: 'Paver Patio and Drainage Reset',
         location: 'Glendale, AZ',
         scope: 'Paver patio, border detailing, drainage correction, circulation cleanup',
         timeline: '3 weeks',
-        outcome: 'Turned a pooling backyard into a cleaner patio layout that feels easier to furnish and easier to use after monsoon season.'
+        outcome: 'Turned a pooling backyard into a simpler patio layout that feels easier to furnish and easier to use after monsoon season.'
       },
       resources: [
         { title: 'Pavers vs. concrete guide', path: '/pavers-vs-concrete-arizona' },
@@ -202,7 +202,7 @@
         },
         {
           q: 'Do you match existing hardscape styles?',
-          a: 'Yes. We can blend new sections with existing features or redesign the full hardscape palette for a cleaner unified look.'
+          a: 'Yes. We can blend new sections with existing features or redesign the full hardscape palette for a more unified look.'
         }
       ],
       gallery: [
@@ -635,7 +635,7 @@
         location: 'Arcadia, AZ',
         scope: 'Custom fire feature, seat spacing, patio refresh, finish detailing',
         timeline: '2.5 weeks',
-        outcome: 'Turned an underused patio corner into a stronger evening gathering space with cleaner traffic flow.'
+        outcome: 'Turned an underused patio corner into a stronger evening gathering space with clearer traffic flow.'
       },
       resources: [
         { title: 'Paradise Valley outdoor living page', path: '/paradise-valley-landscaping' },
@@ -745,7 +745,7 @@
         'Xeriscape planning tailored to sun exposure and how the yard is used',
         'Drought-tolerant planting palettes suited to Scottsdale and Phoenix conditions',
         'Decomposed granite, boulder, and hardscape integration planning',
-        'Low-maintenance layout strategy for cleaner long-term upkeep',
+        'Low-maintenance layout strategy for simpler long-term upkeep',
         'Water-efficiency recommendations with irrigation coordination',
         'Material and finish selections matched to the home architecture'
       ],
@@ -761,7 +761,7 @@
         location: 'Fountain Hills, AZ',
         scope: 'Low-water planting, boulder placement, DG layout, irrigation tune-up',
         timeline: '4 weeks',
-        outcome: 'Reduced maintenance and water demand while giving the front yard stronger structure and cleaner curb appeal.'
+        outcome: 'Reduced maintenance and water demand while giving the front yard stronger structure and better curb appeal.'
       },
       resources: [
         { title: 'Xeriscape vs. turf guide', path: '/xeriscape-vs-turf-arizona' },
@@ -787,7 +787,7 @@
         },
         {
           q: 'Can you redesign an older high-maintenance yard into something water-smart?',
-          a: 'Yes. We can replace dated planting and inefficient layouts with cleaner, lower-maintenance desert-smart plans that still deliver strong curb appeal.'
+          a: 'Yes. We can replace dated planting and inefficient layouts with simpler, lower-maintenance desert-smart plans that still deliver strong curb appeal.'
         }
       ],
       gallery: [
@@ -851,10 +851,10 @@
       metaTitle: 'Artificial Turf Installation in Scottsdale & Phoenix | Mesa Wren',
       metaDescription: 'Artificial turf installation in Scottsdale and Phoenix for clean curb appeal, lower water use, and low-maintenance outdoor living that looks finished year-round.',
       heroHeadline: 'Artificial Turf Installation in Scottsdale and Phoenix',
-      heroSubtext: 'Upgrade to premium turf systems with natural appearance, clean edges, and drainage-aware installation for Arizona homes.',
+      heroSubtext: 'Upgrade to turf systems with natural appearance, clean edges, and drainage-aware installation for Arizona homes.',
       typicalRange: '$5k-$15k',
       goodFit: [
-        'You want a cleaner lawn look with less water and less weekly maintenance.',
+        'You want a tidier lawn look with less water and less weekly maintenance.',
         'You need turf tied into pavers, borders, planting, or a small play/putting area.',
         'You care about base prep, drainage, and seams instead of just the cheapest roll of turf.'
       ],
@@ -869,7 +869,7 @@
         'Drainage and edge-detail planning',
         'Seam management for clean visual flow',
         'Integration with pavers, planters, and landscape beds',
-        'Optional putting green layout planning for premium backyard use',
+        'Optional putting green layout planning for backyard use',
         'Low-maintenance care guidance after install'
       ],
       process: [
@@ -881,13 +881,13 @@
       proofBlurbs: [
         'Example: North Scottsdale turf with a paver border, clean seam lines and drainage correction.',
         'Example: Arcadia backyard with a low-maintenance turf layout planned to stay usable through summer heat.',
-        'Example: Phoenix front yard with premium turf and drought-tolerant planting for curb appeal.'
+        'Example: Phoenix front yard with turf and drought-tolerant planting for curb appeal.'
       ],
       serviceAreaText: 'Mesa Wren installs artificial turf across Scottsdale, Paradise Valley, Phoenix, and nearby Valley neighborhoods for both front-yard and backyard projects.',
       featuredProject: {
         title: 'Mesa Turf and Border Refresh',
         location: 'Mesa, AZ',
-        scope: 'Premium turf install, border cleanup, drainage prep, planting tie-in',
+        scope: 'Turf install, border cleanup, drainage prep, planting tie-in',
         timeline: '1.5 weeks',
         outcome: 'Delivered a lower-maintenance yard that still feels finished from the street and easier to use every day.'
       },
@@ -1103,7 +1103,7 @@
 
   window.SERVICE_PROOF_ITEMS = [
     { label: 'Free on-site estimates', icon: 'shield' },
-    { label: 'Premium Outdoor Living Focus', icon: 'projects' },
+    { label: 'Outdoor Living Focus', icon: 'projects' },
     { label: 'Design to Build', icon: 'plan' },
     { label: 'Reply Within One Business Day', icon: 'clock' }
   ];
