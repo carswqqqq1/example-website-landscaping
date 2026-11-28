@@ -986,6 +986,7 @@ function buildClientSummaryTables(data) {
 
   const projectRows = [
     buildDataRow('Service', data.service),
+    buildDataRow('Yard Size', data.yard_size),
     buildDataRow('Budget', data.budget_range),
     buildDataRow('Start Timeline', data.start_timeline),
     buildDataRow(
@@ -1010,6 +1011,7 @@ function buildClientSummaryTables(data) {
 function buildOwnerTables(data) {
   const detailRows = [
     buildDataRow('Service', data.service),
+    buildDataRow('Yard Size', data.yard_size),
     buildDataRow('Budget Range', data.budget_range),
     buildDataRow('Start Timeline', data.start_timeline),
     buildDataRow(
