@@ -5642,6 +5642,12 @@
    ============================================================ */
 (function () {
   var COOKIE_KEY = 'tg_cookie_consent';
+  // No banner when the page is shown inside another site's frame (for example the
+  // phone frame on arroyomarketing.com) or when the link asks for ?embed=1.
+  var isEmbedded = false;
+  try { isEmbedded = window.self !== window.top; } catch (e) { isEmbedded = true; }
+  try { if (/(?:^|[?&])embed=1(?:&|$)/.test(window.location.search)) isEmbedded = true; } catch (e) {}
+  if (isEmbedded) return;
   if (localStorage.getItem(COOKIE_KEY)) return;
 
   var banner = document.createElement('div');
