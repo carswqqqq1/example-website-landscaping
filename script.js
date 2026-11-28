@@ -3712,6 +3712,21 @@
       });
     });
 
+    /* Clear a field's "required" message as soon as it is answered, so a
+       message from an earlier Next press does not linger. */
+    form.addEventListener('change', function (event) {
+      var field = event.target;
+      if (!field || !field.name) return;
+      if (field.type === 'radio') {
+        var first = form.querySelector('input[type="radio"][name="' + field.name + '"]');
+        if (first && first.getAttribute('aria-invalid') === 'true' && isFilled(first)) setFieldValidationState(first, true);
+        return;
+      }
+      if (field.getAttribute('aria-invalid') === 'true' && field.required && isFilled(field) && !isPhoneField(field)) {
+        setFieldValidationState(field, true);
+      }
+    });
+
     /* Runs before the drawer's own submit handler. Enter on steps 1 and 2
        means Next. On step 3, a required field left empty on an earlier
        step (for example after switching service) sends the visitor back there. */
