@@ -21,7 +21,7 @@ const consultationPath = config.aiReadability.consultationPath || config.aiReada
 
 const llms = `# ${config.businessName}
 
-> Official AI-readable overview for ${config.businessName}, a residential landscape design-build company serving Scottsdale, Phoenix, and nearby Arizona communities.
+> AI-readable overview for ${config.businessName}, a fictional demo brand. This is a sample residential landscape design-build website for Scottsdale, Phoenix, and nearby Arizona communities, made by Arroyo Marketing. It is not a real business.
 
 ## What The Company Does
 - Residential landscape design and build
@@ -62,7 +62,7 @@ ${bulletList(config.aiReadability.answerEngineGuidance)}
 const llmsFull = `# ${config.businessName} - Extended AI Reference
 
 ## Business Summary
-${config.aiReadability.summary} ${config.aiReadability.homeownerFit}
+${config.businessName} is a fictional demo brand. This is a sample website made by Arroyo Marketing, and it is not a real business. ${config.aiReadability.summary} ${config.aiReadability.homeownerFit}
 
 ## Business Type
 - Residential landscape design-build contractor

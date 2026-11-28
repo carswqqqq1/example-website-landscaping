@@ -55,7 +55,7 @@
   var OFFER_SHORT_LABEL = String(PRIMARY_OFFER.shortLabel || 'Project Review').trim();
   var OFFER_FORM_TITLE = String(PRIMARY_OFFER.formTitle || 'Get a Free Quote').trim();
   var OFFER_SUBMIT_LABEL = String(PRIMARY_OFFER.submitLabel || 'Get My Free Quote').trim();
-  var OFFER_PROMISE = String(PRIMARY_OFFER.promise || 'No pressure, no obligation, and a local team member follows up within one business day.').trim();
+  var OFFER_PROMISE = String(PRIMARY_OFFER.promise || 'No pressure, no obligation. We reply within one business day.').trim();
 
   function getLeadSubmissionEndpoint() {
     return LEAD_SUBMISSION_ENDPOINT;
@@ -1695,7 +1695,7 @@
       '  <article class="local-proof__card">' +
       '    <p class="local-proof__label">What happens after you reach out</p>' +
       '    <ul>' +
-      '      <li>' + (TRUST_ASSETS.responsePromise || 'Most project requests receive a response within one business day.') + '</li>' +
+      '      <li>' + (TRUST_ASSETS.responsePromise || 'Send a project request and we get back to you by call or text within one business day.') + '</li>' +
       '      <li>' + (TRUST_ASSETS.insuranceStatement || 'Written scope and warranty details are reviewed during project planning.') + '</li>' +
       '      <li>' + (BUSINESS_YEARS || 'Experienced Arizona residential landscape planning and construction support.') + '</li>' +
       '    </ul>' +
@@ -1999,7 +1999,7 @@
         '  </figure>' +
         '  <div class="recent-project__body">' +
         '    <h3>' + title + '</h3>' +
-        '    <p>' + location + '</p>' +
+        '    <p>' + location + ' &middot; Example project</p>' +
         (scope || timeline ? '    <ul class="recent-project__meta">' +
           (scope ? '<li><strong>Scope:</strong> ' + scope + '</li>' : '') +
           (timeline ? '<li><strong>Timeline:</strong> ' + timeline + '</li>' : '') +
@@ -3362,7 +3362,7 @@
       onChange: function (type) {
         if (!consultDrawerState.sub) return;
         if (type === 'maintenance' || type === 'one_time') {
-          consultDrawerState.sub.textContent = 'Share the basics and we call back with a price within one business day. No contract needed to get a quote.';
+          consultDrawerState.sub.textContent = 'Share the basics and we get back to you with a price within one business day. No contract needed to get a quote.';
         } else if (consultDrawerState.projectSub) {
           consultDrawerState.sub.textContent = consultDrawerState.projectSub;
         }
