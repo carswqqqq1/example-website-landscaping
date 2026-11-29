@@ -1644,51 +1644,6 @@
     }
   }
 
-  function injectLocationBusinessSchema() {
-    var pathname = normalizedPath || '/';
-    var locationMap = {
-      '/scottsdale-landscaping': { city: 'Scottsdale', name: 'Scottsdale Landscaping' },
-      '/phoenix-landscaping': { city: 'Phoenix', name: 'Phoenix Landscaping' },
-      '/paradise-valley-landscaping': { city: 'Paradise Valley', name: 'Paradise Valley Landscaping' },
-      '/arcadia-landscaping': { city: 'Arcadia', name: 'Arcadia Landscaping' },
-      '/mesa-landscaping': { city: 'Mesa', name: 'Mesa Landscaping' },
-      '/chandler-landscaping': { city: 'Chandler', name: 'Chandler Landscaping' },
-      '/tempe-landscaping': { city: 'Tempe', name: 'Tempe Landscaping' },
-      '/gilbert-landscaping': { city: 'Gilbert', name: 'Gilbert Landscaping' },
-      '/fountain-hills-landscaping': { city: 'Fountain Hills', name: 'Fountain Hills Landscaping' },
-      '/cave-creek-landscaping': { city: 'Cave Creek', name: 'Cave Creek Landscaping' }
-    };
-
-    var locationData = locationMap[pathname];
-    if (!locationData) return;
-
-    var schema = {
-      '@context': 'https://schema.org',
-      '@type': 'HomeAndConstructionBusiness',
-      '@id': (SITE_CONFIG.siteBaseUrl || window.location.origin) + pathname + '#local-business',
-      name: SITE_NAME + ' - ' + locationData.name,
-      url: (SITE_CONFIG.siteBaseUrl || window.location.origin) + pathname,
-      telephone: '+1-' + SITE_PHONE_RAW,
-      areaServed: locationData.city,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: SITE_ADDRESS_LINE1,
-        addressLocality: SITE_CITY,
-        addressRegion: SITE_STATE,
-        postalCode: SITE_ZIP,
-        addressCountry: 'US'
-      }
-    };
-
-    var existing = document.getElementById('location-business-schema');
-    if (existing) existing.remove();
-    var script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.id = 'location-business-schema';
-    script.text = JSON.stringify(schema);
-    document.head.appendChild(script);
-  }
-
   function enhanceAccessibilityAndMedia() {
     var notices = document.querySelectorAll('#form-success, #form-error, [data-resource-gate-success], [data-resource-gate-error]');
     notices.forEach(function (notice) {
@@ -2340,7 +2295,6 @@
   renderReviewCards();
   applyGoogleReviewSnapshot();
   applyTrustAssets();
-  injectLocationBusinessSchema();
   enhanceAccessibilityAndMedia();
   injectLocationProofPanels();
   applyFinancingNote();
