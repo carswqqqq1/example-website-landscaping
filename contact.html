@@ -24,9 +24,10 @@
   <link rel="canonical" href="https://demo.tryarroyo.com/contact" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerportfolio3" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innerportfolio3" />
-  <link rel="stylesheet" href="/pages.min.css?v=20261129innerportfolio3" />
+  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/slide10-640.avif 1200w, /img/projects/slide10-1280.avif 1630w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129innercontact2" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129innercontact2" />
+  <link rel="stylesheet" href="/pages.min.css?v=20261129innercontact2" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,16 +115,26 @@
   </nav>
 
   <main id="main-content">
-    <section class="page-hero page-hero--short contact-hero">
-      <div class="page-hero__bg page-hero__bg--contact"></div>
-      <div class="page-hero__overlay"></div>
-      <div class="container page-hero__inner">
-        <h1>Contact Mesa Wren Landscape Co.</h1>
-        <p>Have a general question about timing, service areas or how a project works? This page is the quickest way to reach the office.</p>
+    <section class="inner-hero" aria-labelledby="contact-heading">
+      <div class="inner-hero__inner">
+        <div class="inner-hero__content">
+          <h1 class="inner-hero__heading" id="contact-heading">Contact Mesa Wren Landscape Co.</h1>
+          <p class="inner-hero__sub">Have a general question about timing, service areas or how a project works? This page is the quickest way to reach the office.</p>
+          <div class="inner-hero__actions">
+            <a class="inner-hero__btn" href="#reach-office">Reach the office</a>
+          </div>
+        </div>
+        <figure class="inner-hero__media">
+          <picture>
+            <source type="image/avif" srcset="/img/projects/slide10-640.avif 1200w, /img/projects/slide10-1280.avif 1630w" sizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" />
+            <img class="inner-hero__photo" src="/img/projects/slide10.webp" width="1630" height="860" alt="A backyard pool with a boulder waterfall, two blue umbrellas, turf and desert plants below red rock mountains at sunset" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="page-section contact-main" aria-labelledby="contact-reach-title">
+    <section class="page-section contact-main" id="reach-office" aria-labelledby="contact-reach-title">
       <div class="container contact-layout">
         <div class="contact-reach reveal">
           <h2 class="section-title" id="contact-reach-title">Reach the office</h2>
@@ -251,7 +262,7 @@
     <a href="/free-consultation?source=contact_sticky&autostart=1" class="btn btn--outline-dark">Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129innerportfolio3" defer></script>
-  <script src="/script.min.js?v=20261129innerportfolio3" defer></script>
+  <script src="/site-config.js?v=20261129innercontact2" defer></script>
+  <script src="/script.min.js?v=20261129innercontact2" defer></script>
 </body>
 </html>

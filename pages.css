@@ -695,16 +695,6 @@
   .comparison-table--stack tr:last-child th { border-bottom: none; }
 }
 
-/* ----- 3.03 Contact hero: 640px file on phones ----- */
-.page-hero__bg--contact {
-  background-image: url('img/projects/water-feature-1280.avif');
-}
-@media (max-width: 768px) {
-  .page-hero__bg--contact {
-    background-image: url('img/projects/water-feature-640.avif');
-  }
-}
-
 /* ----- 3.08 Narrow screens: page-hero text and buttons stay inside the container ----- */
 .page-hero__inner { min-width: 0; }
 .page-hero h1,
@@ -720,7 +710,6 @@
 }
 
 /* ----- 5.09: /contact is for a general question; pricing is one separate path ----- */
-.page-hero--short { min-height: 300px; }
 .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 .contact-reach__list { margin: 1rem 0 0; display: grid; gap: .9rem; }
 .contact-reach__list > div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; padding-bottom: .9rem; border-bottom: 1px solid rgba(20, 20, 20, .1); }
@@ -741,7 +730,6 @@
 .contact-phase__row select { flex: 1 1 14rem; min-height: 48px; padding: 0 .8rem; border: 1.5px solid rgba(20, 20, 20, .18); border-radius: 8px; background: var(--white); font: inherit; }
 .contact-phase__note { margin-top: .6rem; color: var(--ink-faint); font-size: .88rem; line-height: 1.5; }
 @media (max-width: 768px) {
-  .page-hero--short { min-height: 0; padding-bottom: 1.5rem; }
   .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
   .contact-phase__row .btn { width: 100%; }
 }
