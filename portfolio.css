@@ -33,77 +33,6 @@
   background: var(--paper);
 }
 
-/* PAGE HERO */
-.pf-hero {
-  background: var(--paper);
-  padding-top: calc(98px + 3.5rem);
-  padding-bottom: 3.5rem;
-  border-bottom: 1px solid var(--paper-alt);
-}
-.pf-hero__back {
-  display: inline-block;
-  font-size: .8125rem;
-  font-weight: 500;
-  color: var(--ink-faint);
-  margin-bottom: 1.25rem;
-  transition: color .2s;
-  letter-spacing: .03em;
-}
-.pf-hero__back:hover { color: var(--green); }
-.pf-hero__title {
-  font-family: var(--font-head);
-  font-size: clamp(2.25rem, 4vw, 3.75rem);
-  font-weight: 400;
-  line-height: 1.15;
-  color: var(--ink);
-  margin-block: .5rem 1rem;
-}
-.pf-hero__sub {
-  font-size: 1rem;
-  color: var(--ink-light);
-  max-width: 560px;
-  line-height: 1.75;
-}
-.pf-hero__local {
-  margin-top: .9rem;
-  max-width: 720px;
-  font-size: .9rem;
-  line-height: 1.7;
-  color: var(--ink-faint);
-}
-.pf-hero__proof {
-  margin-top: 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .55rem;
-}
-.pf-hero__proof li {
-  display: inline-flex;
-  align-items: center;
-  gap: .42rem;
-  padding: .52rem .8rem;
-  background: #fff;
-  border: 1px solid #dfd5c7;
-  border-radius: 999px;
-  font-size: .77rem;
-  color: var(--ink-light);
-  line-height: 1.4;
-}
-.pf-hero__proof li::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--green);
-  flex-shrink: 0;
-}
-.pf-hero__actions {
-  margin-top: 1.15rem;
-  display: flex;
-  gap: .75rem;
-  flex-wrap: wrap;
-}
-
 /* FILTERS */
 .pf-filters {
   padding-block: 1.75rem;
@@ -664,35 +593,6 @@ body.has-pf-lightbox-open .scroll-top {
   }
   .portfolio-page .nav__logo-img { filter: none; }
   .portfolio-page .nav__burger span { background: var(--ink); }
-  .pf-hero {
-    padding-top: calc(90px + 2rem);
-    padding-bottom: 2.1rem;
-  }
-  .pf-hero__back {
-    margin-bottom: .9rem;
-  }
-  .pf-hero__title {
-    margin-block: .35rem .7rem;
-  }
-  .pf-hero__sub,
-  .pf-hero__local {
-    line-height: 1.58;
-  }
-  .pf-hero__proof {
-    margin-top: .85rem;
-    gap: .42rem;
-  }
-  .pf-hero__proof li {
-    padding: .42rem .66rem;
-    font-size: .72rem;
-  }
-  .pf-hero__actions {
-    margin-top: .9rem;
-    gap: .56rem;
-  }
-  .pf-hero__actions .btn {
-    min-height: 46px;
-  }
   .pf-grid { --pf-cols: 1; }
   .pf-filters {
     padding-block: .7rem;
@@ -753,17 +653,6 @@ body.has-pf-lightbox-open .scroll-top {
   .pf-cta__actions .btn {
     justify-content: center;
   }
-  .pf-hero__proof {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .pf-hero__actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .pf-hero__actions .btn {
-    justify-content: center;
-  }
   .pf-lightbox__dialog {
     grid-template-columns: 1fr;
     align-items: center;
@@ -790,10 +679,7 @@ body.has-pf-lightbox-open .scroll-top {
 }
 
 /* ----- 5.07 Portfolio: work on the first scroll, captions always visible ----- */
-.pf-hero--short { padding-top: calc(98px + 1.75rem); padding-bottom: 1.25rem; border-bottom: 0; }
-.pf-hero--short .pf-hero__title { font-weight: 600; margin-block: 0 .4rem; }
-.pf-hero--short .pf-hero__sub { max-width: 60ch; line-height: 1.6; }
-.pf-hero--short + .pf-filters { padding-block: .9rem; background: var(--paper); }
+.inner-hero + .pf-filters { padding-block: .9rem; background: var(--paper); }
 .pf-filter { box-shadow: none; transform: none; }
 .pf-filter:hover { transform: none; box-shadow: none; }
 .pf-filter.is-active { box-shadow: none; }
@@ -824,13 +710,8 @@ body.has-pf-lightbox-open .scroll-top {
   .pf-item__cap { opacity: 1; }
 }
 @media (max-width: 600px) {
-  .pf-hero--short { padding-top: calc(90px + 1rem); padding-bottom: .75rem; }
-  .pf-hero--short + .pf-filters { padding-block: .6rem; }
+  .inner-hero + .pf-filters { padding-block: .6rem; }
   .pf-grid-section { padding-top: .75rem; }
-}
-@media (max-height: 560px) and (orientation: landscape) {
-  .pf-hero--short { padding-top: calc(72px + .75rem); padding-bottom: .5rem; }
-  .pf-hero--short .pf-hero__title { font-size: 1.8rem; }
 }
 
 /* De-AI pass 2: labels in sentence case, no wide tracking */
@@ -841,3 +722,6 @@ body.has-pf-lightbox-open .scroll-top {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
+
+/* Inner hero crop: at the 21:9 tablet crop keep the lights and canopy, not the wall. */
+.inner-hero__photo[src*="pergola-lights"] { object-position: 50% 25%; }
