@@ -323,6 +323,27 @@ if (fs.existsSync(siteConfigPath)) {
   });
 }
 
+// 1.09: inner hero subtitles reserve their lines at tablet widths (styles.css, 701 to 1000px).
+// --sub-lines was measured in both fonts with one spare line. This is a tripwire, not a measurement:
+// at about 31.5 characters a line, it flags a subtitle that has grown past its reserved lines.
+{
+  htmlFiles.forEach((file) => {
+    const html = read(file);
+    const match = html.match(/<p class="inner-hero__sub"[^>]*>([\s\S]*?)<\/p>/);
+    if (!match) return;
+    const reserved = match[0].match(/--sub-lines:\s*(\d+)/);
+    if (!reserved) {
+      failures.push(`${file}: .inner-hero__sub needs style="--sub-lines:N" (see styles.css, tablet inner hero)`);
+      return;
+    }
+    const text = match[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    const estimate = Math.ceil(text.length / 31.5);
+    if (estimate > Number(reserved[1])) {
+      failures.push(`${file}: hero subtitle (${text.length} characters) may outgrow --sub-lines:${reserved[1]}; re-measure at 768 and raise it`);
+    }
+  });
+}
+
 // Output
 if (warnings.length) {
   console.warn('Site quality warnings:');
