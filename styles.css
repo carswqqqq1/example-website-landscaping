@@ -8038,6 +8038,14 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   .inner-hero__media { min-height: 0; aspect-ratio: 21 / 9; }
   .inner-hero__photo { border-radius: 6px; }
 }
+/* Above the tablet range: the same reserve as phones. The box is the same 20.6em as on phones, and
+   the font scales with the window but 1.6em stays one line, so a subtitle wraps to the same number of
+   lines here as on phones in either face. That's why it reuses --sub-lines-sm. Measured in both faces
+   and renderings, with and without one extra word, from 1001 to 1920px: every page's count matches its
+   phone count. Without it, an extra word moved services by 0.01 at 1001px when the font swapped. */
+@media (min-width: 1001px) {
+  .inner-hero__sub { min-height: calc(var(--sub-lines-sm, 0) * 1.6em); text-wrap: balance; }
+}
 /* Phones and tablets: the sample label sits at the top of the photo on a light pill. */
 @media (max-width: 1000px) {
   .inner-hero__caption {
