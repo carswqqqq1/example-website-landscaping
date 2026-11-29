@@ -144,11 +144,26 @@
 @font-face {
   font-family: 'Source Sans 3 Fallback';
   font-style: normal;
-  font-weight: 300 400;
+  font-weight: 300;
   src: local('Arial'), local('ArialMT'), local('Liberation Sans');
   size-adjust: 93.67%;
   ascent-override: 108.89%;
   descent-override: 42.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  /* Tuned up from the measured 93.67% so the inner hero subtitles (400, about 16px) break onto
+     the same lines in the fallback as in Source Sans 3. At 93.67% the irrigation, pergola,
+     hardscaping and about subtitles took one line fewer and grew when the font swapped in.
+     Ascent and descent are rescaled so the line box height stays the same. 300 keeps 93.67%. */
+  size-adjust: 96%;
+  ascent-override: 106.25%;
+  descent-override: 41.66%;
   line-gap-override: 0%;
 }
 
