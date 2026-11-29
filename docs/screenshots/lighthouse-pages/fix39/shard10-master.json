@@ -1,0 +1,4047 @@
+{
+ "/": [
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.5381,
+    "largest-contentful-paint": 2704.5381,
+    "total-blocking-time": 13.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1690.9947347481425,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.26905,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":219.85196942301025,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2032.41708057699,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      5
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      19,
+      30
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      39
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      21,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      46,
+      49
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      47,
+      54
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      53,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      53,
+      60
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      103,
+      150
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      103,
+      151
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      103,
+      152
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      103,
+      153
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      120,
+      120
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      158,
+      161
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      158,
+      162
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      159,
+      163
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      159,
+      163
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      160,
+      164
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      160,
+      164
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      186
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      184,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      189
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      185,
+      189
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":452},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 122,
+     "lcp": 122,
+     "dcl": 0,
+     "load": 159
+    },
+    "cpu": 1032.528000000002,
+    "lt": [
+     [
+      "/",
+      847,
+      83
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      3766,
+      77
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      379
+     ],
+     [
+      "styleLayout",
+      329
+     ],
+     [
+      "paintCompositeRender",
+      127
+     ],
+     [
+      "scriptEvaluation",
+      118
+     ],
+     [
+      "parseHTML",
+      46
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "garbageCollection",
+      8
+     ]
+    ],
+    "obs2": {
+     "fp": 122,
+     "si": 596,
+     "lastVisual": 2498
+    },
+    "tti": 3367.320132500001,
+    "boot": [
+     [
+      "/",
+      616,
+      37
+     ],
+     [
+      "Unattributable",
+      201,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      169,
+      60
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.3757,
+    "largest-contentful-paint": 2703.3757,
+    "total-blocking-time": 18,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1687.9736151426139,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.68785,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":172.31927241596532,\"percent\":\"6%\"},{\"phase\":\"Load Time\",\"timing\":147.1449366277102,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":1932.2236409563245,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      4
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      25,
+      31
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      38
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      38
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      44
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      44,
+      47
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      48,
+      50
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      52,
+      61
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      96,
+      148
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      96,
+      149
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      96,
+      150
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      96,
+      151
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      115,
+      115
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      156,
+      158
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      157,
+      160
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      157,
+      160
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      157,
+      160
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      157,
+      160
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      157,
+      161
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      183,
+      185
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      183,
+      187
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      183,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      188
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      184,
+      188
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":452},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 111,
+     "lcp": 111,
+     "dcl": 0,
+     "load": 157
+    },
+    "cpu": 1034.636000000002,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      3762,
+      86
+     ],
+     [
+      "/",
+      801,
+      76
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      390
+     ],
+     [
+      "styleLayout",
+      324
+     ],
+     [
+      "paintCompositeRender",
+      119
+     ],
+     [
+      "scriptEvaluation",
+      113
+     ],
+     [
+      "parseHTML",
+      54
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ],
+     [
+      "garbageCollection",
+      7
+     ]
+    ],
+    "obs2": {
+     "fp": 111,
+     "si": 589,
+     "lastVisual": 2494
+    },
+    "tti": 3373.0363525000002,
+    "boot": [
+     [
+      "/",
+      583,
+      23
+     ],
+     [
+      "Unattributable",
+      220,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      186,
+      80
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.3925,
+    "largest-contentful-paint": 2703.3925,
+    "total-blocking-time": 12.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1697.3696029850819,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.69625,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":18.240322106521205,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":503.01421089991106,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1730.4417169935678,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      4
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      21,
+      44
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      43
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      43
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      24,
+      44
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      49,
+      57
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      56,
+      58
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      62,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      62,
+      69
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      108,
+      151
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      108,
+      152
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      108,
+      153
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      108,
+      153
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      122,
+      122
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      158,
+      161
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      159,
+      163
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      159,
+      164
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      160,
+      164
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      160,
+      164
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      161,
+      164
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      185,
+      190
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      185,
+      192
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      185,
+      192
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      188,
+      192
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      188,
+      193
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":452},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 125,
+     "lcp": 125,
+     "dcl": 0,
+     "load": 159
+    },
+    "cpu": 982.1840000000025,
+    "lt": [
+     [
+      "/",
+      756,
+      85
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      3762,
+      75
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      341
+     ],
+     [
+      "styleLayout",
+      331
+     ],
+     [
+      "paintCompositeRender",
+      125
+     ],
+     [
+      "scriptEvaluation",
+      112
+     ],
+     [
+      "parseHTML",
+      39
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "garbageCollection",
+      11
+     ]
+    ],
+    "obs2": {
+     "fp": 125,
+     "si": 603,
+     "lastVisual": 2501
+    },
+    "tti": 3362.0838125,
+    "boot": [
+     [
+      "/",
+      605,
+      39
+     ],
+     [
+      "Unattributable",
+      188,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      163,
+      62
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1202.9436,
+    "largest-contentful-paint": 2702.9436,
+    "total-blocking-time": 12.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1663.2831906088472,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.4718,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":198.9622787981736,\"percent\":\"7%\"},{\"phase\":\"Load Time\",\"timing\":159.82278688313068,\"percent\":\"6%\"},{\"phase\":\"Render Delay\",\"timing\":1892.686734318696,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      5
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      28,
+      35
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      34
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      44
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      50,
+      53
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      51,
+      57
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      55,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      55,
+      61
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      99,
+      146
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      100,
+      147
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      100,
+      147
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      100,
+      148
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      119,
+      119
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      153,
+      155
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      154,
+      157
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      154,
+      158
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      154,
+      158
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      154,
+      161
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      154,
+      162
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      178,
+      183
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      178,
+      182
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      179,
+      183
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      180,
+      183
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      180,
+      183
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":451},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":151}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 117,
+     "lcp": 117,
+     "dcl": 139,
+     "load": 154
+    },
+    "cpu": 892.3880000000016,
+    "lt": [
+     [
+      "/",
+      820,
+      82
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      3760,
+      75
+     ],
+     [
+      "Unattributable",
+      751,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      323
+     ],
+     [
+      "styleLayout",
+      310
+     ],
+     [
+      "paintCompositeRender",
+      93
+     ],
+     [
+      "scriptEvaluation",
+      86
+     ],
+     [
+      "parseHTML",
+      49
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "garbageCollection",
+      6
+     ]
+    ],
+    "obs2": {
+     "fp": 117,
+     "si": 591,
+     "lastVisual": 2494
+    },
+    "tti": 3360.81567,
+    "boot": [
+     [
+      "/",
+      515,
+      21
+     ],
+     [
+      "Unattributable",
+      191,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      163,
+      54
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.4634,
+    "largest-contentful-paint": 2704.4634,
+    "total-blocking-time": 14,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1657.5206846953583,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2317,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":64.90232682902689,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":168.97338705487812,\"percent\":\"6%\"},{\"phase\":\"Render Delay\",\"timing\":2018.3559861160952,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      4
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      21,
+      28
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      37
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      25
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      34
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      22,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      46,
+      55
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      47,
+      56
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      49,
+      54
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      60
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      138
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      141
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      142
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      143
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      107,
+      107
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      148,
+      149
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      148,
+      153
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      148,
+      154
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      149,
+      154
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      149,
+      154
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      149,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      173,
+      177
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      173,
+      177
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      173,
+      178
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      174,
+      178
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      174,
+      179
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":452},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 149
+    },
+    "cpu": 995.9360000000015,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      3766,
+      78
+     ],
+     [
+      "/",
+      799,
+      70
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      376
+     ],
+     [
+      "styleLayout",
+      323
+     ],
+     [
+      "paintCompositeRender",
+      129
+     ],
+     [
+      "scriptEvaluation",
+      95
+     ],
+     [
+      "parseHTML",
+      44
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "garbageCollection",
+      9
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 589,
+     "lastVisual": 2474
+    },
+    "tti": 3368.109105,
+    "boot": [
+     [
+      "/",
+      584,
+      26
+     ],
+     [
+      "Unattributable",
+      193,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      169,
+      60
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 93,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.76,
+     "w": 25,
+     "dv": "3.1 s",
+     "items": []
+    },
+    "speed-index": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1522.35,
+    "largest-contentful-paint": 3080.3500000000004,
+    "total-blocking-time": 37.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 2020.6675873610652,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.675,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":240.43597434615214,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2387.2390256538483,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      4
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      20,
+      34
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      46
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      46
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      49,
+      53
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      49,
+      55
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      50,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      59
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      74,
+      74
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      137,
+      141
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      137,
+      145
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      138,
+      140
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      138,
+      141
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      139,
+      141
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      139,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      152,
+      157
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      152,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      153,
+      159
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      153,
+      160
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      154,
+      160
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":453},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 155,
+     "lcp": 155,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 954.6359999999997,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      3616,
+      125
+     ],
+     [
+      "Unattributable",
+      753,
+      69
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      336
+     ],
+     [
+      "styleLayout",
+      327
+     ],
+     [
+      "paintCompositeRender",
+      111
+     ],
+     [
+      "scriptEvaluation",
+      97
+     ],
+     [
+      "parseHTML",
+      50
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "garbageCollection",
+      12
+     ]
+    ],
+    "obs2": {
+     "fp": 155,
+     "si": 597,
+     "lastVisual": 2500
+    },
+    "tti": 3332.4387500000003,
+    "boot": [
+     [
+      "/",
+      461,
+      30
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      284,
+      52
+     ],
+     [
+      "Unattributable",
+      181,
+      5
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-209-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.1026,
+    "largest-contentful-paint": 2703.1026,
+    "total-blocking-time": 17.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1709.0899426837284,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":413,\"bottom\":928,\"left\":0,\"right\":412,\"width\":412,\"height\":515},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-m-768-q32.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.5513,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":207.83428898816936,\"percent\":\"8%\"},{\"phase\":\"Load Time\",\"timing\":186.12660760977565,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":1857.590403402055,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      10
+     ],
+     [
+      "/img/projects/hero-2-m-768-q32.avif",
+      "Image",
+      "High",
+      88,
+      30,
+      39
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      56
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      38
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      59,
+      62
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      59,
+      63
+     ],
+     [
+      "/projects-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      1,
+      59,
+      66
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      59,
+      69
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      102,
+      152
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      102,
+      153
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      102,
+      154
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      102,
+      155
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      122,
+      122
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      161,
+      162
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "Low",
+      54,
+      161,
+      164
+     ],
+     [
+      "/img/projects/water-feature-768.avif",
+      "Image",
+      "Low",
+      80,
+      161,
+      164
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      161,
+      164
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      162,
+      164
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      162,
+      164
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      183,
+      188
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      184,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      188
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      184,
+      190
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":452},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 126,
+     "lcp": 126,
+     "dcl": 0,
+     "load": 162
+    },
+    "cpu": 957.3880000000021,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      3761,
+      85
+     ],
+     [
+      "Unattributable",
+      752,
+      74
+     ],
+     [
+      "/",
+      827,
+      69
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      376
+     ],
+     [
+      "styleLayout",
+      290
+     ],
+     [
+      "scriptEvaluation",
+      116
+     ],
+     [
+      "paintCompositeRender",
+      106
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "garbageCollection",
+      7
+     ]
+    ],
+    "obs2": {
+     "fp": 126,
+     "si": 599,
+     "lastVisual": 2503
+    },
+    "tti": 3371.264845,
+    "boot": [
+     [
+      "/",
+      528,
+      23
+     ],
+     [
+      "Unattributable",
+      213,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      195,
+      81
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/yard-maintenance": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.88,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1877.8793,
+    "largest-contentful-paint": 2648.1982499999995,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1877.8793,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.43965000000003,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":177.2327276867892,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":2016.5258723132101,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      31
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      19,
+      31
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      39
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      23,
+      45
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      30,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      30,
+      40
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      31,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      80,
+      84
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      80,
+      84
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      80,
+      84
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      80,
+      84
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1054},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 132,
+     "lcp": 132,
+     "dcl": 0,
+     "load": 91
+    },
+    "cpu": 420.7880000000005,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2572,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      195
+     ],
+     [
+      "styleLayout",
+      121
+     ],
+     [
+      "scriptEvaluation",
+      53
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      16
+     ],
+     [
+      "scriptParseCompile",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 132,
+     "si": 271,
+     "lastVisual": 2446
+    },
+    "tti": 2648.1982499999995,
+    "boot": [
+     [
+      "Unattributable",
+      150,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      141,
+      30
+     ],
+     [
+      "/yard-maintenance",
+      104,
+      7
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1658.4813,
+    "largest-contentful-paint": 2603.1355,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1658.4813,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.8271,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":50.32000910455491,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":347.4400924199122,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1752.5482984755326,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      28
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      21,
+      36
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      33
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      28,
+      38
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      28,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      71,
+      77
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      73,
+      77
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      73,
+      79
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      92,
+      93
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 102
+    },
+    "cpu": 444.476,
+    "lt": [
+     [
+      "/yard-maintenance",
+      618,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      167
+     ],
+     [
+      "styleLayout",
+      152
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 253,
+     "lastVisual": 2426
+    },
+    "tti": 2603.1355000000003,
+    "boot": [
+     [
+      "/yard-maintenance",
+      206,
+      8
+     ],
+     [
+      "Unattributable",
+      108,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      89,
+      40
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1662.3374999999999,
+    "largest-contentful-paint": 2608.45,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1662.3374999999999,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.1125,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":48.21702091529721,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":628.8846897769909,\"percent\":\"24%\"},{\"phase\":\"Render Delay\",\"timing\":1477.2357893077117,\"percent\":\"57%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      25
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      18,
+      42
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      18,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      27
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      19,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      24,
+      31
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      25,
+      31
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      25,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      68,
+      72
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      68,
+      72
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      68,
+      73
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      92,
+      93
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 99,
+     "lcp": 99,
+     "dcl": 0,
+     "load": 101
+    },
+    "cpu": 436.9000000000005,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      203
+     ],
+     [
+      "styleLayout",
+      131
+     ],
+     [
+      "scriptEvaluation",
+      51
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "parseHTML",
+      14
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 99,
+     "si": 233,
+     "lastVisual": 2414
+    },
+    "tti": 2608.45,
+    "boot": [
+     [
+      "/yard-maintenance",
+      176,
+      7
+     ],
+     [
+      "Unattributable",
+      149,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      90,
+      36
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1661.124,
+    "largest-contentful-paint": 2600.1240000000003,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1661.124,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.708,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":26.46455880282656,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":698.0434159190186,\"percent\":\"27%\"},{\"phase\":\"Render Delay\",\"timing\":1421.908025278155,\"percent\":\"55%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      28
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      19,
+      48
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      25
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      36
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      20,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      26,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      26,
+      40
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      28,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      74,
+      81
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      77,
+      81
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      77,
+      81
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      99
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 107,
+     "lcp": 107,
+     "dcl": 0,
+     "load": 105
+    },
+    "cpu": 480.5800000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      191
+     ],
+     [
+      "other",
+      173
+     ],
+     [
+      "scriptEvaluation",
+      52
+     ],
+     [
+      "parseHTML",
+      36
+     ],
+     [
+      "scriptParseCompile",
+      15
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 107,
+     "si": 246,
+     "lastVisual": 2420
+    },
+    "tti": 2600.1240000000003,
+    "boot": [
+     [
+      "/yard-maintenance",
+      252,
+      7
+     ],
+     [
+      "Unattributable",
+      115,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      84,
+      37
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.84,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1655.2503,
+    "largest-contentful-paint": 2756.0004,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1655.2503,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.7501,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":97.05816181536898,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":400.8114794007972,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1806.3806587838337,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      28
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      22,
+      38
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      38
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      23,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      28,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      29,
+      39
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      32,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      68,
+      73
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      68,
+      73
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      70,
+      73
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      96
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 114,
+     "lcp": 114,
+     "dcl": 0,
+     "load": 101
+    },
+    "cpu": 449.89599999999996,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      182
+     ],
+     [
+      "other",
+      141
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "scriptParseCompile",
+      33
+     ],
+     [
+      "parseHTML",
+      23
+     ],
+     [
+      "paintCompositeRender",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 114,
+     "si": 249,
+     "lastVisual": 2422
+    },
+    "tti": 2756.0004,
+    "boot": [
+     [
+      "/yard-maintenance",
+      235,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      105,
+      43
+     ],
+     [
+      "Unattributable",
+      92,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.88,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1875.7307999999998,
+    "largest-contentful-paint": 2654.327,
+    "total-blocking-time": 17,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1875.7307999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.8654,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":130.55003149286688,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":2070.9115685071333,\"percent\":\"78%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      18
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      30
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      19,
+      30
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      38
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      37
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      30,
+      43
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      31,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      85,
+      91
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      85,
+      91
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      86,
+      91
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      86,
+      91
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1053},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 141,
+     "lcp": 141,
+     "dcl": 0,
+     "load": 100
+    },
+    "cpu": 439.25200000000007,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2564,
+      67
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      172
+     ],
+     [
+      "styleLayout",
+      141
+     ],
+     [
+      "scriptEvaluation",
+      52
+     ],
+     [
+      "parseHTML",
+      30
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 141,
+     "si": 281,
+     "lastVisual": 2455
+    },
+    "tti": 2654.327,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      159,
+      37
+     ],
+     [
+      "/yard-maintenance",
+      119,
+      7
+     ],
+     [
+      "Unattributable",
+      117,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 10,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "speed-index": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1976.1859,
+    "largest-contentful-paint": 2795.3718,
+    "total-blocking-time": 14,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1976.1859,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.59295,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":62.36173102612122,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":437.90752760843634,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1842.5095913654422,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      32
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      23,
+      43
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      32,
+      46
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      32,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      87,
+      91
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      88,
+      92
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      88,
+      92
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      89,
+      92
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1053},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 128,
+     "lcp": 128,
+     "dcl": 86,
+     "load": 99
+    },
+    "cpu": 396.32800000000015,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2710,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      158
+     ],
+     [
+      "styleLayout",
+      136
+     ],
+     [
+      "scriptEvaluation",
+      48
+     ],
+     [
+      "parseHTML",
+      24
+     ],
+     [
+      "scriptParseCompile",
+      18
+     ],
+     [
+      "paintCompositeRender",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 128,
+     "si": 248,
+     "lastVisual": 2442
+    },
+    "tti": 2795.3718,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      154,
+      30
+     ],
+     [
+      "Unattributable",
+      106,
+      3
+     ],
+     [
+      "/yard-maintenance",
+      102,
+      7
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
