@@ -1,0 +1,55 @@
+name: Inner page screenshots (temporary)
+
+# Temporary helper: screenshots and layout shift for every page that uses the shared
+# inner hero, on master and on this branch. Removed before review.
+on:
+  push:
+    branches: [claude/project-thread-r551in-inner-contact]
+    paths-ignore:
+      - 'docs/screenshots/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inner-shots-${{ github.ref }}-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { page: /contact, out: docs/screenshots/inner-contact, name: contact }
+          - { page: /services, out: docs/screenshots/inner-contact/shared-services, name: services }
+          - { page: /about, out: docs/screenshots/inner-contact/shared-about, name: about }
+          - { page: /portfolio, out: docs/screenshots/inner-contact/shared-portfolio, name: portfolio }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          path: .before
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - name: Shoot
+        run: node .github/shots/inner-shots.js .before . ${{ matrix.out }} ${{ matrix.page }}
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ${{ matrix.out }}
+          git commit -m "Inner ${{ matrix.name }} shots for $(git rev-parse --short HEAD)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
