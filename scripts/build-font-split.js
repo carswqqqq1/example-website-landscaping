@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Splits fonts.css into two sheets, so on the pages that use them only the two preloaded
-// weights (Alegreya 500 and Source Sans 3 400) can download before the first paint.
+// Splits fonts.css into two sheets, so on the pages that use them only the three preloaded
+// weights (Alegreya 500, Source Sans 3 400 and Source Sans 3 600) can download before the first paint.
 //
-//   fonts-home.css  the two preloaded faces, a placeholder for every other web font face,
+//   fonts-home.css  the three preloaded faces, a placeholder for every other web font face,
 //                   and the matched fallback faces. Linked in the head of 39 pages: the
 //                   homepage, about, portfolio, services, all nine service pages and most
 //                   city and guide pages (grep -l fonts-home.min.css *.html services/*.html).
@@ -26,8 +26,9 @@ const ROOT = path.resolve(__dirname, '..');
 const SOURCE = path.join(ROOT, 'fonts.css');
 const LEAD = path.join(ROOT, 'fonts-home.css');
 const LATE = path.join(ROOT, 'fonts-late.css');
-// Must match the two <link rel="preload" as="font"> lines on every page that links fonts-home.css.
-const PRELOADED = new Set(['Alegreya|normal|500', 'Source Sans 3|normal|400']);
+// Must match the three <link rel="preload" as="font"> lines on every page that links fonts-home.css.
+// Source Sans 3 600 is the button and label weight, so buttons draw in the brand face from the first paint.
+const PRELOADED = new Set(['Alegreya|normal|500', 'Source Sans 3|normal|400', 'Source Sans 3|normal|600']);
 const PLACEHOLDER_RANGE = 'U+E000';
 const HEADER = '/* Generated from fonts.css by scripts/build-font-split.js. Edit fonts.css and run npm run build:css. */\n';
 
