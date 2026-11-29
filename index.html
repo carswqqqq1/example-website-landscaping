@@ -33,13 +33,20 @@
   <link rel="canonical" href="https://demo.tryarroyo.com/" />
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/" />
   <link rel="preload" as="image" href="/img/projects/hero-2-2880.avif" type="image/avif" media="(min-width: 701px)" fetchpriority="high" />
-  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/hero-2-m-768.avif 768w, /img/projects/hero-2-m.avif 1290w" imagesizes="100vw" media="(max-width: 700px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/hero-2-m-768-q32.avif 768w, /img/projects/hero-2-m.avif 1290w" imagesizes="100vw" media="(max-width: 700px)" fetchpriority="high" />
   <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="preconnect" href="https://www.google-analytics.com" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129lighthouse" />
+  <link rel="stylesheet" href="/fonts-home.min.css?v=20261129lighthouse" />
   <link rel="stylesheet" href="/styles.min.css?v=20261129lighthouse" />
+  <script>
+    /* Only the hero photo and the two preloaded fonts load before the first paint. The other font weights
+       (fonts-late.css) and the photos just below the hero (data-srcset) wait for the load event. */
+    addEventListener('load',function(){var d=document,l=d.createElement('link');l.rel='stylesheet';l.href='/fonts-late.min.css?v=20261129lighthouse';d.head.appendChild(l);
+      [].forEach.call(d.querySelectorAll('img[data-srcset]'),function(i){i.srcset=i.getAttribute('data-srcset');i.src=i.getAttribute('data-src');i.removeAttribute('data-srcset');i.removeAttribute('data-src')})});
+  </script>
+  <noscript><link rel="stylesheet" href="/fonts-late.min.css?v=20261129lighthouse" /><style>img[data-srcset]{display:none}</style></noscript>
   <!-- Logo splash: shown once per session, fixed overlay (no layout shift), off without JS -->
   <style>
     #splash{display:none;position:fixed;inset:0;z-index:99999;align-items:center;justify-content:center;background:#102d22}
@@ -305,7 +312,7 @@
         </div>
         <figure class="hero__media">
           <picture>
-            <source media="(max-width: 700px)" type="image/avif" srcset="/img/projects/hero-2-m-768.avif 768w, /img/projects/hero-2-m.avif 1290w" sizes="100vw" width="1290" height="2150" />
+            <source media="(max-width: 700px)" type="image/avif" srcset="/img/projects/hero-2-m-768-q32.avif 768w, /img/projects/hero-2-m.avif 1290w" sizes="100vw" width="1290" height="2150" />
             <source media="(max-width: 700px)" type="image/webp" srcset="/img/projects/hero-2-m.webp" width="1290" height="2150" />
             <source type="image/avif" srcset="/img/projects/hero-2-2880.avif" width="2880" height="1620" />
             <img class="hero__photo" src="/img/projects/hero-2-2880.webp" width="2880" height="1620" alt="A stone patio with a long dining table under a vine-covered pergola, with agaves and ornamental grasses beyond" fetchpriority="high" decoding="async" />
@@ -421,26 +428,26 @@
         </header>
       </div>
       <figure class="finished-photo finished-photo--bleed reveal reveal--fade">
-        <img src="img/projects/slide1-1280.avif" srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="100vw" alt="Pool and cabana with a fireplace under tall palms at sunset" class="finished-photo__image" loading="lazy" decoding="async" width="1630" height="860" />
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide1-1280.avif" data-srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="100vw" alt="Pool and cabana with a fireplace under tall palms at sunset" class="finished-photo__image" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide1-1280.avif" srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="100vw" alt="Pool and cabana with a fireplace under tall palms at sunset" class="finished-photo__image" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
         <figcaption class="finished-photo__caption"><strong>Pool Cabana &amp; Fireplace</strong><span>Paradise Valley, AZ &middot; Example project</span></figcaption>
       </figure>
       <div class="portfolio__grid portfolio__grid--editorial container">
         <figure class="portfolio__item portfolio__item--tall reveal reveal--d1">
-          <img src="img/projects/water-feature-1280.avif" srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 380px" alt="Stone bowl fountain on a paver entry walk with desert and flowering plants" loading="lazy" decoding="async" width="1280" height="1920" />
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 1920'%3E%3C/svg%3E" data-src="img/projects/water-feature-1280.avif" data-srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 380px" alt="Stone bowl fountain on a paver entry walk with desert and flowering plants" loading="lazy" decoding="async" width="1280" height="1920" /><noscript><img src="img/projects/water-feature-1280.avif" srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 380px" alt="Stone bowl fountain on a paver entry walk with desert and flowering plants" loading="lazy" decoding="async" width="1280" height="1920" /></noscript>
           <figcaption class="portfolio__caption">
             <span class="portfolio__tag">Entry Bowl Fountain</span>
             <span>Scottsdale, AZ</span>
           </figcaption>
         </figure>
         <figure class="portfolio__item portfolio__item--wide reveal reveal--d2">
-          <img src="img/projects/slide7-1280.avif" srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 700px) 100vw, 760px" alt="Backyard with a gravel island, palms and a turf border in Chandler" loading="lazy" decoding="async" width="1630" height="860" />
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide7-1280.avif" data-srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 700px) 100vw, 760px" alt="Backyard with a gravel island, palms and a turf border in Chandler" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide7-1280.avif" srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 700px) 100vw, 760px" alt="Backyard with a gravel island, palms and a turf border in Chandler" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           <figcaption class="portfolio__caption">
             <span class="portfolio__tag">Desert Backyard</span>
             <span>Chandler, AZ</span>
           </figcaption>
         </figure>
         <figure class="portfolio__item portfolio__item--wide reveal reveal--d3">
-          <img src="img/projects/fireplace-1280.avif" srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 760px" alt="Covered patio with a fireplace, paver floor, and lounge seating" loading="lazy" decoding="async" width="1280" height="852" />
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 852'%3E%3C/svg%3E" data-src="img/projects/fireplace-1280.avif" data-srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 760px" alt="Covered patio with a fireplace, paver floor, and lounge seating" loading="lazy" decoding="async" width="1280" height="852" /><noscript><img src="img/projects/fireplace-1280.avif" srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 700px) 100vw, 760px" alt="Covered patio with a fireplace, paver floor, and lounge seating" loading="lazy" decoding="async" width="1280" height="852" /></noscript>
           <figcaption class="portfolio__caption">
             <span class="portfolio__tag">Covered Fireplace Patio</span>
             <span>Scottsdale, AZ</span>
@@ -484,7 +491,7 @@
             <p class="services__intro">Pick the service closest to your yard. Each page lists typical scope, planning ranges and example projects.</p>
             <a href="/free-consultation?source=homepage_services&autostart=1" class="btn btn--dark">Get a Free Quote</a>
             <figure class="services__photo">
-              <img src="img/projects/slide2-1280.avif" srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 40vw" alt="Paver deck with a stone spillway wall pouring into a lit plunge pool" loading="lazy" decoding="async" width="1280" height="675" />
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E" data-src="img/projects/slide2-1280.avif" data-srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 40vw" alt="Paver deck with a stone spillway wall pouring into a lit plunge pool" loading="lazy" decoding="async" width="1280" height="675" /><noscript><img src="img/projects/slide2-1280.avif" srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 40vw" alt="Paver deck with a stone spillway wall pouring into a lit plunge pool" loading="lazy" decoding="async" width="1280" height="675" /></noscript>
               <figcaption>Spillway wall and paver deck, Scottsdale. Example project.</figcaption>
             </figure>
           </div>
