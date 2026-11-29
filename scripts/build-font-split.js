@@ -3,8 +3,9 @@
 // weights (Alegreya 500 and Source Sans 3 400) can download before the first paint.
 //
 //   fonts-home.css  the two preloaded faces, a placeholder for every other web font face,
-//                   and the matched fallback faces. Linked in the head of the homepage,
-//                   about, portfolio, services and five service pages.
+//                   and the matched fallback faces. Linked in the head of 39 pages: the
+//                   homepage, about, portfolio, services, all nine service pages and most
+//                   city and guide pages (grep -l fonts-home.min.css *.html services/*.html).
 //   fonts-late.css  every other web font face. Those pages add it after the load event.
 //
 // A placeholder has the same family, weight and style as the face it stands in for, but its
