@@ -7674,16 +7674,30 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   .hero.hero--split .hero__heading { font-size: clamp(2.3rem, 4vw, 3.6rem); }
   .hero.hero--split .hero__actions { margin-top: 1.5rem; }
 }
+/* Tablets: stack the words over the wide photo, both inside the page margins,
+   so the photo keeps its landscape shape instead of a tall sliver off the edge. */
 @media (min-width: 701px) and (max-width: 1000px) {
-  .hero--split .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+  .hero.hero--split { min-height: 0; }
+  .hero--split .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.25rem;
+    padding: 112px var(--dp-gutter) 2.5rem;
+  }
+  .hero.hero--split .hero__inner .hero__content { max-width: 40rem; }
+  .hero--split .hero__media { min-height: 0; aspect-ratio: 16 / 9; }
+  .hero--split .hero__photo { border-radius: 6px; object-position: 50% 55%; }
+}
+/* Phones and tablets: the sample label sits at the top of the photo, so it shows on the first screen. */
+@media (max-width: 1000px) {
+  .hero--split .hero__caption { top: .75rem; bottom: auto; }
 }
 /* Phones: words first, then the portrait crop at full width. */
 @media (max-width: 700px) {
   .hero.hero--split { min-height: 0; }
   .hero--split .hero__inner {
     grid-template-columns: minmax(0, 1fr);
-    gap: 1.75rem;
-    padding: 96px var(--dp-gutter) 0;
+    gap: 1.5rem;
+    padding: 92px var(--dp-gutter) 0;
   }
   .hero.hero--split .hero__heading { font-size: clamp(2.25rem, 9.5vw, 2.9rem); margin-bottom: 1rem; }
   .hero.hero--split .hero__actions { margin-top: 1.5rem; }
