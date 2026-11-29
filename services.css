@@ -1171,3 +1171,7 @@
   background: transparent;
   box-shadow: none;
 }
+
+/* Pergola page header: at the 21:9 tablet and 3:2 phone crops keep the lights and canopy, not the wall.
+   Same crop the portfolio header used for this photo. */
+.inner-hero__photo[src*="pergola-lights"] { object-position: 50% 25%; }
