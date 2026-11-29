@@ -41,20 +41,24 @@ for (const budget of imageBudgets) {
 }
 
 const indexHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const heroSlides = [...indexHtml.matchAll(/<div\b[^>]*>/g)]
-  .map((match) => match[0])
-  .filter((tag) => {
-    const classMatch = tag.match(/\bclass="([^"]*)"/i);
-    return classMatch && classMatch[1].split(/\s+/).includes('hero__slide');
-  });
-const eagerHeroSlides = heroSlides.filter((tag) => /style="[^"]*background-image/i.test(tag) || /class="[^"]*hero__slide--first/i.test(tag));
-const deferredHeroSlides = heroSlides.filter((tag) => /data-hero-image-avif=/i.test(tag) && !eagerHeroSlides.includes(tag));
-
-if (heroSlides.length > 1 && eagerHeroSlides.length !== 1) {
-  failures.push(`index.html eagerly declares ${eagerHeroSlides.length} hero backgrounds (expected exactly 1)`);
+// The homepage hero is one photo in a <picture>, not a rotator: one eager image, preloaded, with its size set.
+const heroPhotos = [...indexHtml.matchAll(/<img\b[^>]*class="[^"]*\bhero__photo\b[^"]*"[^>]*>/g)].map((match) => match[0]);
+if (heroPhotos.length !== 1) {
+  failures.push(`index.html has ${heroPhotos.length} hero photos (expected exactly 1)`);
+} else {
+  const tag = heroPhotos[0];
+  if (/\bloading="lazy"/i.test(tag)) failures.push('index.html hero photo must not be lazy loaded');
+  if (!/\bwidth="\d+"/i.test(tag) || !/\bheight="\d+"/i.test(tag)) failures.push('index.html hero photo needs width and height');
 }
-if (heroSlides.length > 1 && deferredHeroSlides.length !== heroSlides.length - 1) {
-  failures.push('index.html must defer every non-active hero background with data-hero-image attributes');
+if (/class="[^"]*\bhero__slide\b/.test(indexHtml)) {
+  failures.push('index.html still has hero__slide markup from the old rotator');
+}
+const heroPreloads = [...indexHtml.matchAll(/<link\b[^>]*rel="preload"[^>]*as="image"[^>]*>/g)].map((match) => match[0]);
+for (const tag of heroPreloads) {
+  const href = (tag.match(/\bhref="([^"]+)"/) || [])[1];
+  if (href && !fs.existsSync(path.join(root, href.replace(/^\//, '')))) {
+    failures.push(`index.html preloads ${href}, which does not exist`);
+  }
 }
 
 if (failures.length) {
