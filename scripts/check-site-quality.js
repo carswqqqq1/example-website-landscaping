@@ -323,8 +323,8 @@ if (fs.existsSync(siteConfigPath)) {
   });
 }
 
-// 1.09: inner hero subtitles reserve their lines on tablets (--sub-lines, 701 to 1000px) and phones
-// (--sub-lines-sm, up to 700px). Both were measured in both fonts with one spare line. This is a tripwire,
+// 1.09: inner hero subtitles reserve their lines on tablets (--sub-lines, 701 to 1000px), and on phones
+// and desktops (--sub-lines-sm, up to 700px and from 1001px, where the box is the same 20.6em). Both were measured in both fonts with one spare line. This is a tripwire,
 // not a measurement: at about 31.5 characters a line on tablets and 40.5 on phones, it flags a subtitle
 // that has grown past its reserved lines.
 {
@@ -333,7 +333,7 @@ if (fs.existsSync(siteConfigPath)) {
     const match = html.match(/<p class="inner-hero__sub"[^>]*>([\s\S]*?)<\/p>/);
     if (!match) return;
     const text = match[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-    [['--sub-lines', 31.5, '768', 'tablet'], ['--sub-lines-sm', 40.5, '390', 'phone']].forEach(([prop, perLine, width, label]) => {
+    [['--sub-lines', 31.5, '768', 'tablet'], ['--sub-lines-sm', 40.5, '390 and 1001', 'phone and desktop']].forEach(([prop, perLine, width, label]) => {
       const reserved = match[0].match(new RegExp(prop + ':\\s*(\\d+)'));
       if (!reserved) {
         failures.push(`${file}: .inner-hero__sub needs ${prop}:N in its style (see styles.css, ${label} inner hero)`);

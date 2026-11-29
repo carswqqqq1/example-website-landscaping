@@ -41,11 +41,13 @@ function serve(root, fontDelay, extra) {
 }
 
 const RUNS = +(process.env.RUNS || 3);
-const VIEWPORTS = [
+const ALL_VIEWPORTS = [
   { name: '390', width: 390, height: 844, scale: 2, mobile: true },
   { name: '768', width: 768, height: 1024, scale: 1, mobile: false },
+  { name: '1001', width: 1001, height: 900, scale: 1, mobile: false },
   { name: '1440', width: 1440, height: 900, scale: 1, mobile: false }
 ];
+const VIEWPORTS = ALL_VIEWPORTS.filter((v) => (process.env.VPS || '390,768,1440').split(',').includes(v.name));
 const MODES = [
   { name: 'slow4g-cpu4x', fontDelay: 0, throttle: true, runs: RUNS, settle: 9000 },
   { name: 'fonts-delayed-1500ms', fontDelay: 1500, throttle: false, runs: RUNS, settle: 4000 }

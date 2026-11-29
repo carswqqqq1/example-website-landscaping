@@ -9,12 +9,13 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
-        job: [sub]
+        job: [cls]
         hinting: [full, none]
+        page: [/reviews, /about, /contact, /portfolio, /services, /services/artificial-turf, /services/desert-landscaping, /services/fire-features, /services/hardscaping, /services/irrigation, /services/landscape-design, /services/outdoor-kitchens, /services/outdoor-lighting, /services/pergola-shade]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -35,11 +36,11 @@ jobs:
             export PAGES=/reviews
             node .github/shots/font-diff.js . $D/after-diff-${{ matrix.hinting }}.json
           else
-            RUNS=5 node .github/shots/cls.js .before . $D/after-cls-${{ matrix.hinting }}.json /reviews $D/shots-${{ matrix.hinting }}
+            N=$(echo '${{ matrix.page }}' | sed 's#^/##; s#/#-#g'); RUNS=3 VPS=390,768,1001,1440 EXTRA_WORD=1 node .github/shots/cls.js .before . $D/final/cls-$N-${{ matrix.hinting }}.json ${{ matrix.page }}
           fi
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/screenshots/reviews-font
-          git commit -m "Reviews font ${{ matrix.job }} ${{ matrix.hinting }} for $(git rev-parse --short HEAD)" || exit 0
-          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
+          git commit -m "Reviews font ${{ matrix.job }} ${{ matrix.page }} ${{ matrix.hinting }} for $(git rev-parse --short HEAD)" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
