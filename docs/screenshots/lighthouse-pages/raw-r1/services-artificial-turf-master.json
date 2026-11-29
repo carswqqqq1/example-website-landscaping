@@ -1,0 +1,1926 @@
+{
+ "/services/artificial-turf": [
+  {
+   "cats": {
+    "performance": 93,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.75,
+     "w": 25,
+     "dv": "3.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1507.9764,
+    "largest-contentful-paint": 3088.294000000001,
+    "total-blocking-time": 30.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1507.9764,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.6588,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":162.4695230645138,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":2473.1656769354868,\"percent\":\"80%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      2,
+      6
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      29,
+      42
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      77
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      36,
+      48
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      40,
+      64
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      40,
+      76
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      45,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      45,
+      55
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      48,
+      74
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      52,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      55,
+      70
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      105,
+      107
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      158,
+      161
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      158,
+      162
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      158,
+      162
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      158,
+      162
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      173,
+      175
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 214,
+     "lcp": 214,
+     "dcl": 0,
+     "load": 176
+    },
+    "cpu": 784.5280000000001,
+    "lt": [
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3011,
+      111
+     ],
+     [
+      "Unattributable",
+      603,
+      64
+     ],
+     [
+      "/services/artificial-turf",
+      680,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      356
+     ],
+     [
+      "other",
+      249
+     ],
+     [
+      "scriptEvaluation",
+      87
+     ],
+     [
+      "parseHTML",
+      40
+     ],
+     [
+      "scriptParseCompile",
+      31
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 214,
+     "si": 310,
+     "lastVisual": 2528
+    },
+    "tti": 3095.794000000001,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      287,
+      12
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      230,
+      39
+     ],
+     [
+      "Unattributable",
+      175,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.77,
+     "w": 25,
+     "dv": "3.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1661.11665,
+    "largest-contentful-paint": 3018.5277500000007,
+    "total-blocking-time": 16.499999999999773,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1661.11665,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.70555,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":83.85239449283233,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":151.96204508119683,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":2329.0077604259714,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      32,
+      41
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      32,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      68
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      39
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      61
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      34,
+      66
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      40,
+      63
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      45,
+      64
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      45,
+      66
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      63,
+      68
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      65,
+      79
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      129,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      142
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      142
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      129,
+      143
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      137,
+      144
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 1,
+     "load": 185
+    },
+    "cpu": 732.0840000000005,
+    "lt": [
+     [
+      "/services/artificial-turf",
+      712,
+      89
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3015,
+      83
+     ],
+     [
+      "Unattributable",
+      604,
+      78
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      256
+     ],
+     [
+      "other",
+      228
+     ],
+     [
+      "scriptEvaluation",
+      100
+     ],
+     [
+      "parseHTML",
+      82
+     ],
+     [
+      "scriptParseCompile",
+      47
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 276,
+     "lastVisual": 2495
+    },
+    "tti": 3062.1396975000002,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      334,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      171,
+      71
+     ],
+     [
+      "Unattributable",
+      161,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.77,
+     "w": 25,
+     "dv": "3.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1509.38685,
+    "largest-contentful-paint": 3015.64475,
+    "total-blocking-time": 9.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1509.38685,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.12895,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":83.56812452945388,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":205.15287617924457,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":2273.7947992913014,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      28,
+      39
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      61
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      57
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      30,
+      57
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      38,
+      61
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      40,
+      61
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      40,
+      62
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      58,
+      68
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      62,
+      75
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      114,
+      123
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      123
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      117,
+      123
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      124
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      114,
+      124
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      130,
+      132
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 162,
+     "lcp": 162,
+     "dcl": 0,
+     "load": 174
+    },
+    "cpu": 696.5120000000004,
+    "lt": [
+     [
+      "/services/artificial-turf",
+      684,
+      78
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3013,
+      69
+     ],
+     [
+      "Unattributable",
+      603,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      256
+     ],
+     [
+      "styleLayout",
+      235
+     ],
+     [
+      "scriptEvaluation",
+      82
+     ],
+     [
+      "parseHTML",
+      53
+     ],
+     [
+      "scriptParseCompile",
+      51
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 162,
+     "si": 255,
+     "lastVisual": 2488
+    },
+    "tti": 3051.8738275,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      299,
+      11
+     ],
+     [
+      "Unattributable",
+      191,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      142,
+      50
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.77,
+     "w": 25,
+     "dv": "3.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1509.6288,
+    "largest-contentful-paint": 3016.048,
+    "total-blocking-time": 8,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1509.6288,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2096,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":255.97984875409395,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2306.858551245906,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      20,
+      37
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      63
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      45
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      25,
+      61
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      37,
+      63
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      38,
+      65
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      38,
+      67
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      45,
+      72
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      65,
+      79
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      117
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      111,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      118
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      110,
+      116
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      137,
+      139
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 161,
+     "lcp": 161,
+     "dcl": 0,
+     "load": 168
+    },
+    "cpu": 633.6120000000003,
+    "lt": [
+     [
+      "/services/artificial-turf",
+      622,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3013,
+      66
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      231
+     ],
+     [
+      "other",
+      219
+     ],
+     [
+      "scriptEvaluation",
+      79
+     ],
+     [
+      "scriptParseCompile",
+      42
+     ],
+     [
+      "parseHTML",
+      38
+     ],
+     [
+      "paintCompositeRender",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 161,
+     "si": 254,
+     "lastVisual": 2489
+    },
+    "tti": 3050.58272,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      278,
+      10
+     ],
+     [
+      "Unattributable",
+      145,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      139,
+      50
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 92,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.75,
+     "w": 25,
+     "dv": "3.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1918.6002,
+    "largest-contentful-paint": 3088.60045,
+    "total-blocking-time": 28.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1918.6002,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.8001,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":135.7491568281402,\"percent\":\"4%\"},{\"phase\":\"Render Delay\",\"timing\":2501.0511931718597,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      25,
+      35
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      73
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      53
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      34,
+      63
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      40,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      46,
+      60
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      47,
+      64
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      53,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      59,
+      69
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      93,
+      95
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      146
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      143,
+      147
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      147
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      164,
+      165
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":1052},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 190,
+     "lcp": 190,
+     "dcl": 0,
+     "load": 162
+    },
+    "cpu": 749.8360000000001,
+    "lt": [
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3007,
+      107
+     ],
+     [
+      "Unattributable",
+      602,
+      83
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      303
+     ],
+     [
+      "styleLayout",
+      246
+     ],
+     [
+      "scriptEvaluation",
+      84
+     ],
+     [
+      "parseHTML",
+      51
+     ],
+     [
+      "scriptParseCompile",
+      45
+     ],
+     [
+      "paintCompositeRender",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 190,
+     "si": 286,
+     "lastVisual": 2503
+    },
+    "tti": 3096.560445,
+    "boot": [
+     [
+      "/script.min.js?v=20261129lighthouse",
+      250,
+      43
+     ],
+     [
+      "/services/artificial-turf",
+      211,
+      9
+     ],
+     [
+      "Unattributable",
+      182,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.77,
+     "w": 25,
+     "dv": "3.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1662.9879,
+    "largest-contentful-paint": 3021.6464999999994,
+    "total-blocking-time": 10.000000000000227,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1662.9879,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.3293,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":87.42497039951695,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":45.83610870857274,\"percent\":\"2%\"},{\"phase\":\"Render Delay\",\"timing\":2434.05612089191,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      26,
+      28
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      42
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      30,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      31,
+      49
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      31,
+      52
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      31,
+      53
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      38,
+      55
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      42,
+      59
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      42,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      49,
+      80
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      120
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      124
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      113,
+      124
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      113,
+      124
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      110,
+      124
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      128,
+      130
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 150,
+     "lcp": 150,
+     "dcl": 0,
+     "load": 170
+    },
+    "cpu": 737.5200000000002,
+    "lt": [
+     [
+      "/services/artificial-turf",
+      723,
+      93
+     ],
+     [
+      "Unattributable",
+      604,
+      75
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3017,
+      70
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      275
+     ],
+     [
+      "other",
+      251
+     ],
+     [
+      "scriptEvaluation",
+      108
+     ],
+     [
+      "parseHTML",
+      42
+     ],
+     [
+      "scriptParseCompile",
+      39
+     ],
+     [
+      "paintCompositeRender",
+      22
+     ]
+    ],
+    "obs2": {
+     "fp": 150,
+     "si": 243,
+     "lastVisual": 2479
+    },
+    "tti": 3057.765385,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      349,
+      40
+     ],
+     [
+      "Unattributable",
+      176,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      144,
+      48
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 93,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.75,
+     "w": 25,
+     "dv": "3.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1507.554,
+    "largest-contentful-paint": 3087.59,
+    "total-blocking-time": 23.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1507.554,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":460,\"bottom\":735,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide7-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Backyard with a gravel planting island, palms, turf and a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Backyard with a gravel planting island, palms, turf and a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.518,\"percent\":\"15%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":192.7126797784578,\"percent\":\"6%\"},{\"phase\":\"Render Delay\",\"timing\":2442.3593202215425,\"percent\":\"79%\"}]}]}",
+    "req": [
+     [
+      "/services/artificial-turf",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      26,
+      40
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      52
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      50
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      28,
+      50
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      37,
+      53
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      46,
+      53
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      50,
+      60
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      51,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      52,
+      66
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      96,
+      98
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      146
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      146
+     ],
+     [
+      "/img/projects/slide4-768.avif",
+      "Image",
+      "Low",
+      50,
+      153,
+      159
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 196,
+     "lcp": 196,
+     "dcl": 0,
+     "load": 155
+    },
+    "cpu": 729.1680000000007,
+    "lt": [
+     [
+      "/script.min.js?v=20261129lighthouse",
+      3010,
+      97
+     ],
+     [
+      "/services/artificial-turf",
+      680,
+      82
+     ],
+     [
+      "Unattributable",
+      603,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      370
+     ],
+     [
+      "other",
+      218
+     ],
+     [
+      "scriptEvaluation",
+      70
+     ],
+     [
+      "scriptParseCompile",
+      31
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 196,
+     "si": 292,
+     "lastVisual": 2509
+    },
+    "tti": 3095.09,
+    "boot": [
+     [
+      "/services/artificial-turf",
+      327,
+      9
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      200,
+      40
+     ],
+     [
+      "Unattributable",
+      151,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
