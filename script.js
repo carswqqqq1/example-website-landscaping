@@ -4170,21 +4170,20 @@
   });
 
   /* ---- HOW WE BUILD YOUR YARD ----
-     Static steps by default. With motion allowed, pin one drawing and add a
-     layer for each step that reaches the middle of the screen. On phones the
-     drawing sits on top, so the trigger line is lower, under the drawing. */
+     Static cards by default. With motion allowed, pin one photo frame and hand
+     over to each step as its top crosses a line near the bottom of the screen,
+     before the previous step's pinned text can be pushed out of place. */
   (function () {
     var build = document.querySelector('[data-build]');
     if (!build || !('IntersectionObserver' in window)) return;
     var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    var narrow = window.matchMedia('(max-width: 900px)');
     var steps = build.querySelectorAll('[data-build-step]');
-    var layers = build.querySelectorAll('[data-build-layer]');
+    var photos = build.querySelectorAll('[data-build-layer]');
     var observer = null;
 
     function show(stage) {
-      layers.forEach(function (layer) {
-        layer.classList.toggle('is-on', Number(layer.getAttribute('data-build-layer')) <= stage);
+      photos.forEach(function (photo) {
+        photo.classList.toggle('is-on', Number(photo.getAttribute('data-build-layer')) <= stage);
       });
       steps.forEach(function (step) {
         step.classList.toggle('is-current', Number(step.getAttribute('data-build-step')) === stage);
@@ -4198,7 +4197,7 @@
         entries.forEach(function (entry) {
           if (entry.isIntersecting) show(Number(entry.target.getAttribute('data-build-step')));
         });
-      }, { rootMargin: narrow.matches ? '-76% 0px -23% 0px' : '-45% 0px -45% 0px' });
+      }, { rootMargin: '-88% 0px -11% 0px' });
       steps.forEach(function (step) { observer.observe(step); });
     }
 
@@ -4210,10 +4209,8 @@
 
     if (!motion.matches) start();
     var onChange = function () { stop(); if (!motion.matches) start(); };
-    [motion, narrow].forEach(function (query) {
-      if (query.addEventListener) query.addEventListener('change', onChange);
-      else if (query.addListener) query.addListener(onChange);
-    });
+    if (motion.addEventListener) motion.addEventListener('change', onChange);
+    else if (motion.addListener) motion.addListener(onChange);
   })();
 
   /* ---- SCROLL REVEAL ---- */
