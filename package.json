@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "check:js": "node --check script.js && node --check services.js && node --check scripts/render-service-pages.js && node --check portfolio.js && node --check scripts/apply-service-content-overrides.js && node --check scripts/check-lead-safety.js",
+    "check:js": "node --check script.js && node --check services.js && node --check scripts/render-service-pages.js && node --check portfolio.js && node --check scripts/apply-service-content-overrides.js && node --check scripts/check-lead-safety.js && node --check scripts/render-review-cards.js",
     "check:a11y": "node scripts/check-accessibility-baseline.js",
     "check:speed": "node scripts/check-speed-budget.js",
     "check:site": "node scripts/check-site-quality.js",
@@ -14,7 +14,7 @@
     "check:lead-safety": "node scripts/check-lead-safety.js",
     "check:client-package": "node scripts/check-client-config-package.js docs/client-config-template.json",
     "check:services": "node scripts/check-service-data-quality.js",
-    "check:all": "npm run check:js && npm run check:a11y && npm run check:speed && npm run check:site && npm run check:sitemap-ux && npm run check:copy && npm run check:local-seo && npm run check:lead-routing && npm run check:lead-safety && npm run check:services && npm run check:client-package",
+    "check:all": "npm run check:js && npm run check:a11y && npm run check:speed && npm run check:site && npm run check:sitemap-ux && npm run check:copy && npm run check:local-seo && npm run check:lead-routing && npm run check:lead-safety && npm run check:services && npm run check:reviews && npm run check:client-package",
     "generate:llms": "node scripts/generate-llms-files.js",
     "update:google-reviews": "node scripts/update-google-reviews.js",
     "generate:client-package": "node scripts/generate-client-package.js docs/client-config-template.json",
@@ -26,7 +26,9 @@
     "apply:client-config": "node scripts/apply-client-config.js docs/client-config-template.json",
     "apply:service-overrides": "node scripts/apply-service-content-overrides.js client-builds/client-name/service-content-overrides-starter.json",
     "render:services-hub": "node scripts/render-services-hub.js",
-    "render:service-pages": "node scripts/render-service-pages.js"
+    "render:service-pages": "node scripts/render-service-pages.js",
+    "check:reviews": "node scripts/render-review-cards.js --check",
+    "render:review-cards": "node scripts/render-review-cards.js"
   },
   "devDependencies": {
     "@types/node": "^20",
