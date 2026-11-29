@@ -464,7 +464,7 @@
     var base = withBase('img/projects/' + photo[0]);
     return '' +
       '<section class="service-band" id="service-photo-band" aria-label="Example project photo">' +
-      '<img src="' + base + '-1280.avif" srcset="' + base + '-640.avif 640w, ' + base + '-1280.avif 1280w" sizes="100vw" alt="' + photo[1] + '" loading="lazy" decoding="async" width="1280" height="675" />' +
+      '<img src="' + base + '-1280.avif" srcset="' + base + '-768.avif 768w, ' + base + '-640.avif 640w, ' + base + '-1280.avif 1280w" sizes="100vw" alt="' + photo[1] + '" loading="lazy" decoding="async" width="1280" height="675" />' +
       '<p class="service-band__caption"><strong>' + photo[1] + '</strong><span>' + (photo[2] ? photo[2] + ' &middot; ' : '') + 'Example project</span></p>' +
       '</section>';
   }

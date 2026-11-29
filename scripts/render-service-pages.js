@@ -5,6 +5,9 @@
    the photo band after the first block, and the Example Projects gallery. It runs services.js itself, so the
    markup is the same template the browser would build, and services.js skips
    anything already in the page. Having it in the HTML stops the layout shift.
+   On pages whose head carries the load script that swaps in img[data-src]
+   (see holdBack below), the photo band image is written held back until the
+   load event, with a noscript copy, the same markup the page had by hand.
    Run after editing services-data.js or services.js: npm run render:service-pages */
 const fs = require('fs');
 const path = require('path');
@@ -40,6 +43,24 @@ const lines = (html, indent) => html
   .map((line) => pad(indent) + line)
   .join('\n');
 
+// The load script in the page head that swaps data-src and data-srcset back in.
+const SWAP_SCRIPT = "querySelectorAll('img[data-src]')";
+// Holds an image back until the load event: an empty SVG with the image's own width and height
+// stands in, so nothing moves, and a noscript copy keeps the photo for visitors without script.
+// Only used on pages that carry SWAP_SCRIPT, since nothing else would ever load the real file.
+function holdBack(html) {
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    const attr = (name) => { const hit = tag.match(new RegExp('\\s' + name + '="([^"]*)"')); return hit ? hit[1] : null; };
+    const src = attr('src'); const width = attr('width'); const height = attr('height');
+    if (!src || !width || !height) throw new Error('holdBack needs src, width and height: ' + tag);
+    const placeholder = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 " + width + ' ' + height + "'%3E%3C/svg%3E";
+    let held = tag.replace(' src="' + src + '"', ' src="' + placeholder + '" data-src="' + src + '"');
+    const srcset = attr('srcset');
+    if (srcset !== null) held = held.replace(' srcset="' + srcset + '"', ' data-srcset="' + srcset + '"');
+    return held + '<noscript>' + tag + '</noscript>';
+  });
+}
+
 const files = fs.readdirSync(path.join(root, 'services')).filter((name) => name.endsWith('.html'));
 let rendered = 0;
 files.forEach((name) => {
@@ -73,7 +94,8 @@ files.forEach((name) => {
     const blockEnd = blockStart === -1 ? -1 : page.indexOf('</section>', blockStart);
     if (blockEnd === -1) throw new Error(file + ': no first service block');
     const at = blockEnd + '</section>'.length;
-    page = page.slice(0, at) + '\n\n    <!-- service-band -->\n' + lines(markup.band, 4) + '\n    <!-- /service-band -->' + page.slice(at);
+    const band = page.includes(SWAP_SCRIPT) ? holdBack(markup.band) : markup.band;
+    page = page.slice(0, at) + '\n\n    <!-- service-band -->\n' + lines(band, 4) + '\n    <!-- /service-band -->' + page.slice(at);
   }
 
   fs.writeFileSync(path.join(root, file), page);
