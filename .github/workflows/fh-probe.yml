@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         hinting: [full, none]
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        shard: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,14 +31,14 @@ jobs:
       - run: |
           D=docs/screenshots/fit-headroom
           if [ "$JOB" = elems ]; then
-            SHARD=${{ matrix.shard }}/20 CASES_FILE=.github/shots/cases.json node .github/shots/elems.js . $D/probe/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
+            SHARD=${{ matrix.shard }}/3 CASES_FILE=.github/shots/cases.json node .github/shots/elems.js . $D/probe/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
           else
-            SHARD=${{ matrix.shard }}/20 node .github/shots/sweep.js . $D/cls/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
+            SHARD=${{ matrix.shard }}/3 node .github/shots/sweep.js . $D/cls/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
           fi
         env:
           HINTING_NONE: ${{ matrix.hinting == 'none' && '1' || '' }}
           JOB: elems
-          TAG: cand
+          TAG: split
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,4 +46,4 @@ jobs:
           git commit -m "Fit headroom $TAG ${{ matrix.hinting }} ${{ matrix.shard }}" || exit 0
           for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
         env:
-          TAG: cand
+          TAG: split
