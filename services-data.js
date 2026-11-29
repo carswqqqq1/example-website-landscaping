@@ -835,7 +835,7 @@
     },
     {
       slug: 'artificial-turf',
-      heroImage: 'img/projects/turf-patio.jpg',
+      heroImage: 'img/projects/slide7.webp',
       path: '/services/artificial-turf',
       navLabel: 'Artificial Turf',
       title: 'Artificial Turf',
@@ -932,12 +932,12 @@
           label: 'Turf Around the Pool'
         },
         {
-          src: 'img/projects/slide7.webp',
-          alt: 'Backyard with a gravel planting island, palms, turf and a pool',
-          width: 1630,
-          height: 860,
+          src: 'img/projects/turf-patio.jpg',
+          alt: 'Backyard lawn and paver patio with a pergola frame',
+          width: 1000,
+          height: 668,
           chip: 'Turf',
-          label: 'Turf & Gravel Island'
+          label: 'Turf & Paver Patio'
         },
         {
           src: 'img/projects/slide10.webp',
