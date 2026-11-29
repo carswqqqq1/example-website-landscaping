@@ -1,0 +1,36 @@
+name: Free consultation layout shift (temporary)
+on:
+  push:
+    branches: [claude/project-thread-r551in-consult-cls]
+    paths-ignore:
+      - 'docs/screenshots/**'
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        page: [free-consultation, contact, home, about, financing]
+        hinting: [full, none]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: master, path: .before }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - run: |
+          if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
+          N=$(echo "${{ matrix.page }}" | tr / -); P="/${{ matrix.page }}"; [ "$P" = /home ] && P=/
+          node .github/shots/inner-shots.js .before . docs/screenshots/consult-cls/${{ matrix.hinting }}/$N "$P"
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/consult-cls
+          git commit -m "Consult CLS ${{ matrix.page }} ${{ matrix.hinting }} for $(git rev-parse --short HEAD)" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
