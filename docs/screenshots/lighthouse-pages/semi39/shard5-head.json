@@ -1,0 +1,4281 @@
+{
+ "/faq": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.97,
+     "w": 10,
+     "dv": "1.4 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1366.1732,
+    "largest-contentful-paint": 2186.3464,
+    "total-blocking-time": 8.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1366.1732,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.5866,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":62.058141685554574,\"percent\":\"3%\"},{\"phase\":\"Render Delay\",\"timing\":1672.7016583144455,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      30
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      18,
+      31
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      29
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      21,
+      28
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      31
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      44,
+      50
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      44,
+      52
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      100,
+      102
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      131,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      131,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      131,
+      138
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      132,
+      138
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 134,
+     "lcp": 134,
+     "dcl": 0,
+     "load": 99
+    },
+    "cpu": 516.6880000000001,
+    "lt": [
+     [
+      "/script.min.js?v=20261129semibold",
+      2410,
+      67
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      212
+     ],
+     [
+      "styleLayout",
+      143
+     ],
+     [
+      "paintCompositeRender",
+      56
+     ],
+     [
+      "scriptEvaluation",
+      51
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 134,
+     "si": 271,
+     "lastVisual": 2446
+    },
+    "tti": 2409.0196000000005,
+    "boot": [
+     [
+      "/faq",
+      215,
+      9
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      143,
+      34
+     ],
+     [
+      "Unattributable",
+      107,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.673,
+    "largest-contentful-paint": 2158.5094999999997,
+    "total-blocking-time": 1.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.673,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.8365,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":203.82261412409002,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1502.8503858759095,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      32
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      31
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      23
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      28
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      20,
+      29
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      24,
+      32
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      40,
+      43
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      40,
+      50
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      110,
+      112
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      131,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      136
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      133,
+      136
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 106,
+     "lcp": 106,
+     "dcl": 0,
+     "load": 107
+    },
+    "cpu": 574.0600000000003,
+    "lt": [
+     [
+      "/script.min.js?v=20261129semibold",
+      2411,
+      53
+     ],
+     [
+      "Unattributable",
+      602,
+      52
+     ],
+     [
+      "/faq",
+      661,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      241
+     ],
+     [
+      "styleLayout",
+      164
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "paintCompositeRender",
+      63
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "parseHTML",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 106,
+     "si": 244,
+     "lastVisual": 2452
+    },
+    "tti": 2461.5397250000005,
+    "boot": [
+     [
+      "/faq",
+      316,
+      9
+     ],
+     [
+      "Unattributable",
+      132,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      104,
+      48
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.5563,
+    "largest-contentful-paint": 2158.1126000000004,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.5563,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.77815,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":309.5315368478158,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1395.8029131521846,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      43
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      22,
+      43
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      44
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      52,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      53,
+      59
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      121,
+      122
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      145,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      147
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      147
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      145,
+      147
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 125,
+     "lcp": 125,
+     "dcl": 0,
+     "load": 108
+    },
+    "cpu": 541.1240000000001,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      218
+     ],
+     [
+      "styleLayout",
+      161
+     ],
+     [
+      "paintCompositeRender",
+      64
+     ],
+     [
+      "scriptEvaluation",
+      56
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "parseHTML",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 125,
+     "si": 262,
+     "lastVisual": 2451
+    },
+    "tti": 2158.1126000000004,
+    "boot": [
+     [
+      "/faq",
+      302,
+      9
+     ],
+     [
+      "Unattributable",
+      108,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      89,
+      39
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.9022,
+    "largest-contentful-paint": 2153.8044,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.9022,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.4511,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":362.63522904497984,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1338.7180709550203,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      46
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      24,
+      46
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      29
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      46
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      30,
+      46
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      54,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      55,
+      67
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      126
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      146,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      147,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      147,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      147,
+      151
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 124,
+     "lcp": 124,
+     "dcl": 107,
+     "load": 114
+    },
+    "cpu": 567.0760000000002,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      238
+     ],
+     [
+      "styleLayout",
+      154
+     ],
+     [
+      "scriptEvaluation",
+      64
+     ],
+     [
+      "paintCompositeRender",
+      58
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 124,
+     "si": 263,
+     "lastVisual": 2454
+    },
+    "tti": 2153.8044,
+    "boot": [
+     [
+      "/faq",
+      301,
+      15
+     ],
+     [
+      "Unattributable",
+      145,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      85,
+      36
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.5618,
+    "largest-contentful-paint": 2151.3427,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.5618,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7809,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":325.46323556876075,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1373.0985644312395,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      41
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      22,
+      41
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      36
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      31,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      49,
+      53
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      49,
+      62
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      108,
+      111
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      136,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      136,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      136,
+      139
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      136,
+      139
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 115,
+     "lcp": 115,
+     "dcl": 0,
+     "load": 106
+    },
+    "cpu": 566.2320000000003,
+    "lt": [
+     [
+      "/faq",
+      609,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      210
+     ],
+     [
+      "styleLayout",
+      159
+     ],
+     [
+      "scriptEvaluation",
+      69
+     ],
+     [
+      "paintCompositeRender",
+      65
+     ],
+     [
+      "parseHTML",
+      40
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 115,
+     "si": 252,
+     "lastVisual": 2440
+    },
+    "tti": 2151.3427,
+    "boot": [
+     [
+      "/faq",
+      328,
+      26
+     ],
+     [
+      "Unattributable",
+      104,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      83,
+      35
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.4838,
+    "largest-contentful-paint": 2156.7257,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.4838,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2419,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0.06734715283988635,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":363.59422724745906,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1339.8222255997011,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      32
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      41
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      23,
+      41
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      37
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      23,
+      41
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      46,
+      48
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      46,
+      54
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      110,
+      111
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      135,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      137
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      135,
+      137
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 111,
+     "lcp": 111,
+     "dcl": 0,
+     "load": 108
+    },
+    "cpu": 547.8440000000002,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      223
+     ],
+     [
+      "styleLayout",
+      168
+     ],
+     [
+      "paintCompositeRender",
+      61
+     ],
+     [
+      "scriptEvaluation",
+      54
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "parseHTML",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 111,
+     "si": 233,
+     "lastVisual": 2440
+    },
+    "tti": 2156.7257,
+    "boot": [
+     [
+      "/faq",
+      295,
+      9
+     ],
+     [
+      "Unattributable",
+      137,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      89,
+      37
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.97,
+     "w": 10,
+     "dv": "1.4 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-94-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1368.5424,
+    "largest-contentful-paint": 2198.0847999999996,
+    "total-blocking-time": 12.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1373.9854939113688,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2712,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":196.1304730157217,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1549.6831269842778,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      17,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      38
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      18,
+      39
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      18,
+      22
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      18,
+      32
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      19,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      23,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      43,
+      47
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      44,
+      54
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      104,
+      108
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      131,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      131,
+      135
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      135
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      132,
+      135
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 133,
+     "lcp": 133,
+     "dcl": 0,
+     "load": 102
+    },
+    "cpu": 487.03200000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129semibold",
+      2416,
+      75
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      186
+     ],
+     [
+      "styleLayout",
+      159
+     ],
+     [
+      "paintCompositeRender",
+      51
+     ],
+     [
+      "scriptEvaluation",
+      48
+     ],
+     [
+      "parseHTML",
+      24
+     ],
+     [
+      "scriptParseCompile",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 133,
+     "si": 268,
+     "lastVisual": 2444
+    },
+    "tti": 2421.35432,
+    "boot": [
+     [
+      "/faq",
+      207,
+      9
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      157,
+      32
+     ],
+     [
+      "Unattributable",
+      105,
+      3
+     ]
+    ]
+   },
+   "tries": 2
+  }
+ ],
+ "/services": [
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.6833,
+    "largest-contentful-paint": 2461.02495,
+    "total-blocking-time": 0.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1225.3901779999621,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.34165,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":22.618436083321058,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":367.14819880713145,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1617.9166651095475,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      37
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      21,
+      37
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      30
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      31
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      35,
+      40
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      36,
+      43
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      38,
+      45
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      38,
+      47
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      113
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      114
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      120,
+      124
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      122,
+      133
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      122,
+      133
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      122,
+      132
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      122,
+      136
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      123,
+      132
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      129,
+      138
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      133,
+      139
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      134,
+      140
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      134,
+      140
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      136,
+      141
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      149,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      149,
+      153
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      154
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 110,
+     "lcp": 110,
+     "dcl": 0,
+     "load": 116
+    },
+    "cpu": 553.3800000000006,
+    "lt": [
+     [
+      "/services",
+      606,
+      51
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      3467,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      205
+     ],
+     [
+      "styleLayout",
+      201
+     ],
+     [
+      "scriptEvaluation",
+      68
+     ],
+     [
+      "scriptParseCompile",
+      38
+     ],
+     [
+      "paintCompositeRender",
+      25
+     ],
+     [
+      "parseHTML",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 110,
+     "si": 200,
+     "lastVisual": 2451
+    },
+    "tti": 3111.2045074999996,
+    "boot": [
+     [
+      "/services",
+      258,
+      16
+     ],
+     [
+      "Unattributable",
+      142,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      109,
+      35
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.809,
+    "largest-contentful-paint": 2453.7135,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.809,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.9045,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":84.62409259482615,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":392.08333190412066,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1524.101575501053,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      49
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      25,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      43
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      26,
+      49
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      35,
+      49
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      56,
+      66
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      56,
+      68
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      58,
+      68
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      58,
+      69
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      84,
+      120
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      84,
+      121
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      134,
+      137
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      135,
+      139
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      135,
+      140
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      135,
+      139
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      135,
+      147
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      136,
+      145
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      138,
+      144
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      140,
+      146
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      140,
+      148
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      141,
+      148
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      145,
+      149
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      157,
+      165
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      157,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      157,
+      169
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      157,
+      170
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 119,
+     "lcp": 119,
+     "dcl": 0,
+     "load": 125
+    },
+    "cpu": 557.4960000000007,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      242
+     ],
+     [
+      "styleLayout",
+      162
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "scriptParseCompile",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 119,
+     "si": 209,
+     "lastVisual": 2464
+    },
+    "tti": 2453.7135,
+    "boot": [
+     [
+      "/services",
+      233,
+      21
+     ],
+     [
+      "Unattributable",
+      158,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      96,
+      32
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.5176,
+    "largest-contentful-paint": 2452.7763999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.5176,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2588,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":162.2178599792764,\"percent\":\"7%\"},{\"phase\":\"Load Time\",\"timing\":237.42576432844828,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1600.873975692275,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      39
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      28,
+      38
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      38
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      28,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      34,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      47,
+      54
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      47,
+      54
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      53,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      53,
+      62
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      112
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      79,
+      113
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      128,
+      130
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      129,
+      134
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      129,
+      135
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      129,
+      134
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      129,
+      138
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      130,
+      137
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      132,
+      138
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      136,
+      138
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      136,
+      139
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      136,
+      139
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      138,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      147,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      151
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      148,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      150
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 116
+    },
+    "cpu": 539.4760000000006,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      68
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      243
+     ],
+     [
+      "styleLayout",
+      165
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "scriptParseCompile",
+      28
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ],
+     [
+      "parseHTML",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 206,
+     "lastVisual": 2459
+    },
+    "tti": 2452.7763999999997,
+    "boot": [
+     [
+      "/services",
+      225,
+      14
+     ],
+     [
+      "Unattributable",
+      174,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      98,
+      31
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.91,
+     "w": 25,
+     "dv": "2.4 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.3011,
+    "largest-contentful-paint": 2444.45165,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.3011,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.15055,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":243.10878162120338,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1748.1923183787967,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      15,
+      22
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      16,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      16,
+      35
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      16,
+      31
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      17,
+      22
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      17,
+      27
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      17,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      23,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      38,
+      42
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      39,
+      45
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      40,
+      45
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      42,
+      53
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      79,
+      101
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      79,
+      102
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      106,
+      110
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      107,
+      117
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      108,
+      118
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      108,
+      117
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      109,
+      119
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      109,
+      119
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      112,
+      123
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      118,
+      123
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      119,
+      124
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      119,
+      124
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      120,
+      125
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      134,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      138
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      134,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      138
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 110,
+     "lcp": 110,
+     "dcl": 0,
+     "load": 104
+    },
+    "cpu": 504.74400000000026,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      206
+     ],
+     [
+      "styleLayout",
+      162
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "scriptParseCompile",
+      33
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 110,
+     "si": 201,
+     "lastVisual": 2437
+    },
+    "tti": 2444.45165,
+    "boot": [
+     [
+      "/services",
+      231,
+      15
+     ],
+     [
+      "Unattributable",
+      154,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      76,
+      30
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.92,
+     "w": 25,
+     "dv": "2.4 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.5396,
+    "largest-contentful-paint": 2380.8094,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1228.5981938906252,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2698,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":388.77963271060815,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1538.759967289392,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      41
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      21,
+      42
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      41
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      47,
+      55
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      47,
+      56
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      48,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      49,
+      60
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      76,
+      110
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      76,
+      111
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      117,
+      123
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      117,
+      123
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      118,
+      125
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      118,
+      124
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      118,
+      129
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      118,
+      132
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      125,
+      133
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      127,
+      133
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      128,
+      134
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      131,
+      135
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      132,
+      135
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      145,
+      148
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      146,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      146,
+      151
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 120,
+     "lcp": 120,
+     "dcl": 0,
+     "load": 113
+    },
+    "cpu": 545.5960000000006,
+    "lt": [
+     [
+      "/services",
+      609,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      219
+     ],
+     [
+      "styleLayout",
+      189
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "paintCompositeRender",
+      30
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "parseHTML",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 120,
+     "si": 210,
+     "lastVisual": 2448
+    },
+    "tti": 2388.3094,
+    "boot": [
+     [
+      "/services",
+      263,
+      16
+     ],
+     [
+      "Unattributable",
+      150,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      96,
+      28
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.0072,
+    "largest-contentful-paint": 2451.5108,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1207.0072,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.5036,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":36.301616145730236,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":372.6881705423327,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1589.0174133119372,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      43
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      24,
+      43
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      38
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      25,
+      43
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      48,
+      50
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      49,
+      53
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      54,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      54,
+      62
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      87,
+      112
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      87,
+      113
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      117,
+      121
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      119,
+      127
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      119,
+      127
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      119,
+      127
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      120,
+      135
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      120,
+      133
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      128,
+      135
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      128,
+      135
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      128,
+      138
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      134,
+      140
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      134,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      154,
+      159
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      161
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      154,
+      161
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      161
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 124,
+     "lcp": 124,
+     "dcl": 0,
+     "load": 115
+    },
+    "cpu": 569.2400000000001,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      226
+     ],
+     [
+      "styleLayout",
+      162
+     ],
+     [
+      "scriptEvaluation",
+      74
+     ],
+     [
+      "scriptParseCompile",
+      43
+     ],
+     [
+      "paintCompositeRender",
+      33
+     ],
+     [
+      "parseHTML",
+      32
+     ]
+    ],
+    "obs2": {
+     "fp": 124,
+     "si": 196,
+     "lastVisual": 2467
+    },
+    "tti": 2451.5108,
+    "boot": [
+     [
+      "/services",
+      273,
+      18
+     ],
+     [
+      "Unattributable",
+      164,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      88,
+      40
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.91,
+     "w": 25,
+     "dv": "2.4 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.2732,
+    "largest-contentful-paint": 2447.4098000000004,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.2732,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.1366,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":46.4718539544599,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":461.4477296655164,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1487.353616380024,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      38
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      38
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      36
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      20,
+      37
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      38
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      46,
+      56
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      48,
+      56
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      53,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      53,
+      65
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      74,
+      105
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      74,
+      106
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      114,
+      118
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      116,
+      125
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      116,
+      122
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      116,
+      122
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      117,
+      133
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      117,
+      128
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      118,
+      128
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      128,
+      134
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      130,
+      135
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      130,
+      135
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      131,
+      136
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      140,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      142
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      140,
+      143
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      143
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 98,
+     "lcp": 98,
+     "dcl": 0,
+     "load": 110
+    },
+    "cpu": 528.9600000000005,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      211
+     ],
+     [
+      "styleLayout",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      63
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "parseHTML",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 98,
+     "si": 188,
+     "lastVisual": 2447
+    },
+    "tti": 2447.4098000000004,
+    "boot": [
+     [
+      "/services",
+      254,
+      23
+     ],
+     [
+      "Unattributable",
+      137,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      89,
+      26
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
