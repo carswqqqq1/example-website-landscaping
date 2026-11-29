@@ -1,0 +1,42 @@
+name: Visual QA 390 and 1440 (temporary)
+on:
+  push:
+    branches: [claude/project-thread-r551in-home-perf-scratch]
+    paths-ignore:
+      - 'docs/screenshots/**'
+permissions:
+  contents: write
+concurrency:
+  group: vqa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        page: ['/', '/about', '/portfolio', '/services', '/services/fire-features', '/scottsdale-landscaping', '/reviews', '/faq', '/contact', '/free-consultation']
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: mkdir -p /tmp/vq && cd /tmp/vq && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1.49.1 pngjs@7.0.0 pixelmatch@5.3.0 sharp@0.33.5 && npx playwright install --with-deps chromium >/dev/null
+      - run: |
+          cp .github/shots/visual-qa.js /tmp/vq/
+          for spec in $REFS; do
+            name=${spec%%=*}; ref=${spec#*=}
+            W=/tmp/w-$name; git worktree add -f $W $ref
+            (cd $W && node scripts/build-cloudflare-pages.js >/dev/null)
+          done
+          node /tmp/vq/visual-qa.js docs/screenshots/visual-qa/$TAG "${{ matrix.page }}" before=/tmp/w-before/dist after=/tmp/w-after/dist
+        env:
+          TAG: speed-day
+          REFS: 'before=2f6c9da after=4924c31'
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/visual-qa
+          git commit -m "Visual QA ${{ matrix.page }}" || exit 0
+          for i in $(seq 1 15); do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5 + RANDOM % 10)); done; exit 1
