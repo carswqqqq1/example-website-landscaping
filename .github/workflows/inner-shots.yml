@@ -1,0 +1,73 @@
+name: Font swap layout shift (temporary)
+
+# Temporary helper: layout shift with fonts held 1.5s and on slow 4G, master vs this branch,
+# plus variant B (this branch with the Source Sans 3 400 fallback at 95.25%). Removed before review.
+on:
+  push:
+    branches: [claude/project-thread-r551in-font-swap]
+    paths-ignore:
+      - 'docs/screenshots/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: font-shots-${{ github.ref }}-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { page: /services/landscape-design, name: landscape-design }
+          - { page: /services/hardscaping, name: hardscaping }
+          - { page: /services/outdoor-kitchens, name: outdoor-kitchens }
+          - { page: /services/fire-features, name: fire-features }
+          - { page: /services/desert-landscaping, name: desert-landscaping }
+          - { page: /services/artificial-turf, name: artificial-turf }
+          - { page: /services/outdoor-lighting, name: outdoor-lighting }
+          - { page: /services/pergola-shade, name: pergola-shade }
+          - { page: /services/irrigation, name: irrigation }
+          - { page: /, name: home }
+          - { page: /about, name: about }
+          - { page: /services, name: services }
+          - { page: /portfolio, name: portfolio }
+          - { page: /contact, name: contact }
+          - { page: /free-consultation, name: free-consultation }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          path: .before
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Variant B
+        run: |
+          mkdir .variantB && git ls-files | grep -v '^\.github' | xargs -I{} cp --parents {} .variantB/
+          sed -i 's/size-adjust:93.67%;ascent-override:108.89%;descent-override:42.7%/size-adjust:95.25%;ascent-override:107.08%;descent-override:41.99%/' .variantB/fonts.min.css
+          grep -c "95.25%" .variantB/fonts.min.css
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - name: Shoot
+        run: |
+          node .github/shots/inner-shots.js .before . docs/screenshots/font-swap/A/${{ matrix.name }} ${{ matrix.page }}
+          node .github/shots/inner-shots.js .before .variantB docs/screenshots/font-swap/B/${{ matrix.name }} ${{ matrix.page }}
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/font-swap
+          git commit -m "Font ${{ matrix.name }} shots for $(git rev-parse --short HEAD)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 7))
+          done
+          exit 1
