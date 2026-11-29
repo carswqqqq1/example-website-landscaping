@@ -1,0 +1,37 @@
+name: Mobile 390 pass (temporary)
+on:
+  push:
+    branches: [claude/project-thread-r551in-mobile-390-scratch]
+    paths:
+      - '.github/workflows/mb-probe.yml'
+      - '.github/shots/**'
+      - '*.css'
+      - '*.html'
+      - '*.js'
+permissions:
+  contents: write
+concurrency:
+  group: mbprobe-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - run: |
+          rm -rf shots-out; node .github/shots/mobile.js . shots-out
+          D=docs/screenshots/mobile-390/raw-${TAG:-run}; rm -rf $D; mkdir -p $D; cp shots-out/* $D/
+        env:
+          TAG: run1
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/mobile-390
+          git commit -m "Mobile 390 pass shots" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
