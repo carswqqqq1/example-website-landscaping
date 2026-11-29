@@ -1,0 +1,985 @@
+{
+ "/": [
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 97,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "1.3 s",
+     "items": []
+    },
+    "color-contrast": {
+     "cat": "accessibility",
+     "score": 0,
+     "w": 7,
+     "dv": "",
+     "items": [
+      {
+       "node": "<span class=\"nav__wordmark-name\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.19 (foreground color: #ffffff, background color: #ebebeb, font size: 18.0pt (24px), font weight: normal). Expected contrast rat"
+      },
+      {
+       "node": "<span class=\"nav__wordmark-sub\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #f0e3cc, background color: #f1f1f1, font size: 9.8pt (13px), font weight: normal). Expected contrast rati"
+      }
+     ]
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-208-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 408.8428,
+    "largest-contentful-paint": 1305.8952,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 573.8851175044003,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":122,\"bottom\":762,\"left\":710,\"right\":1335,\"width\":626,\"height\":639},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-2880.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":122.9476,\"percent\":\"9%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":130.44472079749096,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1052.502879202509,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      6
+     ],
+     [
+      "/img/projects/hero-2-2880.avif",
+      "Image",
+      "High",
+      527,
+      19,
+      41
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      48
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      47
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      22,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      51,
+      59
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      55,
+      63
+     ],
+     [
+      "/projects-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      1,
+      68,
+      71
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      69,
+      77
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      159
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      160
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      142,
+      166
+     ],
+     [
+      "/img/projects/slide1-1280.avif",
+      "Image",
+      "Low",
+      219,
+      137,
+      145
+     ],
+     [
+      "/img/projects/water-feature-640.avif",
+      "Image",
+      "Low",
+      81,
+      138,
+      149
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      139,
+      148
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      139,
+      149
+     ],
+     [
+      "/img/projects/after-29-640.avif",
+      "Image",
+      "Low",
+      62,
+      139,
+      159
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      140,
+      161
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      159,
+      166
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      159,
+      168
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      171,
+      171
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":163},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 218,
+     "lcp": 218,
+     "dcl": 1,
+     "load": 273
+    },
+    "cpu": 370.5610000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      145
+     ],
+     [
+      "other",
+      115
+     ],
+     [
+      "scriptEvaluation",
+      39
+     ],
+     [
+      "paintCompositeRender",
+      33
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "scriptParseCompile",
+      15
+     ],
+     [
+      "garbageCollection",
+      2
+     ]
+    ],
+    "obs2": {
+     "fp": 218,
+     "si": 486,
+     "lastVisual": 841
+    },
+    "tti": 1331.8952,
+    "boot": [
+     [
+      "/",
+      206,
+      11
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      92,
+      24
+     ],
+     [
+      "Unattributable",
+      59,
+      1
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 97,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "1.3 s",
+     "items": []
+    },
+    "color-contrast": {
+     "cat": "accessibility",
+     "score": 0,
+     "w": 7,
+     "dv": "",
+     "items": [
+      {
+       "node": "<span class=\"nav__wordmark-name\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.19 (foreground color: #ffffff, background color: #ebebeb, font size: 18.0pt (24px), font weight: normal). Expected contrast rat"
+      },
+      {
+       "node": "<span class=\"nav__wordmark-sub\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #f0e3cc, background color: #f1f1f1, font size: 9.8pt (13px), font weight: normal). Expected contrast rati"
+      }
+     ]
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-208-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 411.1051,
+    "largest-contentful-paint": 1307.4034000000001,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 573.5524260025702,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":122,\"bottom\":762,\"left\":710,\"right\":1335,\"width\":626,\"height\":639},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-2880.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.7017,\"percent\":\"9%\"},{\"phase\":\"Load Delay\",\"timing\":5.819444152520859,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":159.00223078577787,\"percent\":\"12%\"},{\"phase\":\"Render Delay\",\"timing\":1018.8800250617014,\"percent\":\"78%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      6
+     ],
+     [
+      "/img/projects/hero-2-2880.avif",
+      "Image",
+      "High",
+      527,
+      21,
+      48
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      44
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      43
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      54,
+      66
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      57,
+      73
+     ],
+     [
+      "/projects-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      1,
+      74,
+      82
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      75,
+      88
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      147,
+      171
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      148,
+      172
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      172
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      172
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      151,
+      173
+     ],
+     [
+      "/img/projects/slide1-1280.avif",
+      "Image",
+      "Low",
+      219,
+      143,
+      161
+     ],
+     [
+      "/img/projects/water-feature-640.avif",
+      "Image",
+      "Low",
+      81,
+      143,
+      161
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      143,
+      161
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      143,
+      161
+     ],
+     [
+      "/img/projects/after-29-640.avif",
+      "Image",
+      "Low",
+      62,
+      143,
+      162
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      144,
+      162
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      170,
+      174
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      172,
+      175
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      193,
+      193
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":164},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 222,
+     "lcp": 222,
+     "dcl": 240,
+     "load": 288
+    },
+    "cpu": 368.8890000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      127
+     ],
+     [
+      "styleLayout",
+      125
+     ],
+     [
+      "scriptEvaluation",
+      42
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      20
+     ],
+     [
+      "garbageCollection",
+      2
+     ]
+    ],
+    "obs2": {
+     "fp": 222,
+     "si": 476,
+     "lastVisual": 814
+    },
+    "tti": 1333.4034000000001,
+    "boot": [
+     [
+      "/",
+      171,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      105,
+      30
+     ],
+     [
+      "Unattributable",
+      84,
+      1
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 97,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "1.3 s",
+     "items": []
+    },
+    "color-contrast": {
+     "cat": "accessibility",
+     "score": 0,
+     "w": 7,
+     "dv": "",
+     "items": [
+      {
+       "node": "<span class=\"nav__wordmark-name\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.19 (foreground color: #ffffff, background color: #ebebeb, font size: 18.0pt (24px), font weight: normal). Expected contrast rat"
+      },
+      {
+       "node": "<span class=\"nav__wordmark-sub\"> | Fix any of the following:\n  Element has insufficient color contrast of 1.12 (foreground color: #f0e3cc, background color: #f1f1f1, font size: 9.8pt (13px), font weight: normal). Expected contrast rati"
+      }
+     ]
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-208-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 409.06030000000004,
+    "largest-contentful-paint": 1286.0402,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 557.4615916165715,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,6,MAIN,1,SECTION,0,DIV,1,FIGURE,0,PICTURE,3,IMG\",\"selector\":\"div.hero__inner > figure.hero__media > picture > img.hero__photo\",\"boundingRect\":{\"top\":122,\"bottom\":762,\"left\":710,\"right\":1335,\"width\":626,\"height\":639},\"snippet\":\"<img class=\\\"hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/hero-2-2880.avif\\\" width=\\\"2880\\\" height=\\\"1620\\\" alt=\\\"A stone patio with a long dining table under a vine-covered pergola, with …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A stone patio with a long dining table under a vine-covered pergola, with agave…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.0201,\"percent\":\"10%\"},{\"phase\":\"Load Delay\",\"timing\":14.964386667391395,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":75.62328445614247,\"percent\":\"6%\"},{\"phase\":\"Render Delay\",\"timing\":1072.432428876466,\"percent\":\"83%\"}]}]}",
+    "req": [
+     [
+      "/",
+      "Document",
+      "VeryHigh",
+      16,
+      1,
+      5
+     ],
+     [
+      "/img/projects/hero-2-2880.avif",
+      "Image",
+      "High",
+      527,
+      21,
+      33
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      38
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      53,
+      71
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      53,
+      77
+     ],
+     [
+      "/projects-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      1,
+      53,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      53,
+      88
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      156
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      159
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      161
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      161
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      143,
+      164
+     ],
+     [
+      "/img/projects/slide1-1280.avif",
+      "Image",
+      "Low",
+      219,
+      134,
+      157
+     ],
+     [
+      "/img/projects/water-feature-640.avif",
+      "Image",
+      "Low",
+      81,
+      136,
+      153
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      137,
+      149
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      138,
+      152
+     ],
+     [
+      "/img/projects/after-29-640.avif",
+      "Image",
+      "Low",
+      62,
+      138,
+      149
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      140,
+      166
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      161,
+      167
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "Low",
+      41,
+      164,
+      168
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke…",
+      "Image",
+      "Low",
+      0,
+      169,
+      169
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":163},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 205,
+     "lcp": 205,
+     "dcl": 0,
+     "load": 273
+    },
+    "cpu": 349.3170000000005,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      142
+     ],
+     [
+      "other",
+      112
+     ],
+     [
+      "scriptEvaluation",
+      36
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ],
+     [
+      "parseHTML",
+      18
+     ],
+     [
+      "scriptParseCompile",
+      9
+     ],
+     [
+      "garbageCollection",
+      2
+     ]
+    ],
+    "obs2": {
+     "fp": 205,
+     "si": 463,
+     "lastVisual": 830
+    },
+    "tti": 1310.0402,
+    "boot": [
+     [
+      "/",
+      186,
+      6
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      92,
+      26
+     ],
+     [
+      "Unattributable",
+      62,
+      1
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ]
+}
