@@ -1,0 +1,1287 @@
+{
+ "tool": "Lighthouse 12.6.0, default mobile (412px, 1.75x, simulated throttling) and desktop presets, GitHub Actions, built dist/ on a local gzip server, one warm-up run discarded, before and after on the same runner per page",
+ "before": "master 29eda7a",
+ "after": "claude/project-thread-r551in-perf-8 7e45c01",
+ "pages": {
+  "/portfolio": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1658,
+      "lcp_ms": 3231,
+      "tbt_ms": 13,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1806,
+      "lcp_ms": 3152,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1805,
+      "lcp_ms": 3225,
+      "tbt_ms": 8,
+      "cls": 0
+     },
+     {
+      "performance": 91,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1963,
+      "lcp_ms": 3267,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1809,
+      "lcp_ms": 3128,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1809,
+      "lcp_ms": 3140,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1816,
+      "lcp_ms": 3148,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 92,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2107,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2107,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2181,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 91,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1810,
+      "lcp_ms": 3304,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2183,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2127,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2179,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 0.00023,
+     "after": 0.00023,
+     "after_late_fonts_1500ms": 0.00023
+    },
+    "1440": {
+     "before": 0.00039,
+     "after": 0.00039,
+     "after_late_fonts_1500ms": 0.00039
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1512,
+      "lcp_ms": 3080,
+      "tbt_ms": 7,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1510,
+      "lcp_ms": 3207,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1659,
+      "lcp_ms": 3143,
+      "tbt_ms": 3,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1509,
+      "lcp_ms": 3058,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1515,
+      "lcp_ms": 3083,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2171,
+      "tbt_ms": 3,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1512,
+      "lcp_ms": 3080,
+      "tbt_ms": 7,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 98
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2157,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2151,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2148,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2163,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2234,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2160,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2233,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 6e-05
+    },
+    "768": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "1440": {
+     "before": 0.00018,
+     "after": 0.00022,
+     "after_late_fonts_1500ms": 0.0002
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services/artificial-turf": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1508,
+      "lcp_ms": 3088,
+      "tbt_ms": 30,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1661,
+      "lcp_ms": 3019,
+      "tbt_ms": 16,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1509,
+      "lcp_ms": 3016,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1510,
+      "lcp_ms": 3016,
+      "tbt_ms": 8,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1919,
+      "lcp_ms": 3089,
+      "tbt_ms": 28,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1663,
+      "lcp_ms": 3022,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1508,
+      "lcp_ms": 3088,
+      "tbt_ms": 24,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1209,
+      "lcp_ms": 2173,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2176,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1208,
+      "lcp_ms": 2177,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2167,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1208,
+      "lcp_ms": 2170,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2168,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2168,
+      "tbt_ms": 3,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 0,
+     "after": 2e-05,
+     "after_late_fonts_1500ms": 2e-05
+    },
+    "1440": {
+     "before": 9e-05,
+     "after": 9e-05,
+     "after_late_fonts_1500ms": 0.00022
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/about": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 95,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1662,
+      "lcp_ms": 2898,
+      "tbt_ms": 7,
+      "cls": 0
+     },
+     {
+      "performance": 95,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1509,
+      "lcp_ms": 2784,
+      "tbt_ms": 12,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1661,
+      "lcp_ms": 3039,
+      "tbt_ms": 23,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1929,
+      "lcp_ms": 3057,
+      "tbt_ms": 21,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1664,
+      "lcp_ms": 2900,
+      "tbt_ms": 8,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1662,
+      "lcp_ms": 2901,
+      "tbt_ms": 12,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1656,
+      "lcp_ms": 3020,
+      "tbt_ms": 18,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 97,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2512,
+      "tbt_ms": 1,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2089,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2085,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2098,
+      "tbt_ms": 4,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2027,
+      "tbt_ms": 8,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1211,
+      "lcp_ms": 2026,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2090,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "1440": {
+     "before": 8e-05,
+     "after": 8e-05,
+     "after_late_fonts_1500ms": 0.00012
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services/desert-landscaping": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1660,
+      "lcp_ms": 3092,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1657,
+      "lcp_ms": 3087,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1666,
+      "lcp_ms": 3102,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1658,
+      "lcp_ms": 3088,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1507,
+      "lcp_ms": 3087,
+      "tbt_ms": 19,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1509,
+      "lcp_ms": 3091,
+      "tbt_ms": 17,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1909,
+      "lcp_ms": 3092,
+      "tbt_ms": 24,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 93,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2255,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2256,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2254,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 97,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2531,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2255,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2329,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2257,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 98,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "1440": {
+     "before": 0.00018,
+     "after": 9e-05,
+     "after_late_fonts_1500ms": 0.00022
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services/irrigation": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1665,
+      "lcp_ms": 3024,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1505,
+      "lcp_ms": 3009,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1663,
+      "lcp_ms": 3021,
+      "tbt_ms": 6,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1655,
+      "lcp_ms": 3008,
+      "tbt_ms": 4,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1895,
+      "lcp_ms": 3014,
+      "tbt_ms": 26,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1510,
+      "lcp_ms": 3017,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1506,
+      "lcp_ms": 3086,
+      "tbt_ms": 19,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2157,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1202,
+      "lcp_ms": 2147,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1203,
+      "lcp_ms": 2148,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 97,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1445,
+      "lcp_ms": 2595,
+      "tbt_ms": 20,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1203,
+      "lcp_ms": 2159,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2157,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1203,
+      "lcp_ms": 2151,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 3e-05,
+     "after": 3e-05,
+     "after_late_fonts_1500ms": 3e-05
+    },
+    "1440": {
+     "before": 0.00018,
+     "after": 0.00029,
+     "after_late_fonts_1500ms": 0.00026
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services/outdoor-kitchens": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1670,
+      "lcp_ms": 3034,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1669,
+      "lcp_ms": 3032,
+      "tbt_ms": 4,
+      "cls": 0
+     },
+     {
+      "performance": 95,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1657,
+      "lcp_ms": 2836,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1981,
+      "lcp_ms": 3098,
+      "tbt_ms": 12,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1656,
+      "lcp_ms": 3010,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 93,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1508,
+      "lcp_ms": 3088,
+      "tbt_ms": 13,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1657,
+      "lcp_ms": 3012,
+      "tbt_ms": 2,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1203,
+      "lcp_ms": 2154,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2145,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2144,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2156,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 98,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1207,
+      "lcp_ms": 2257,
+      "tbt_ms": 0,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2163,
+      "tbt_ms": 2,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2160,
+      "tbt_ms": 0,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 3e-05,
+     "after": 3e-05,
+     "after_late_fonts_1500ms": 3e-05
+    },
+    "1440": {
+     "before": 9e-05,
+     "after": 0.00029,
+     "after_late_fonts_1500ms": 0.00029
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  },
+  "/services/pergola-shade": {
+   "before": {
+    "mobile_runs": [
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1670,
+      "lcp_ms": 3026,
+      "tbt_ms": 8,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1665,
+      "lcp_ms": 3020,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1662,
+      "lcp_ms": 3016,
+      "tbt_ms": 12,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1514,
+      "lcp_ms": 3019,
+      "tbt_ms": 32,
+      "cls": 0
+     },
+     {
+      "performance": 92,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1928,
+      "lcp_ms": 3097,
+      "tbt_ms": 31,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1512,
+      "lcp_ms": 3016,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 94,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1521,
+      "lcp_ms": 2942,
+      "tbt_ms": 10,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 94,
+    "desktop_median_performance": 100
+   },
+   "after": {
+    "mobile_runs": [
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1208,
+      "lcp_ms": 2176,
+      "tbt_ms": 5,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1206,
+      "lcp_ms": 2180,
+      "tbt_ms": 9,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1217,
+      "lcp_ms": 2204,
+      "tbt_ms": 10,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2174,
+      "tbt_ms": 7,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1205,
+      "lcp_ms": 2165,
+      "tbt_ms": 4,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1204,
+      "lcp_ms": 2172,
+      "tbt_ms": 7,
+      "cls": 0
+     },
+     {
+      "performance": 99,
+      "accessibility": 100,
+      "best_practices": 100,
+      "fcp_ms": 1203,
+      "lcp_ms": 2166,
+      "tbt_ms": 4,
+      "cls": 0
+     }
+    ],
+    "mobile_median_performance": 99,
+    "desktop_median_performance": 100
+   },
+   "layout_shift_playwright": {
+    "390": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "768": {
+     "before": 0,
+     "after": 0,
+     "after_late_fonts_1500ms": 0
+    },
+    "1440": {
+     "before": 9e-05,
+     "after": 0.00022,
+     "after_late_fonts_1500ms": 0.0002
+    }
+   },
+   "faces_before_late_fonts_same_as_master": true,
+   "final_fonts_same_as_master": true,
+   "photo_screenshots_390_1440_byte_identical": true
+  }
+ }
+}
