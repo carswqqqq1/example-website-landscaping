@@ -23,9 +23,16 @@
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/slide4-768.avif 768w, /img/projects/slide4-640.avif 1200w, /img/projects/slide4-1280.avif 1620w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/pages.min.css?v=20261129lighthouse" />
+  <link rel="stylesheet" href="/fonts-home.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/pages.min.css?v=20261129pageperf" />
+  <script>
+    /* Only the hero photo and the two preloaded fonts load before the first paint. The other font weights
+       (fonts-late.css) and the photos below the hero (data-src) wait for the load event. */
+    addEventListener('load',function(){var d=document,l=d.createElement('link');l.rel='stylesheet';l.href='/fonts-late.min.css?v=20261129pageperf';d.head.appendChild(l);
+      [].forEach.call(d.querySelectorAll('img[data-src]'),function(i){var s=i.getAttribute('data-srcset');if(s)i.srcset=s;i.src=i.getAttribute('data-src');i.removeAttribute('data-srcset');i.removeAttribute('data-src')})});
+  </script>
+  <noscript><link rel="stylesheet" href="/fonts-late.min.css?v=20261129pageperf" /><style>img[data-src]{display:none}</style></noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -101,7 +108,7 @@
     <section class="page-section about-story">
       <div class="container about-story__grid">
         <figure class="about-story__photo reveal reveal--fade">
-          <img src="img/projects/slide5-1280.avif" srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 55vw" alt="Desert front yard with boulders, a dry creek bed and flowering native plants" width="1280" height="675" loading="lazy" decoding="async" />
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E" data-src="img/projects/slide5-1280.avif" data-srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 55vw" alt="Desert front yard with boulders, a dry creek bed and flowering native plants" width="1280" height="675" loading="lazy" decoding="async" /><noscript><img src="img/projects/slide5-1280.avif" srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 900px) 100vw, 55vw" alt="Desert front yard with boulders, a dry creek bed and flowering native plants" width="1280" height="675" loading="lazy" decoding="async" /></noscript>
           <figcaption>Desert planting, boulders and a dry creek bed that carries monsoon runoff. Example project.</figcaption>
         </figure>
         <div class="about-story__copy reveal">
@@ -139,7 +146,7 @@
     </section>
 
     <section class="about-band" aria-label="Example project photo">
-      <img src="img/projects/slide8-1280.avif" srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="100vw" alt="Covered patio with a dining table beside a lit pool at dusk" width="1630" height="860" loading="lazy" decoding="async" />
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide8-1280.avif" data-srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="100vw" alt="Covered patio with a dining table beside a lit pool at dusk" width="1630" height="860" loading="lazy" decoding="async" /><noscript><img src="img/projects/slide8-1280.avif" srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="100vw" alt="Covered patio with a dining table beside a lit pool at dusk" width="1630" height="860" loading="lazy" decoding="async" /></noscript>
       <p class="about-band__caption"><strong>Pool, fire feature and lighting</strong><span>Phoenix, AZ &middot; Example project</span></p>
     </section>
 
@@ -249,7 +256,7 @@
     <a href="tel:4805550142" class="btn btn--solid" data-site-phone-link>Call Now</a>
     <a href="/free-consultation" class="btn btn--outline-dark">Get a Free Quote</a>
   </div>
-  <script src="/site-config.js?v=20261129lighthouse" defer></script>
-  <script src="/script.min.js?v=20261129lighthouse" defer></script>
+  <script src="/site-config.js?v=20261129pageperf" defer></script>
+  <script src="/script.min.js?v=20261129pageperf" defer></script>
 </body>
 </html>

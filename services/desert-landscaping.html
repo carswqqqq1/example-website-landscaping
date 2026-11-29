@@ -26,9 +26,16 @@
   <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/slide5-768.avif 768w, /img/projects/slide5-640.avif 1200w, /img/projects/slide5-1280.avif 1630w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/services.min.css?v=20261129lighthouse" />
+  <link rel="stylesheet" href="/fonts-home.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/services.min.css?v=20261129pageperf" />
+  <script>
+    /* Only the hero photo and the two preloaded fonts load before the first paint. The other font weights
+       (fonts-late.css) and the photos below the hero (data-src) wait for the load event. */
+    addEventListener('load',function(){var d=document,l=d.createElement('link');l.rel='stylesheet';l.href='/fonts-late.min.css?v=20261129pageperf';d.head.appendChild(l);
+      [].forEach.call(d.querySelectorAll('img[data-src]'),function(i){var s=i.getAttribute('data-srcset');if(s)i.srcset=s;i.src=i.getAttribute('data-src');i.removeAttribute('data-srcset');i.removeAttribute('data-src')})});
+  </script>
+  <noscript><link rel="stylesheet" href="/fonts-late.min.css?v=20261129pageperf" /><style>img[data-src]{display:none}</style></noscript>
 
   <script type="application/ld+json">
     {
@@ -93,7 +100,7 @@
   <header class="nav is-scrolled" id="nav">
     <div class="nav__inner">
       <a href="/" class="nav__logo" aria-label="Mesa Wren Landscape Co. home">
-        <img src="../img/logo.png" alt="Mesa Wren Landscape Co." class="nav__logo-img" data-site-logo width="106" height="96" />
+        <img src="../img/logo-160.png" alt="Mesa Wren Landscape Co." class="nav__logo-img" data-site-logo width="106" height="96" />
       </a>
       <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -190,7 +197,7 @@
     </section>
 
     <!-- service-band -->
-    <section class="service-band" id="service-photo-band" aria-label="Example project photo"><img src="../img/projects/slide6-1280.avif" srcset="../img/projects/slide6-768.avif 768w, ../img/projects/slide6-640.avif 640w, ../img/projects/slide6-1280.avif 1280w" sizes="100vw" alt="Pool, boulders and desert planting below red rock" loading="lazy" decoding="async" width="1280" height="675" /><p class="service-band__caption"><strong>Pool, boulders and desert planting below red rock</strong><span>Example project</span></p></section>
+    <section class="service-band" id="service-photo-band" aria-label="Example project photo"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E" data-src="../img/projects/slide6-1280.avif" data-srcset="../img/projects/slide6-768.avif 768w, ../img/projects/slide6-640.avif 640w, ../img/projects/slide6-1280.avif 1280w" sizes="100vw" alt="Pool, boulders and desert planting below red rock" loading="lazy" decoding="async" width="1280" height="675" /><noscript><img src="../img/projects/slide6-1280.avif" srcset="../img/projects/slide6-768.avif 768w, ../img/projects/slide6-640.avif 640w, ../img/projects/slide6-1280.avif 1280w" sizes="100vw" alt="Pool, boulders and desert planting below red rock" loading="lazy" decoding="async" width="1280" height="675" /></noscript><p class="service-band__caption"><strong>Pool, boulders and desert planting below red rock</strong><span>Example project</span></p></section>
     <!-- /service-band -->
 
     <section class="service-block service-block--alt">
@@ -369,9 +376,9 @@
     <a href="/free-consultation?service=desert-landscaping&source=service_page&autostart=1" class="btn btn--outline-dark" data-service-consultation-link>Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129lighthouse" defer></script>
-  <script src="/services-data.min.js?v=20261129lighthouse" defer></script>
-  <script src="/services.min.js?v=20261129lighthouse" defer></script>
-  <script src="/script.min.js?v=20261129lighthouse" defer></script>
+  <script src="/site-config.js?v=20261129pageperf" defer></script>
+  <script src="/services-data.min.js?v=20261129pageperf" defer></script>
+  <script src="/services.min.js?v=20261129pageperf" defer></script>
+  <script src="/script.min.js?v=20261129pageperf" defer></script>
 </body>
 </html>

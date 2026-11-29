@@ -30,9 +30,16 @@
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/slide1-768.avif 768w, /img/projects/slide1-640.avif 1200w, /img/projects/slide1-1280.avif 1630w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129lighthouse" />
-  <link rel="stylesheet" href="/portfolio.min.css?v=20261129lighthouse" />
+  <link rel="stylesheet" href="/fonts-home.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129pageperf" />
+  <link rel="stylesheet" href="/portfolio.min.css?v=20261129pageperf" />
+  <script>
+    /* Only the hero photo and the two preloaded fonts load before the first paint. The other font weights
+       (fonts-late.css) and the photos below the hero (data-src) wait for the load event. */
+    addEventListener('load',function(){var d=document,l=d.createElement('link');l.rel='stylesheet';l.href='/fonts-late.min.css?v=20261129pageperf';d.head.appendChild(l);
+      [].forEach.call(d.querySelectorAll('img[data-src]'),function(i){var s=i.getAttribute('data-srcset');if(s)i.srcset=s;i.src=i.getAttribute('data-src');i.removeAttribute('data-srcset');i.removeAttribute('data-src')})});
+  </script>
+  <noscript><link rel="stylesheet" href="/fonts-late.min.css?v=20261129pageperf" /><style>img[data-src]{display:none}</style></noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -168,7 +175,7 @@
 
         <figure data-services="landscape-design artificial-turf desert-landscaping" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Outdoor Living" data-location="Scottsdale, AZ" data-detail="Pool Surround + Rock Waterfall + Turf + Desert Planting">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide6-1280.avif" srcset="img/projects/slide6-768.avif 768w, img/projects/slide6-640.avif 1200w, img/projects/slide6-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide6-1280.avif" data-srcset="img/projects/slide6-768.avif 768w, img/projects/slide6-640.avif 1200w, img/projects/slide6-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide6-1280.avif" srcset="img/projects/slide6-768.avif 768w, img/projects/slide6-640.avif 1200w, img/projects/slide6-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Outdoor Living</span>
           <figcaption class="pf-item__cap">
@@ -182,7 +189,7 @@
 
         <figure data-services="fire-features hardscaping" class="pf-item reveal reveal--scale" data-cat="hardscape" data-type="Hardscaping" data-location="Paradise Valley, AZ" data-detail="Covered Patio + Fireplace + Travertine Pavers">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/fireplace-1280.avif" srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a fireplace, lounge seating and travertine pavers in Paradise Valley" loading="lazy" decoding="async" width="1600" height="1066" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E" data-src="img/projects/fireplace-1280.avif" data-srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a fireplace, lounge seating and travertine pavers in Paradise Valley" loading="lazy" decoding="async" width="1600" height="1066" /><noscript><img src="img/projects/fireplace-1280.avif" srcset="img/projects/fireplace-768.avif 768w, img/projects/fireplace-640.avif 640w, img/projects/fireplace-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a fireplace, lounge seating and travertine pavers in Paradise Valley" loading="lazy" decoding="async" width="1600" height="1066" /></noscript>
           </div>
           <span class="pf-item__chip">Hardscaping</span>
           <figcaption class="pf-item__cap">
@@ -196,7 +203,7 @@
 
         <figure data-services="desert-landscaping artificial-turf" class="pf-item reveal reveal--scale" data-cat="desert" data-type="Desert Xeriscape" data-location="Fountain Hills, AZ" data-detail="Stepping Stones + Desert Planting + Small Water Feature">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/zen-garden-1280.avif" srcset="img/projects/zen-garden-768.avif 768w, img/projects/zen-garden-640.avif 640w, img/projects/zen-garden-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Side yard with stepping stones, desert plants and a small water feature in Fountain Hills" loading="lazy" decoding="async" width="1600" height="954" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E" data-src="img/projects/zen-garden-1280.avif" data-srcset="img/projects/zen-garden-768.avif 768w, img/projects/zen-garden-640.avif 640w, img/projects/zen-garden-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Side yard with stepping stones, desert plants and a small water feature in Fountain Hills" loading="lazy" decoding="async" width="1600" height="954" /><noscript><img src="img/projects/zen-garden-1280.avif" srcset="img/projects/zen-garden-768.avif 768w, img/projects/zen-garden-640.avif 640w, img/projects/zen-garden-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Side yard with stepping stones, desert plants and a small water feature in Fountain Hills" loading="lazy" decoding="async" width="1600" height="954" /></noscript>
           </div>
           <span class="pf-item__chip">Desert Xeriscape</span>
           <figcaption class="pf-item__cap">
@@ -210,7 +217,7 @@
 
         <figure data-services="desert-landscaping landscape-design" class="pf-item reveal reveal--scale" data-cat="frontyard" data-type="Curb Appeal" data-location="Cave Creek, AZ" data-detail="Decomposed Granite + Boulders + Dry Creek Bed">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide5-1280.avif" srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Front yard with decomposed granite, boulders, a dry creek bed and desert plants in Cave Creek" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide5-1280.avif" data-srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Front yard with decomposed granite, boulders, a dry creek bed and desert plants in Cave Creek" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide5-1280.avif" srcset="img/projects/slide5-768.avif 768w, img/projects/slide5-640.avif 1200w, img/projects/slide5-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Front yard with decomposed granite, boulders, a dry creek bed and desert plants in Cave Creek" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Curb Appeal</span>
           <figcaption class="pf-item__cap">
@@ -224,7 +231,7 @@
 
         <figure data-services="outdoor-kitchens pergola-shade outdoor-lighting artificial-turf" class="pf-item reveal reveal--scale" data-cat="outdoor" data-type="Outdoor Living" data-location="Phoenix, AZ" data-detail="String-Lit Patio + Dining + Grill">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/shade-structure-1280.avif" srcset="img/projects/shade-structure-768.avif 768w, img/projects/shade-structure-640.avif 1200w, img/projects/shade-structure-1280.avif 2000w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver patio with a dining set, grill and string lights at dusk" loading="lazy" decoding="async" width="1000" height="668" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E" data-src="img/projects/shade-structure-1280.avif" data-srcset="img/projects/shade-structure-768.avif 768w, img/projects/shade-structure-640.avif 1200w, img/projects/shade-structure-1280.avif 2000w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver patio with a dining set, grill and string lights at dusk" loading="lazy" decoding="async" width="1000" height="668" /><noscript><img src="img/projects/shade-structure-1280.avif" srcset="img/projects/shade-structure-768.avif 768w, img/projects/shade-structure-640.avif 1200w, img/projects/shade-structure-1280.avif 2000w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver patio with a dining set, grill and string lights at dusk" loading="lazy" decoding="async" width="1000" height="668" /></noscript>
           </div>
           <span class="pf-item__chip">Outdoor Living</span>
           <figcaption class="pf-item__cap">
@@ -238,7 +245,7 @@
 
         <figure data-services="hardscaping outdoor-lighting" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Pool Patio" data-location="Example project" data-detail="Covered Patio + Dining Area + Lit Pool Edge">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide8-1280.avif" srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a dining table beside a lit pool at dusk" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide8-1280.avif" data-srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a dining table beside a lit pool at dusk" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide8-1280.avif" srcset="img/projects/slide8-768.avif 768w, img/projects/slide8-640.avif 1200w, img/projects/slide8-1280.avif 2400w" sizes="(max-width: 600px) 100vw, 33vw" alt="Covered patio with a dining table beside a lit pool at dusk" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Pool Patio</span>
           <figcaption class="pf-item__cap">
@@ -252,7 +259,7 @@
 
         <figure data-services="fire-features hardscaping artificial-turf" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Fire Feature" data-location="Scottsdale, AZ" data-detail="Round Fire Pit + Travertine Patio + Turf">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/firepit-1280.avif" srcset="img/projects/firepit-768.avif 768w, img/projects/firepit-640.avif 640w, img/projects/firepit-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Round stone fire pit on a travertine patio beside a pool in Scottsdale" loading="lazy" decoding="async" width="1600" height="900" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E" data-src="img/projects/firepit-1280.avif" data-srcset="img/projects/firepit-768.avif 768w, img/projects/firepit-640.avif 640w, img/projects/firepit-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Round stone fire pit on a travertine patio beside a pool in Scottsdale" loading="lazy" decoding="async" width="1600" height="900" /><noscript><img src="img/projects/firepit-1280.avif" srcset="img/projects/firepit-768.avif 768w, img/projects/firepit-640.avif 640w, img/projects/firepit-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Round stone fire pit on a travertine patio beside a pool in Scottsdale" loading="lazy" decoding="async" width="1600" height="900" /></noscript>
           </div>
           <span class="pf-item__chip">Fire Feature</span>
           <figcaption class="pf-item__cap">
@@ -266,7 +273,7 @@
 
         <figure data-services="desert-landscaping artificial-turf" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Backyard" data-location="Chandler, AZ" data-detail="Gravel Island + Palms + Turf Border">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide7-1280.avif" srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Backyard with a gravel planting island, palms, turf and a pool in Chandler" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide7-1280.avif" data-srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Backyard with a gravel planting island, palms, turf and a pool in Chandler" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide7-1280.avif" srcset="img/projects/slide7-768.avif 768w, img/projects/slide7-640.avif 1200w, img/projects/slide7-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Backyard with a gravel planting island, palms, turf and a pool in Chandler" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Backyard</span>
           <figcaption class="pf-item__cap">
@@ -280,7 +287,7 @@
 
         <figure data-services="hardscaping artificial-turf" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Outdoor Living" data-location="North Phoenix, AZ" data-detail="Paver Steps + Turf + Pool Lounge">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide4-1280.avif" srcset="img/projects/slide4-768.avif 768w, img/projects/slide4-640.avif 1200w, img/projects/slide4-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool in North Phoenix" loading="lazy" decoding="async" width="1620" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1620 860'%3E%3C/svg%3E" data-src="img/projects/slide4-1280.avif" data-srcset="img/projects/slide4-768.avif 768w, img/projects/slide4-640.avif 1200w, img/projects/slide4-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool in North Phoenix" loading="lazy" decoding="async" width="1620" height="860" /><noscript><img src="img/projects/slide4-1280.avif" srcset="img/projects/slide4-768.avif 768w, img/projects/slide4-640.avif 1200w, img/projects/slide4-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool in North Phoenix" loading="lazy" decoding="async" width="1620" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Outdoor Living</span>
           <figcaption class="pf-item__cap">
@@ -295,7 +302,7 @@
 
         <figure data-services="fire-features hardscaping outdoor-lighting" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Fire Feature" data-location="Mesa, AZ" data-detail="Fire Table + Paver Patio + Pool Lighting">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide3-1280.avif" srcset="img/projects/slide3-768.avif 768w, img/projects/slide3-640.avif 1200w, img/projects/slide3-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Fire table on a paver patio beside a lit pool in Mesa" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide3-1280.avif" data-srcset="img/projects/slide3-768.avif 768w, img/projects/slide3-640.avif 1200w, img/projects/slide3-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Fire table on a paver patio beside a lit pool in Mesa" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide3-1280.avif" srcset="img/projects/slide3-768.avif 768w, img/projects/slide3-640.avif 1200w, img/projects/slide3-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Fire table on a paver patio beside a lit pool in Mesa" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Fire Feature</span>
           <figcaption class="pf-item__cap">
@@ -309,7 +316,7 @@
 
         <figure data-services="landscape-design hardscaping" class="pf-item reveal reveal--scale" data-cat="water" data-type="Water Feature" data-location="Rio Verde, AZ" data-detail="Spa + Sheer Water Wall + Desert Views">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide2-1280.avif" srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Small spa with a tiled sheer water wall and desert views in Rio Verde" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide2-1280.avif" data-srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Small spa with a tiled sheer water wall and desert views in Rio Verde" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide2-1280.avif" srcset="img/projects/slide2-768.avif 768w, img/projects/slide2-640.avif 1200w, img/projects/slide2-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Small spa with a tiled sheer water wall and desert views in Rio Verde" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Water Feature</span>
           <figcaption class="pf-item__cap">
@@ -323,7 +330,7 @@
 
         <figure data-services="fire-features outdoor-lighting artificial-turf" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Backyard Resort" data-location="Carefree, AZ" data-detail="Linear Fire Table + Landscape Lighting + Turf">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/after-30.jpg" srcset="img/projects/after-30-768.avif 768w, img/projects/after-30-640.avif 640w" sizes="(max-width: 600px) 100vw, 33vw" alt="Linear fire table, landscape lighting and turf at dusk in Carefree" loading="lazy" decoding="async" width="880" height="670" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 880 670'%3E%3C/svg%3E" data-src="img/projects/after-30.jpg" data-srcset="img/projects/after-30-768.avif 768w, img/projects/after-30-640.avif 640w" sizes="(max-width: 600px) 100vw, 33vw" alt="Linear fire table, landscape lighting and turf at dusk in Carefree" loading="lazy" decoding="async" width="880" height="670" /><noscript><img src="img/projects/after-30.jpg" srcset="img/projects/after-30-768.avif 768w, img/projects/after-30-640.avif 640w" sizes="(max-width: 600px) 100vw, 33vw" alt="Linear fire table, landscape lighting and turf at dusk in Carefree" loading="lazy" decoding="async" width="880" height="670" /></noscript>
           </div>
           <span class="pf-item__chip">Backyard Resort</span>
           <figcaption class="pf-item__cap">
@@ -337,7 +344,7 @@
 
         <figure data-services="landscape-design desert-landscaping" class="pf-item reveal reveal--scale" data-cat="water" data-type="Water Feature" data-location="Scottsdale, AZ" data-detail="Bowl Fountain + River Rock + Entry Planting">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/water-feature-1280.avif" srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Bowl fountain filled with river rock at a front entry in Scottsdale" loading="lazy" decoding="async" width="1333" height="2000" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1333 2000'%3E%3C/svg%3E" data-src="img/projects/water-feature-1280.avif" data-srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Bowl fountain filled with river rock at a front entry in Scottsdale" loading="lazy" decoding="async" width="1333" height="2000" /><noscript><img src="img/projects/water-feature-1280.avif" srcset="img/projects/water-feature-768.avif 768w, img/projects/water-feature-640.avif 640w, img/projects/water-feature-1280.avif 1280w" sizes="(max-width: 600px) 100vw, 33vw" alt="Bowl fountain filled with river rock at a front entry in Scottsdale" loading="lazy" decoding="async" width="1333" height="2000" /></noscript>
           </div>
           <span class="pf-item__chip">Water Feature</span>
           <figcaption class="pf-item__cap">
@@ -351,7 +358,7 @@
 
         <figure data-services="fire-features pergola-shade hardscaping" class="pf-item reveal reveal--scale" data-cat="backyard" data-type="Outdoor Living" data-location="Chandler, AZ" data-detail="Pool Cabana + Fireplace + Travertine Deck">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/slide1-1280.avif" srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool and cabana with a fireplace under palms in Chandler" loading="lazy" decoding="async" width="1630" height="860" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E" data-src="img/projects/slide1-1280.avif" data-srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool and cabana with a fireplace under palms in Chandler" loading="lazy" decoding="async" width="1630" height="860" /><noscript><img src="img/projects/slide1-1280.avif" srcset="img/projects/slide1-768.avif 768w, img/projects/slide1-640.avif 1200w, img/projects/slide1-1280.avif 1630w" sizes="(max-width: 600px) 100vw, 33vw" alt="Pool and cabana with a fireplace under palms in Chandler" loading="lazy" decoding="async" width="1630" height="860" /></noscript>
           </div>
           <span class="pf-item__chip">Outdoor Living</span>
           <figcaption class="pf-item__cap">
@@ -365,7 +372,7 @@
 
         <figure data-services="desert-landscaping landscape-design" class="pf-item reveal reveal--scale" data-cat="water" data-type="Water Feature" data-location="Gilbert, AZ" data-detail="Ceramic Pot Fountains + River Rock + Desert Accents">
           <div class="pf-item__img-wrap">
-            <img src="img/projects/after-29-1280.avif" srcset="img/projects/after-29-768.avif 768w, img/projects/after-29-640.avif 640w, img/projects/after-29-1280.avif 880w" sizes="(max-width: 600px) 100vw, 33vw" alt="Three ceramic pot fountains set in river rock in Gilbert" loading="lazy" decoding="async" width="880" height="670" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 880 670'%3E%3C/svg%3E" data-src="img/projects/after-29-1280.avif" data-srcset="img/projects/after-29-768.avif 768w, img/projects/after-29-640.avif 640w, img/projects/after-29-1280.avif 880w" sizes="(max-width: 600px) 100vw, 33vw" alt="Three ceramic pot fountains set in river rock in Gilbert" loading="lazy" decoding="async" width="880" height="670" /><noscript><img src="img/projects/after-29-1280.avif" srcset="img/projects/after-29-768.avif 768w, img/projects/after-29-640.avif 640w, img/projects/after-29-1280.avif 880w" sizes="(max-width: 600px) 100vw, 33vw" alt="Three ceramic pot fountains set in river rock in Gilbert" loading="lazy" decoding="async" width="880" height="670" /></noscript>
           </div>
           <span class="pf-item__chip">Water Feature</span>
           <figcaption class="pf-item__cap">
@@ -506,8 +513,8 @@
     </div>
   </div>
 
-  <script src="/site-config.js?v=20261129lighthouse" defer></script>
-  <script src="/script.min.js?v=20261129lighthouse" defer></script>
-  <script src="/portfolio.min.js?v=20261129lighthouse" defer></script>
+  <script src="/site-config.js?v=20261129pageperf" defer></script>
+  <script src="/script.min.js?v=20261129pageperf" defer></script>
+  <script src="/portfolio.min.js?v=20261129pageperf" defer></script>
 </body>
 </html>
