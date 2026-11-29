@@ -24,9 +24,16 @@
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="image" href="/img/projects/after-29-768.avif" type="image/avif" media="(max-width: 700px)" fetchpriority="high" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129bandgen" />
+  <link rel="stylesheet" href="/fonts-home.min.css?v=20261129bandgen" />
   <link rel="stylesheet" href="/styles.min.css?v=20261129bandgen" />
   <link rel="stylesheet" href="/pages.min.css?v=20261129bandgen" />
+  <script>
+    /* Only the hero photo and the two preloaded fonts load before the first paint. The other font weights
+       (fonts-late.css) and the photos below the hero (data-src) wait for the load event and the first paint. */
+    addEventListener('load',function(){requestAnimationFrame(function(){setTimeout(function(){var d=document,l=d.createElement('link');l.rel='stylesheet';l.href='/fonts-late.min.css?v=20261129bandgen';d.head.appendChild(l);
+      [].forEach.call(d.querySelectorAll('img[data-src]'),function(i){var s=i.getAttribute('data-srcset');if(s)i.srcset=s;i.src=i.getAttribute('data-src');i.removeAttribute('data-srcset');i.removeAttribute('data-src')})},0)})});
+  </script>
+  <noscript><link rel="stylesheet" href="/fonts-late.min.css?v=20261129bandgen" /><style>img[data-src]{display:none}</style></noscript>
   <script type="application/ld+json">
     {"@context":"https://schema.org","@graph":[
       {"@type":"Service","@id":"https://demo.tryarroyo.com/gilbert-landscaping#service","name":"Gilbert Landscaping Design Build","serviceType":"Landscape design and outdoor living construction","provider":{"@id":"https://demo.tryarroyo.com/#business"},"areaServed":[{"@type":"City","name":"Gilbert"},{"@type":"City","name":"Mesa"},{"@type":"City","name":"Chandler"}],"url":"https://demo.tryarroyo.com/gilbert-landscaping"},
