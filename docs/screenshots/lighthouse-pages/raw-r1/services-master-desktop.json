@@ -1,0 +1,942 @@
+{
+ "/services": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 364.65675,
+    "largest-contentful-paint": 1164.6567499999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 364.65675,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":121.55225,\"percent\":\"10%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":125.87673288938699,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":917.2277671106128,\"percent\":\"79%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      13,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      14,
+      30
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      14,
+      30
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      14,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      14,
+      29
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      14,
+      29
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      30
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      36,
+      40
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      37,
+      42
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      43,
+      46
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      46,
+      54
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      98,
+      108
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      98,
+      111
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      99,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      99,
+      115
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "High",
+      88,
+      94,
+      104
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "High",
+      126,
+      95,
+      106
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "High",
+      24,
+      95,
+      105
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "High",
+      190,
+      95,
+      108
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      96,
+      108
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      96,
+      112
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      112,
+      119
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      112,
+      119
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      113,
+      119
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      113,
+      120
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":162},{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":82},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 143,
+     "lcp": 143,
+     "dcl": 1,
+     "load": 142
+    },
+    "cpu": 164.1750000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      77
+     ],
+     [
+      "styleLayout",
+      45
+     ],
+     [
+      "scriptEvaluation",
+      23
+     ],
+     [
+      "scriptParseCompile",
+      8
+     ],
+     [
+      "paintCompositeRender",
+      6
+     ],
+     [
+      "parseHTML",
+      5
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 143,
+     "si": 160,
+     "lastVisual": 422
+    },
+    "tti": 1184.65675,
+    "boot": [
+     [
+      "/services",
+      67,
+      3
+     ],
+     [
+      "Unattributable",
+      59,
+      1
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 332.8589,
+    "largest-contentful-paint": 1172.8589,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 418.97645138938475,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":124.2863,\"percent\":\"11%\"},{\"phase\":\"Load Delay\",\"timing\":16.983681323114823,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":112.57972068097845,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":919.0091979959067,\"percent\":\"78%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      25
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      21,
+      38
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      30
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      31
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      24,
+      38
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      28,
+      39
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      28,
+      41
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      30,
+      42
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      38,
+      44
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      111,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      119
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      113,
+      123
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "High",
+      88,
+      123,
+      136
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "High",
+      126,
+      123,
+      136
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "High",
+      24,
+      124,
+      134
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "High",
+      190,
+      124,
+      143
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      124,
+      141
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      124,
+      144
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      138,
+      147
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      139,
+      151
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      145,
+      150
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      146,
+      153
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":84},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":164},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 180,
+     "lcp": 180,
+     "dcl": 111,
+     "load": 130
+    },
+    "cpu": 171.27300000000022,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      67
+     ],
+     [
+      "other",
+      65
+     ],
+     [
+      "scriptEvaluation",
+      14
+     ],
+     [
+      "parseHTML",
+      10
+     ],
+     [
+      "paintCompositeRender",
+      9
+     ],
+     [
+      "scriptParseCompile",
+      6
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 180,
+     "si": 197,
+     "lastVisual": 442
+    },
+    "tti": 1192.8589,
+    "boot": [
+     [
+      "/services",
+      75,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 328.97569999999996,
+    "largest-contentful-paint": 1168.9757,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 410.8623433884553,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":122.9919,\"percent\":\"11%\"},{\"phase\":\"Load Delay\",\"timing\":10.330007869854725,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":246.96100667334719,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":788.692785456798,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      24
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      56
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      23
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      33
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      20,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      23,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      25,
+      37
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      26,
+      43
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      33,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      37,
+      52
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      109,
+      114
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      115
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      115
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      116
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "High",
+      88,
+      121,
+      127
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "High",
+      126,
+      121,
+      129
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "High",
+      24,
+      122,
+      128
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "High",
+      190,
+      122,
+      137
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      122,
+      132
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      122,
+      137
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      129,
+      146
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      130,
+      147
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      130,
+      146
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      135,
+      147
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":83},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":163},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 174,
+     "lcp": 174,
+     "dcl": 11,
+     "load": 125
+    },
+    "cpu": 167.3820000000002,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      76
+     ],
+     [
+      "other",
+      56
+     ],
+     [
+      "scriptEvaluation",
+      15
+     ],
+     [
+      "paintCompositeRender",
+      9
+     ],
+     [
+      "scriptParseCompile",
+      6
+     ],
+     [
+      "parseHTML",
+      5
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 174,
+     "si": 191,
+     "lastVisual": 437
+    },
+    "tti": 1188.9757,
+    "boot": [
+     [
+      "/services",
+      79,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}

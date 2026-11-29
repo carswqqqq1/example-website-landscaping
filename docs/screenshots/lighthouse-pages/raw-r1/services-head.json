@@ -1,0 +1,2570 @@
+{
+ "/services": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.1036,
+    "largest-contentful-paint": 2157.2072,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1233.7843243716611,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.5518,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":458.98100253374577,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1244.674397466254,\"percent\":\"58%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      30
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      20,
+      42
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      39
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      21,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      50,
+      54
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      50,
+      59
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      51,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      51,
+      62
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      79,
+      110
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      79,
+      111
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      118,
+      123
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      119,
+      125
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      119,
+      125
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      119,
+      125
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      119,
+      126
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      119,
+      126
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      124,
+      130
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      125,
+      131
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      126,
+      132
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      126,
+      132
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      130,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      144,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      151
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      144,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      151
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 101,
+     "lcp": 101,
+     "dcl": 0,
+     "load": 120
+    },
+    "cpu": 567.564000000001,
+    "lt": [
+     [
+      "/services",
+      608,
+      52
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      212
+     ],
+     [
+      "styleLayout",
+      187
+     ],
+     [
+      "scriptEvaluation",
+      64
+     ],
+     [
+      "paintCompositeRender",
+      44
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      26
+     ],
+     [
+      "garbageCollection",
+      8
+     ]
+    ],
+    "obs2": {
+     "fp": 101,
+     "si": 195,
+     "lastVisual": 2455
+    },
+    "tti": 2157.2072,
+    "boot": [
+     [
+      "/services",
+      257,
+      13
+     ],
+     [
+      "Unattributable",
+      164,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      96,
+      34
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.1811,
+    "largest-contentful-paint": 2151.3622000000005,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.1811,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.09055,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":450.09269955516413,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1248.1789504448363,\"percent\":\"58%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      16,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      28
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      20,
+      48
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      46
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      21,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      28,
+      48
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      52,
+      61
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      54,
+      63
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      58,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      60,
+      66
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      121
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      122
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      127
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      125,
+      128
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      126,
+      131
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      126,
+      131
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      126,
+      133
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      126,
+      134
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      127,
+      138
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      129,
+      138
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      131,
+      139
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      131,
+      139
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      134,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      147
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      143,
+      147
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      147
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      144,
+      148
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      148
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 116,
+     "lcp": 116,
+     "dcl": 0,
+     "load": 127
+    },
+    "cpu": 644.6960000000013,
+    "lt": [
+     [
+      "/services",
+      655,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      270
+     ],
+     [
+      "styleLayout",
+      205
+     ],
+     [
+      "scriptEvaluation",
+      82
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "paintCompositeRender",
+      28
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "garbageCollection",
+      5
+     ]
+    ],
+    "obs2": {
+     "fp": 116,
+     "si": 187,
+     "lastVisual": 2479
+    },
+    "tti": 2151.3622000000005,
+    "boot": [
+     [
+      "/services",
+      285,
+      10
+     ],
+     [
+      "Unattributable",
+      204,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      91,
+      35
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.9837,
+    "largest-contentful-paint": 2147.9674000000005,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.9837,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.49185,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":222.25076495012524,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1473.2247850498752,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      26
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      35
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      31
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      20,
+      31
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      44,
+      50
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      44,
+      51
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      50,
+      53
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      50,
+      63
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      117
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      90,
+      118
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      123,
+      124
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      126,
+      129
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      126,
+      129
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      126,
+      133
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      126,
+      135
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      126,
+      134
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      126,
+      134
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      129,
+      135
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      132,
+      136
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      134,
+      136
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      135,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      145
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      142,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      145
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      143,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      146
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 124
+    },
+    "cpu": 629.6120000000009,
+    "lt": [
+     [
+      "/services",
+      614,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      274
+     ],
+     [
+      "styleLayout",
+      205
+     ],
+     [
+      "scriptEvaluation",
+      74
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      16
+     ],
+     [
+      "garbageCollection",
+      8
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 206,
+     "lastVisual": 2461
+    },
+    "tti": 2147.9674000000005,
+    "boot": [
+     [
+      "/services",
+      287,
+      10
+     ],
+     [
+      "Unattributable",
+      175,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      93,
+      38
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.9215,
+    "largest-contentful-paint": 2162.843,
+    "total-blocking-time": 1.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1267.7273651541304,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.46075,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":85.81732657061303,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":318.3643985267465,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1306.2005249026402,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      36
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      36
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      31,
+      49
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      46
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      32,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      35,
+      50
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      55,
+      62
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      57,
+      64
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      61,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      61,
+      71
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      92,
+      130
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      93,
+      131
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      135,
+      140
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      135,
+      142
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      135,
+      142
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      138,
+      143
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      138,
+      148
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      138,
+      148
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      143,
+      149
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      145,
+      150
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      146,
+      152
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      148,
+      152
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      148,
+      153
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      163,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      163,
+      170
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      163,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      163,
+      171
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      164,
+      170
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 127,
+     "lcp": 127,
+     "dcl": 0,
+     "load": 136
+    },
+    "cpu": 683.3760000000015,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      3612,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      276
+     ],
+     [
+      "styleLayout",
+      218
+     ],
+     [
+      "scriptEvaluation",
+      72
+     ],
+     [
+      "scriptParseCompile",
+      40
+     ],
+     [
+      "paintCompositeRender",
+      36
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "garbageCollection",
+      9
+     ]
+    ],
+    "obs2": {
+     "fp": 127,
+     "si": 198,
+     "lastVisual": 2491
+    },
+    "tti": 3125.30375,
+    "boot": [
+     [
+      "/services",
+      280,
+      11
+     ],
+     [
+      "Unattributable",
+      217,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      118,
+      46
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.94,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.7528,
+    "largest-contentful-paint": 2234.1937999999996,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1249.371666076699,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.3764,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":360.95285682283134,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1419.8645431771683,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      35
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      22,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      39
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      25,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      49,
+      54
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      49,
+      61
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      49,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      49,
+      63
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      118
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      120
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      128
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      126,
+      131
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      127,
+      137
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      127,
+      137
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      127,
+      138
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      127,
+      138
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      130,
+      140
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      132,
+      142
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      138,
+      144
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      140,
+      144
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      141,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      152,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      152,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      152,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      152,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      153,
+      158
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 123,
+     "lcp": 123,
+     "dcl": 0,
+     "load": 127
+    },
+    "cpu": 646.3920000000014,
+    "lt": [
+     [
+      "/services",
+      607,
+      67
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      252
+     ],
+     [
+      "other",
+      240
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "paintCompositeRender",
+      36
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      19
+     ],
+     [
+      "garbageCollection",
+      8
+     ]
+    ],
+    "obs2": {
+     "fp": 123,
+     "si": 215,
+     "lastVisual": 2468
+    },
+    "tti": 2241.86262,
+    "boot": [
+     [
+      "/services",
+      342,
+      12
+     ],
+     [
+      "Unattributable",
+      161,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      101,
+      37
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.3202,
+    "largest-contentful-paint": 2159.6404,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1237.5985574411707,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.1601,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":3.300851412159318,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":422.406221631965,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1280.773226955876,\"percent\":\"59%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      35
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      25,
+      49
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      49
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      26,
+      50
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      50
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      57,
+      62
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      58,
+      65
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      59,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      59,
+      70
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      92,
+      126
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      92,
+      127
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      132,
+      139
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      132,
+      145
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      133,
+      147
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      133,
+      145
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      133,
+      149
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      136,
+      148
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      146,
+      150
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      147,
+      150
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      147,
+      152
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      148,
+      151
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      149,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      160,
+      163
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      160,
+      163
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      160,
+      163
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      160,
+      164
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      160,
+      164
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 122,
+     "lcp": 122,
+     "dcl": 0,
+     "load": 133
+    },
+    "cpu": 643.788000000001,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      58
+     ],
+     [
+      "/services",
+      667,
+      52
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      281
+     ],
+     [
+      "styleLayout",
+      214
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "paintCompositeRender",
+      36
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "parseHTML",
+      19
+     ],
+     [
+      "garbageCollection",
+      6
+     ]
+    ],
+    "obs2": {
+     "fp": 122,
+     "si": 193,
+     "lastVisual": 2485
+    },
+    "tti": 2159.6404,
+    "boot": [
+     [
+      "/services",
+      278,
+      11
+     ],
+     [
+      "Unattributable",
+      215,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      105,
+      40
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.94,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-110-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.7826,
+    "largest-contentful-paint": 2233.26085,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.7826,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide2-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale s…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"A small lit spa with a sheet waterfall from a glass tile wall, on a pale stone …\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.3913,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":116.79407845666674,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":1663.0754715433334,\"percent\":\"74%\"}]}]}",
+    "req": [
+     [
+      "/services",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      24
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      20,
+      27
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      32
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      23,
+      34
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      24,
+      27
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      42,
+      46
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      43,
+      51
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      45,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      45,
+      56
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 427'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      70,
+      100
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      70,
+      100
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      105,
+      109
+     ],
+     [
+      "/img/projects/slide6-640.avif",
+      "Image",
+      "Low",
+      88,
+      105,
+      113
+     ],
+     [
+      "/img/projects/slide5-640.avif",
+      "Image",
+      "Low",
+      126,
+      105,
+      113
+     ],
+     [
+      "/img/projects/fireplace-640.avif",
+      "Image",
+      "Low",
+      24,
+      106,
+      113
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      106,
+      121
+     ],
+     [
+      "/img/projects/slide1-640.avif",
+      "Image",
+      "Low",
+      128,
+      106,
+      114
+     ],
+     [
+      "/img/projects/firepit-640.avif",
+      "Image",
+      "Low",
+      18,
+      112,
+      124
+     ],
+     [
+      "/img/projects/slide8-640.avif",
+      "Image",
+      "Low",
+      55,
+      113,
+      125
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      113,
+      127
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      113,
+      129
+     ],
+     [
+      "/img/projects/slide7-640.avif",
+      "Image",
+      "Low",
+      100,
+      120,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      134,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      134,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      141
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 107,
+     "lcp": 107,
+     "dcl": 0,
+     "load": 104
+    },
+    "cpu": 530.0720000000007,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      221
+     ],
+     [
+      "styleLayout",
+      171
+     ],
+     [
+      "scriptEvaluation",
+      61
+     ],
+     [
+      "paintCompositeRender",
+      32
+     ],
+     [
+      "parseHTML",
+      20
+     ],
+     [
+      "scriptParseCompile",
+      20
+     ],
+     [
+      "garbageCollection",
+      6
+     ]
+    ],
+    "obs2": {
+     "fp": 107,
+     "si": 198,
+     "lastVisual": 2436
+    },
+    "tti": 2240.9304150000003,
+    "boot": [
+     [
+      "/services",
+      229,
+      10
+     ],
+     [
+      "Unattributable",
+      155,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      100,
+      31
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ]
+}
