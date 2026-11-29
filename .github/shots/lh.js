@@ -41,7 +41,7 @@ const server = http.createServer((req, res) => {
       try {
         const r = await lighthouse(base + p, { port: chrome.port, output: 'json', logLevel: 'error' });
         const lhr = r.lhr; const cats = {};
-        for (const [k, c] of Object.entries(lhr.categories)) cats[k] = Math.round(c.score * 100);
+        for (const [k, c] of Object.entries(lhr.categories)) cats[k] = c.score === null ? null : Math.round(c.score * 100);
         const fails = {};
         for (const [k, c] of Object.entries(lhr.categories)) {
           for (const ref of c.auditRefs) {
@@ -52,7 +52,18 @@ const server = http.createServer((req, res) => {
         const m = {}; for (const id of ['first-contentful-paint', 'largest-contentful-paint', 'total-blocking-time', 'cumulative-layout-shift', 'speed-index']) m[id] = lhr.audits[id].numericValue;
         const lcpEl = lhr.audits['largest-contentful-paint-element'];
         m.lcpEl = lcpEl && lcpEl.details && JSON.stringify(lcpEl.details).match(/"snippet":"(.*?)"/) ? JSON.stringify(lcpEl.details).match(/"snippet":"(.*?)"/)[1].slice(0, 160) : '';
-        res.push({ cats, fails, m, warn: lhr.runWarnings });
+        const diag = {};
+        if (process.env.LH_DIAG) {
+          diag.err = lhr.runtimeError || null;
+          const le = lhr.audits['largest-contentful-paint-element'];
+          diag.lcp = le && le.details ? JSON.stringify(le.details).slice(0, 2500) : '';
+          const nr = lhr.audits['network-requests'];
+          diag.req = ((nr && nr.details && nr.details.items) || []).filter((it) => /image|font|stylesheet|script|document/i.test(it.resourceType || '')).map((it) => [it.url.replace('http://127.0.0.1:8080', ''), it.resourceType, it.priority, Math.round(it.transferSize / 1024), Math.round(it.networkRequestTime), Math.round(it.networkEndTime)]);
+          const rb = lhr.audits['render-blocking-insight'] || lhr.audits['render-blocking-resources'];
+          diag.rb = rb && rb.details ? JSON.stringify(rb.details.items || []).slice(0, 1200) : '';
+          diag.vp = lhr.configSettings && lhr.configSettings.screenEmulation;
+        }
+        res.push({ cats, fails, m, warn: lhr.runWarnings, diag });
       } catch (e) { res.push({ error: String(e).slice(0, 300) }); }
       await chrome.kill();
     }
