@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        page: [reviews]
+        page: [reviews, home]
         hinting: [full, none]
     steps:
       - uses: actions/checkout@v4
@@ -28,6 +28,7 @@ jobs:
           if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
           P="/${{ matrix.page }}"; [ "$P" = /home ] && P=/
           SHOT=""; [ "${{ matrix.page }}" = reviews ] && [ "${{ matrix.hinting }}" = full ] && SHOT=docs/screenshots/reviews-cls
+          if [ "${{ matrix.page }}" = reviews ] && [ "${{ matrix.hinting }}" = full ]; then node .github/shots/rev-check.js . docs/screenshots/reviews-cls/behaviour.json; fi
           RUNS=7 node .github/shots/cls.js .before . docs/screenshots/reviews-cls/cls/${{ matrix.hinting }}/${{ matrix.page }}.json "$P" $SHOT
       - run: |
           git config user.name "github-actions[bot]"
