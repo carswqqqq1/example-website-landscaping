@@ -26,9 +26,9 @@
   <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/shade-structure-640.avif 1200w, /img/projects/shade-structure-1280.avif 2000w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerservice1" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innerservice1" />
-  <link rel="stylesheet" href="/services.min.css?v=20261129innerservice1" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129servicecls1" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129servicecls1" />
+  <link rel="stylesheet" href="/services.min.css?v=20261129servicecls1" />
 
   <script type="application/ld+json">
     {
@@ -167,7 +167,11 @@
     </section>
 
     <section class="service-proof-strip" aria-label="Trust indicators">
-      <div class="container service-proof-strip__inner" id="service-proof"><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.2 7.8-8 9-4.8-1.2-8-4-8-9V7l8-4z"></path><path d="M9 12l2 2 4-4"></path></svg></span><p>Outdoor kitchens are laid out around prep flow, seating, and entertaining zones instead of appliance lists alone.</p></article><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19h16"></path><path d="M5 19V7l7-4 7 4v12"></path><path d="M9 12h6"></path></svg></span><p>Utility planning is coordinated early so gas, power, and water do not create last-minute surprises.</p></article><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h10"></path><path d="M17 17l2 2 3-3"></path></svg></span><p>Finish selections are chosen for Arizona heat, weather exposure, and easy long-term upkeep.</p></article></div>
+      <div class="container service-proof-strip__inner" id="service-proof" data-prerendered>
+        <article class="service-proof__item">  <p>Free on-site estimates</p></article>
+        <article class="service-proof__item">  <p>Written scope before work starts</p></article>
+        <article class="service-proof__item">  <p>Reply within one business day</p></article>
+      </div><!-- /service-proof -->
     </section>
 
     <section class="service-block">
@@ -176,8 +180,18 @@
           <h2 class="section-title">Scope and Deliverables</h2>
         </header>
         <ul class="service-checklist reveal reveal--right reveal--d2" id="service-what-you-get"><li>Custom kitchen layout and appliance planning</li><li>Countertop and cabinet finish coordination</li><li>Integrated prep, serving, and seating zones</li><li>Utility routing support for power, gas, and water</li><li>Heat-ready material recommendations</li><li>Design continuity with surrounding hardscape</li></ul>
+        <!-- service-cards -->
+        <div class="service-range reveal" id="service-typical-range"><div class="service-range__intro">  <h3>Typical Project Range</h3></div><div class="service-range__content">  <p class="service-range__value">$20k-$60k</p>  <p class="service-range__note">Final pricing depends on scope and site conditions.</p></div></div>
+        <div class="service-fit reveal" id="service-fit"><article class="service-fit__panel">  <h3>Good fit if</h3>  <ul><li>You host outside often and want cooking, prep, serving, and seating to feel connected.</li><li>You need utility planning handled before appliances and finishes are selected.</li><li>You want the kitchen to match the patio and home instead of looking like a standalone island.</li></ul></article><article class="service-fit__panel">  <h3>Plan for</h3>  <ul><li>Appliances, gas, electric, plumbing, counters, shade, and cabinetry drive most budget swings.</li><li>A kitchen works best when seating and traffic flow are planned before construction.</li><li>Lead times can vary for appliances, specialty finishes, and utility coordination.</li></ul></article></div>
+        <div class="service-quote-guide reveal" id="service-quote-guide"><article class="service-quote-guide__panel service-quote-guide__panel--dark">  <h3>What Changes Outdoor Kitchens Pricing</h3>  <ul><li>Appliance package, utility routing, island size, counter material, and cabinet or masonry style.</li><li>Whether the kitchen needs adjacent patio work, shade, lighting, seating, or fire-feature coordination.</li><li>Gas, electric, water, drainage, access, and finish choices that affect labor and schedule.</li></ul></article><article class="service-quote-guide__panel">  <h3>What Helps Us Respond Faster</h3>  <ul><li>Desired appliances and whether gas, electric, or water already exists nearby.</li><li>Photos of the patio, utility area, seating zone, and shade conditions.</li><li>How you host: quick grilling, full meals, bar seating, prep space, or weekend entertaining.</li></ul>  <a class="text-link" href="../free-consultation?service=outdoor-kitchens&source=service_page&autostart=1">Get a Free Quote &rarr;</a></article></div>
+        <div class="service-proof-blurbs reveal"><article class="service-proof-blurbs__item">  <p>Outdoor kitchens are laid out around prep flow, seating, and entertaining zones instead of appliance lists alone.</p></article><article class="service-proof-blurbs__item">  <p>Utility planning is coordinated early so gas, power, and water do not create last-minute surprises.</p></article><article class="service-proof-blurbs__item">  <p>Finish selections are chosen for Arizona heat, weather exposure, and easy long-term upkeep.</p></article></div>
+        <!-- /service-cards -->
       </div>
     </section>
+
+    <!-- service-band -->
+    <section class="service-band" id="service-photo-band" aria-label="Example project photo"><img src="../img/projects/fireplace-1280.avif" srcset="../img/projects/fireplace-640.avif 640w, ../img/projects/fireplace-1280.avif 1280w" sizes="100vw" alt="Covered patio with fireplace and lounge" loading="lazy" decoding="async" width="1280" height="675" /><p class="service-band__caption"><strong>Covered patio with fireplace and lounge</strong><span>Scottsdale, AZ &middot; Example project</span></p></section>
+    <!-- /service-band -->
 
     <section class="service-block service-block--alt">
       <div class="container">
@@ -194,35 +208,12 @@
           <h2 class="section-title">Example Projects</h2>
           <p>Tap any image to request a project like it.</p>
         </header>
-        <div class="service-gallery" id="service-gallery"><a class="service-gallery__item" href="/portfolio?service=outdoor-kitchens">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/shade-structure-640.avif" />
-        <img src="../img/projects/shade-structure.jpg" alt="Paver patio with a dining set, grill and string lights at dusk" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1000" height="668" />
-      </picture>
-      <span class="service-gallery__chip">Kitchen</span>
-      <span class="service-gallery__label">Grill &amp; Dining Patio</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=outdoor-kitchens">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/fireplace-640.avif" />
-        <img src="../img/projects/fireplace.jpg" alt="Covered patio with a fireplace, lounge seating and travertine pavers" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="1066" />
-      </picture>
-      <span class="service-gallery__chip">Covered Patio</span>
-      <span class="service-gallery__label">Covered Patio & Grill</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=outdoor-kitchens">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/firepit-640.avif" />
-        <img src="../img/projects/firepit.jpg" alt="Round stone fire pit on a travertine patio beside a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="900" />
-      </picture>
-      <span class="service-gallery__chip">Fire Feature</span>
-      <span class="service-gallery__label">Round Fire Pit</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=outdoor-kitchens">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/fireplace-vertical-640.avif" />
-        <img src="../img/projects/fireplace-vertical.jpg" alt="Patio lounge with a fire pit under an awning at twilight" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="620" height="700" />
-      </picture>
-      <span class="service-gallery__chip">Lounge</span>
-      <span class="service-gallery__label">Fire Pit Lounge</span>
-    </a></div>
+        <div class="service-gallery" id="service-gallery" data-prerendered>
+          <a class="service-gallery__item" href="../free-consultation?service=outdoor-kitchens&source=service_gallery&autostart=1&selected_project_label=Covered+Patio+Dining&selected_image=img%2Fprojects%2Fslide8.webp" aria-label="Request a project like Covered Patio Dining">  <picture>    <source type="image/avif" srcset="../img/projects/slide8-640.avif" />    <img src="../img/projects/slide8.webp" alt="Covered patio with a dining table beside a lit pool at dusk" title="Covered patio with a dining table beside a lit pool at dusk" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />  </picture>  <span class="service-gallery__chip">Covered Dining</span>  <span class="service-gallery__label">Covered Patio Dining</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=outdoor-kitchens&source=service_gallery&autostart=1&selected_project_label=Covered+Patio+%26+Grill&selected_image=img%2Fprojects%2Ffireplace.jpg" aria-label="Request a project like Covered Patio & Grill">  <picture>    <source type="image/avif" srcset="../img/projects/fireplace-640.avif" />    <img src="../img/projects/fireplace.jpg" alt="Covered patio with a fireplace, lounge seating and travertine pavers" title="Covered patio with a fireplace, lounge seating and travertine pavers" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="1066" />  </picture>  <span class="service-gallery__chip">Covered Patio</span>  <span class="service-gallery__label">Covered Patio & Grill</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=outdoor-kitchens&source=service_gallery&autostart=1&selected_project_label=Round+Fire+Pit&selected_image=img%2Fprojects%2Ffirepit.jpg" aria-label="Request a project like Round Fire Pit">  <picture>    <source type="image/avif" srcset="../img/projects/firepit-640.avif" />    <img src="../img/projects/firepit.jpg" alt="Round stone fire pit on a travertine patio beside a pool" title="Round stone fire pit on a travertine patio beside a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="900" />  </picture>  <span class="service-gallery__chip">Fire Feature</span>  <span class="service-gallery__label">Round Fire Pit</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=outdoor-kitchens&source=service_gallery&autostart=1&selected_project_label=Fire+Pit+Lounge&selected_image=img%2Fprojects%2Ffireplace-vertical.jpg" aria-label="Request a project like Fire Pit Lounge">  <picture>    <source type="image/avif" srcset="../img/projects/fireplace-vertical-640.avif" />    <img src="../img/projects/fireplace-vertical.jpg" alt="Patio lounge with a fire pit under an awning at twilight" title="Patio lounge with a fire pit under an awning at twilight" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="620" height="700" />  </picture>  <span class="service-gallery__chip">Lounge</span>  <span class="service-gallery__label">Fire Pit Lounge</span></a>
+        </div><!-- /service-gallery -->
       </div>
     </section>
 
@@ -374,9 +365,9 @@
     <a href="/free-consultation?service=outdoor-kitchens&source=service_page&autostart=1" class="btn btn--outline-dark" data-service-consultation-link>Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129innerservice1" defer></script>
-  <script src="/services-data.min.js?v=20261129innerservice1" defer></script>
-  <script src="/services.min.js?v=20261129innerservice1" defer></script>
-  <script src="/script.min.js?v=20261129innerservice1" defer></script>
+  <script src="/site-config.js?v=20261129servicecls1" defer></script>
+  <script src="/services-data.min.js?v=20261129servicecls1" defer></script>
+  <script src="/services.min.js?v=20261129servicecls1" defer></script>
+  <script src="/script.min.js?v=20261129servicecls1" defer></script>
 </body>
 </html>

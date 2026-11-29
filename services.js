@@ -299,13 +299,9 @@
       ]);
   }
 
-  function insertServiceQuoteGuide(service, anchor) {
-    if (!anchor || !service || document.getElementById('service-quote-guide')) return;
-
-    var section = document.createElement('div');
-    section.className = 'service-quote-guide reveal';
-    section.id = 'service-quote-guide';
-    section.innerHTML = '' +
+  function buildServiceQuoteGuideMarkup(service) {
+    return '' +
+      '<div class="service-quote-guide reveal" id="service-quote-guide">' +
       '<article class="service-quote-guide__panel service-quote-guide__panel--dark">' +
       '  <h3>What Changes ' + service.title + ' Pricing</h3>' +
       '  <ul>' + buildFitList(pricingDriversFor(service).slice(0, 3)) + '</ul>' +
@@ -314,9 +310,68 @@
       '  <h3>What Helps Us Respond Faster</h3>' +
       '  <ul>' + buildFitList(quotePrepFor(service).slice(0, 3)) + '</ul>' +
       '  <a class="text-link" href="' + serviceConsultationHref(service) + '">' + offerLabel + ' &rarr;</a>' +
-      '</article>';
+      '</article>' +
+      '</div>';
+  }
 
-    anchor.insertAdjacentElement('afterend', section);
+  /* The cards that follow the Scope and Deliverables list: typical range, fit,
+     quote guide and proof blurbs. scripts/render-service-pages.js writes this
+     same markup into each services/*.html page so nothing shifts after load. */
+  function buildServiceCardsMarkup(service) {
+    if (!service || !service.typicalRange) return '';
+    var markup = '' +
+      '<div class="service-range reveal" id="service-typical-range">' +
+      '<div class="service-range__intro">' +
+      '  <h3>Typical Project Range</h3>' +
+      '</div>' +
+      '<div class="service-range__content">' +
+      '  <p class="service-range__value">' + service.typicalRange + '</p>' +
+      '  <p class="service-range__note">Final pricing depends on scope and site conditions.</p>' +
+      '</div>' +
+      '</div>' +
+      '<div class="service-fit reveal" id="service-fit">' +
+      '<article class="service-fit__panel">' +
+      '  <h3>Good fit if</h3>' +
+      '  <ul>' + buildFitList(serviceFitItems(service)) + '</ul>' +
+      '</article>' +
+      '<article class="service-fit__panel">' +
+      '  <h3>Plan for</h3>' +
+      '  <ul>' + buildFitList(servicePlanningItems(service)) + '</ul>' +
+      '</article>' +
+      '</div>' +
+      buildServiceQuoteGuideMarkup(service);
+    if (Array.isArray(service.proofBlurbs) && service.proofBlurbs.length) {
+      markup += '<div class="service-proof-blurbs reveal">' +
+        service.proofBlurbs.map(function (item) {
+          return '' +
+            '<article class="service-proof-blurbs__item">' +
+            '  <p>' + item + '</p>' +
+            '</article>';
+        }).join('') +
+        '</div>';
+    }
+    return markup;
+  }
+
+  function buildServiceGalleryMarkup(service) {
+    return service.gallery.map(function (item) {
+      var sourceSet = sourceSetForImage(item.src);
+      return '' +
+        '<a class="service-gallery__item" href="' + serviceGalleryQuoteHref(service, item) + '" aria-label="Request a project like ' + item.label + '">' +
+        '  <picture>' +
+        '    <source type="image/avif" srcset="' + sourceSet.avif + '" />' +
+        '    <img src="' + sourceSet.fallback + '" alt="' + item.alt + '" title="' + item.alt + '" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="' + item.width + '" height="' + item.height + '" />' +
+        '  </picture>' +
+        '  <span class="service-gallery__chip">' + item.chip + '</span>' +
+        '  <span class="service-gallery__label">' + item.label + '</span>' +
+        '</a>';
+    }).join('');
+  }
+
+  function buildWhatYouGetMarkup(service) {
+    return service.whatYouGet.map(function (item) {
+      return '<li>' + item + '</li>';
+    }).join('');
   }
 
   function renderHubStories() {
@@ -396,27 +451,42 @@
     'hardscaping': ['slide2', 'Paver deck, spillway wall and lit planters', 'Scottsdale, AZ'],
     'outdoor-kitchens': ['fireplace', 'Covered patio with fireplace and lounge', 'Scottsdale, AZ'],
     'fire-features': ['slide3', 'Poolside fire pit and lounge seating', 'Scottsdale, AZ'],
-    'desert-landscaping': ['slide5', 'Desert planting, boulders and dry creek bed', 'Cave Creek, AZ'],
+    'desert-landscaping': ['slide6', 'Pool, boulders and desert planting below red rock', ''],
     'artificial-turf': ['slide7', 'Turf lawn framed by desert planting', 'Phoenix, AZ'],
-    'outdoor-lighting': ['slide8', 'Covered patio and pool edge lit at dusk', 'Example project'],
+    'outdoor-lighting': ['slide3', 'Pool deck and fire table lit at dusk', ''],
     'pergola-shade': ['slide4', 'Covered patio, pool deck and lounge seating', 'Scottsdale, AZ'],
     'irrigation': ['slide7', 'Planting beds on drip around a turf lawn', 'Phoenix, AZ']
   };
 
-  function insertServicePhotoBand(service, anchor) {
-    var existing = document.getElementById('service-photo-band');
-    if (existing) existing.remove();
+  function buildServicePhotoBandMarkup(service) {
     var photo = SERVICE_BAND_PHOTOS[service.slug];
-    if (!photo || !anchor) return;
+    if (!photo) return '';
     var base = withBase('img/projects/' + photo[0]);
-    var band = document.createElement('section');
-    band.className = 'service-band';
-    band.id = 'service-photo-band';
-    band.setAttribute('aria-label', 'Example project photo');
-    band.innerHTML = '' +
+    return '' +
+      '<section class="service-band" id="service-photo-band" aria-label="Example project photo">' +
       '<img src="' + base + '-1280.avif" srcset="' + base + '-640.avif 640w, ' + base + '-1280.avif 1280w" sizes="100vw" alt="' + photo[1] + '" loading="lazy" decoding="async" width="1280" height="675" />' +
-      '<p class="service-band__caption"><strong>' + photo[1] + '</strong><span>' + photo[2] + ' &middot; Example project</span></p>';
-    anchor.insertAdjacentElement('afterend', band);
+      '<p class="service-band__caption"><strong>' + photo[1] + '</strong><span>' + (photo[2] ? photo[2] + ' &middot; ' : '') + 'Example project</span></p>' +
+      '</section>';
+  }
+
+  function insertServicePhotoBand(service, anchor) {
+    // Already in the page HTML (scripts/render-service-pages.js): leave it.
+    if (!anchor || document.getElementById('service-photo-band')) return;
+    var markup = buildServicePhotoBandMarkup(service);
+    if (markup) anchor.insertAdjacentHTML('afterend', markup);
+  }
+
+  /* Used by scripts/render-service-pages.js to write the same markup into the HTML. */
+  function serviceMarkupFor(slug) {
+    var service = window.getServiceBySlug ? window.getServiceBySlug(slug) : null;
+    if (!service) return null;
+    return {
+      proof: buildProofMarkup(),
+      whatYouGet: buildWhatYouGetMarkup(service),
+      cards: buildServiceCardsMarkup(service),
+      band: buildServicePhotoBandMarkup(service),
+      gallery: buildServiceGalleryMarkup(service)
+    };
   }
 
   function renderServicePage() {
@@ -471,56 +541,16 @@
       ctaCopy.textContent = 'Share your city, project goals, and target timeline so we can map the right next step for your ' + service.title.toLowerCase() + ' project.';
     }
 
-    if (proof) {
+    // The proof strip, list and cards ship in the page HTML now. Only build them
+    // here for a page that does not have them yet.
+    if (proof && !proof.hasAttribute('data-prerendered')) {
       proof.innerHTML = buildProofMarkup();
     }
 
-    if (whatYouGet) {
-      whatYouGet.innerHTML = service.whatYouGet.map(function (item) {
-        return '<li>' + item + '</li>';
-      }).join('');
-
-      var existingRange = document.getElementById('service-typical-range');
-      if (existingRange) existingRange.remove();
-      if (service.typicalRange) {
-        var rangeCard = document.createElement('div');
-        rangeCard.className = 'service-range reveal';
-        rangeCard.id = 'service-typical-range';
-        rangeCard.innerHTML = '' +
-          '<div class="service-range__intro">' +
-          '  <h3>Typical Project Range</h3>' +
-          '</div>' +
-          '<div class="service-range__content">' +
-          '  <p class="service-range__value">' + service.typicalRange + '</p>' +
-          '  <p class="service-range__note">Final pricing depends on scope and site conditions.</p>' +
-          '</div>';
-        whatYouGet.insertAdjacentElement('afterend', rangeCard);
-        var fitCard = document.createElement('div');
-        fitCard.className = 'service-fit reveal';
-        fitCard.id = 'service-fit';
-        fitCard.innerHTML = '' +
-          '<article class="service-fit__panel">' +
-          '  <h3>Good fit if</h3>' +
-          '  <ul>' + buildFitList(serviceFitItems(service)) + '</ul>' +
-          '</article>' +
-          '<article class="service-fit__panel">' +
-          '  <h3>Plan for</h3>' +
-          '  <ul>' + buildFitList(servicePlanningItems(service)) + '</ul>' +
-          '</article>';
-        rangeCard.insertAdjacentElement('afterend', fitCard);
-        insertServiceQuoteGuide(service, fitCard);
-        if (Array.isArray(service.proofBlurbs) && service.proofBlurbs.length) {
-          var proofStrip = document.createElement('div');
-          proofStrip.className = 'service-proof-blurbs reveal';
-          proofStrip.innerHTML = service.proofBlurbs.map(function (item) {
-            return '' +
-              '<article class="service-proof-blurbs__item">' +
-              '  <p>' + item + '</p>' +
-              '</article>';
-          }).join('');
-          fitCard.insertAdjacentElement('afterend', proofStrip);
-        }
-      }
+    if (whatYouGet && !document.getElementById('service-typical-range')) {
+      whatYouGet.innerHTML = buildWhatYouGetMarkup(service);
+      var cardsMarkup = buildServiceCardsMarkup(service);
+      if (cardsMarkup) whatYouGet.insertAdjacentHTML('afterend', cardsMarkup);
     }
 
     if (process) {
@@ -534,19 +564,8 @@
       }).join('');
     }
 
-    if (gallery) {
-      gallery.innerHTML = service.gallery.map(function (item) {
-        var sourceSet = sourceSetForImage(item.src);
-        return '' +
-          '<a class="service-gallery__item" href="' + serviceGalleryQuoteHref(service, item) + '" aria-label="Request a project like ' + item.label + '">' +
-          '  <picture>' +
-          '    <source type="image/avif" srcset="' + sourceSet.avif + '" />' +
-          '    <img src="' + sourceSet.fallback + '" alt="' + item.alt + '" title="' + item.alt + '" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="' + item.width + '" height="' + item.height + '" />' +
-          '  </picture>' +
-          '  <span class="service-gallery__chip">' + item.chip + '</span>' +
-          '  <span class="service-gallery__label">' + item.label + '</span>' +
-          '</a>';
-      }).join('');
+    if (gallery && !gallery.hasAttribute('data-prerendered')) {
+      gallery.innerHTML = buildServiceGalleryMarkup(service);
     }
 
     if (gallerySection) {
@@ -627,6 +646,11 @@
     }
 
     injectFaqSchema(service);
+  }
+
+  if (typeof window.__collectServiceMarkup === 'function') {
+    window.__collectServiceMarkup(serviceMarkupFor);
+    return;
   }
 
   renderHub();
