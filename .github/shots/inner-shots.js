@@ -99,8 +99,8 @@ async function measure(browser, root, label) {
     await page.goto(base + PAGE, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(2500);
-    await page.screenshot({ path: path.join(outDir, `${label}-${vp.name}.png`) });
-    await page.screenshot({ path: path.join(outDir, `${label}-${vp.name}-tall.png`), clip: { x: 0, y: 0, width: vp.width, height: Math.round(vp.height * 1.6) }, fullPage: true });
+    // Small JPEGs at CSS pixel size, so the repo does not grow by tens of MB.
+    await page.screenshot({ path: path.join(outDir, `${label}-${vp.name}.jpg`), type: 'jpeg', quality: 68, scale: 'css' });
     const info = await page.evaluate(() => {
       const r = (s) => { const e = document.querySelector(s); if (!e) return null; const b = e.getBoundingClientRect(); return { y: Math.round(b.top), h: Math.round(b.height), w: Math.round(b.width) }; };
       const img = document.querySelector('.inner-hero__photo');

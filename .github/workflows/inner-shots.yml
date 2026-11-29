@@ -4,7 +4,7 @@ name: Inner page screenshots (temporary)
 # inner hero, on master and on this branch. Removed before review.
 on:
   push:
-    branches: [claude/project-thread-r551in-inner-service-detail]
+    branches: [claude/project-thread-r551in-service-detail]
     paths-ignore:
       - 'docs/screenshots/**'
 
@@ -32,10 +32,7 @@ jobs:
           - { page: /services/outdoor-lighting, out: docs/screenshots/inner-service-detail/outdoor-lighting, name: outdoor-lighting }
           - { page: /services/pergola-shade, out: docs/screenshots/inner-service-detail/pergola-shade, name: pergola-shade }
           - { page: /services/irrigation, out: docs/screenshots/inner-service-detail/irrigation, name: irrigation }
-          - { page: /services, out: docs/screenshots/inner-service-detail/shared-services, name: services }
-          - { page: /about, out: docs/screenshots/inner-service-detail/shared-about, name: about }
           - { page: /portfolio, out: docs/screenshots/inner-service-detail/shared-portfolio, name: portfolio }
-          - { page: /contact, out: docs/screenshots/inner-service-detail/shared-contact, name: contact }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
