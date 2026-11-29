@@ -398,7 +398,7 @@
     'fire-features': ['slide3', 'Poolside fire pit and lounge seating', 'Scottsdale, AZ'],
     'desert-landscaping': ['slide5', 'Desert planting, boulders and dry creek bed', 'Cave Creek, AZ'],
     'artificial-turf': ['slide7', 'Turf lawn framed by desert planting', 'Phoenix, AZ'],
-    'outdoor-lighting': ['slide8', 'Pool, fire feature and planting lit at dusk', 'Phoenix, AZ'],
+    'outdoor-lighting': ['slide8', 'Covered patio and pool edge lit at dusk', 'Example project'],
     'pergola-shade': ['slide4', 'Covered patio, pool deck and lounge seating', 'Scottsdale, AZ'],
     'irrigation': ['slide7', 'Planting beds on drip around a turf lawn', 'Phoenix, AZ']
   };

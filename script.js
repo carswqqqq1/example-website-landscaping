@@ -1956,7 +1956,8 @@
     // Skip any project whose photo already shows elsewhere on the page, so no photo repeats.
     var photoBase = function (value) {
       var file = String(value || '').split('?')[0].split('/').pop();
-      return file.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(320|640|960|1280|1600)$/, '');
+      var base = file.replace(/\.(avif|webp|jpe?g|png)$/i, '').replace(/-(320|640|960|1280|1600|2880|m)$/, '');
+      return base;
     };
     var usedPhotos = {};
     document.querySelectorAll('main img, .hero__slide').forEach(function (node) {
@@ -4164,9 +4165,10 @@
 
     var avifPath = String(slide.dataset.heroImageAvif || '').trim();
     var webpPath = String(slide.dataset.heroImageWebp || '').trim();
-    /* Phones get the 640px file, the same size the first slide uses there. */
-    if (avifPath && window.matchMedia && window.matchMedia('(max-width: 700px)').matches) {
-      avifPath = avifPath.replace(/-1280\.avif$/, '-640.avif');
+    /* Phones get a portrait crop made for their screen, never a shrunken desktop file. */
+    if (window.matchMedia && window.matchMedia('(max-width: 700px)').matches) {
+      avifPath = String(slide.dataset.heroImageAvifMobile || avifPath).trim();
+      webpPath = String(slide.dataset.heroImageWebpMobile || webpPath).trim();
     }
     var primaryPath = avifPath || webpPath;
     if (!primaryPath) return Promise.resolve(null);

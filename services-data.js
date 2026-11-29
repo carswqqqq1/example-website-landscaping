@@ -446,11 +446,11 @@
       gallery: [
         {
           src: 'img/projects/slide8.webp',
-          alt: 'Lit pool with a linear fire feature on the flagstone edge',
-          width: 1000,
-          height: 563,
+          alt: 'Covered patio with a dining table beside a lit pool at dusk',
+          width: 1630,
+          height: 860,
           chip: 'Pool Lighting',
-          label: 'Lit Pool & Fire Edge'
+          label: 'Lit Pool Patio'
         },
         {
           src: 'img/projects/after-30.jpg',
@@ -696,14 +696,6 @@
           height: 860,
           chip: 'Fire Table',
           label: 'Fire Table by the Pool'
-        },
-        {
-          src: 'img/projects/slide8.webp',
-          alt: 'Lit pool with a linear fire feature on the flagstone edge',
-          width: 1000,
-          height: 563,
-          chip: 'Fire Edge',
-          label: 'Linear Fire Edge'
         },
         {
           src: 'img/projects/after-30.jpg',

@@ -6522,13 +6522,22 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   text-underline-offset: 3px;
 }
 
-/* ----- 3.03 First hero slide: 1280 on desktop, 640 on phones ----- */
+/* ----- 3.03 First hero slide: 2880 wide on desktop, a 1290x2150 portrait crop on phones ----- */
 .hero__slide--first {
-  background-image: image-set(url('img/projects/slide6-1280.avif') type('image/avif'), url('img/projects/slide6.webp') type('image/webp'));
+  background-image: image-set(url('img/projects/hero-1-2880.avif') type('image/avif'), url('img/projects/hero-1-2880.webp') type('image/webp'));
 }
 @media (max-width: 700px) {
   .hero__slide--first {
-    background-image: image-set(url('img/projects/slide6-640.avif') type('image/avif'), url('img/projects/slide6.webp') type('image/webp'));
+    background-image: image-set(url('img/projects/hero-1-m.avif') type('image/avif'), url('img/projects/hero-1-m.webp') type('image/webp'));
+  }
+  /* No slow zoom or filter on phones, so the photo is drawn at native resolution and stays sharp. */
+  .hero .hero__slide,
+  .hero .hero__slide:nth-child(n),
+  .hero .hero__slide.is-active,
+  .hero .hero__slide:nth-child(n).is-active {
+    transform: none;
+    filter: none;
+    will-change: opacity;
   }
 }
 
