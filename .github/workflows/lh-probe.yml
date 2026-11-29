@@ -30,7 +30,7 @@ jobs:
           node /tmp/lh/lh.js "$GITHUB_WORKSPACE/dist" "$GITHUB_WORKSPACE/lh-out" "$GITHUB_WORKSPACE"
           D=docs/screenshots/lighthouse/raw-${TAG}; rm -rf $D; mkdir -p $D; cp lh-out/* $D/
         env:
-          TAG: run2
+          TAG: run3
           LH_RUNS: '1'
           LH_DIAG: '1'
       - run: |
