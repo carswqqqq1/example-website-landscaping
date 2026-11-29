@@ -1,0 +1,3641 @@
+{
+ "/financing": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1209.7045,
+    "largest-contentful-paint": 2330.4089999999997,
+    "total-blocking-time": 5.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1209.7045,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.85225,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":408.14621419161176,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1467.410535808388,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      46
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      65
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      31,
+      65
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      32,
+      47
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      65
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      45,
+      60
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      47,
+      67
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      76,
+      82
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      78,
+      91
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      167,
+      170
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      183,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      183,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      184,
+      189
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      184,
+      189
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":605},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 179,
+     "lcp": 179,
+     "dcl": 0,
+     "load": 161
+    },
+    "cpu": 883.940000000001,
+    "lt": [
+     [
+      "Unattributable",
+      605,
+      83
+     ],
+     [
+      "/financing",
+      689,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2434,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      367
+     ],
+     [
+      "styleLayout",
+      261
+     ],
+     [
+      "paintCompositeRender",
+      111
+     ],
+     [
+      "scriptEvaluation",
+      87
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "parseHTML",
+      29
+     ]
+    ],
+    "obs2": {
+     "fp": 179,
+     "si": 275,
+     "lastVisual": 2509
+    },
+    "tti": 2423.098725,
+    "boot": [
+     [
+      "/financing",
+      496,
+      12
+     ],
+     [
+      "Unattributable",
+      201,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      138,
+      64
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1213.7753,
+    "largest-contentful-paint": 2333.5506000000005,
+    "total-blocking-time": 3,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1213.7753,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":456.88765,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":407.3593233617097,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1469.3036266382908,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      59
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      31,
+      61
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      32,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      50
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      38,
+      55
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      45,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      61,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      61,
+      72
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      153,
+      159
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      174,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      175,
+      190
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      177,
+      190
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      177,
+      190
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":307},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":607},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":157}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 167,
+     "lcp": 167,
+     "dcl": 0,
+     "load": 146
+    },
+    "cpu": 850.328000000001,
+    "lt": [
+     [
+      "/financing",
+      673,
+      68
+     ],
+     [
+      "Unattributable",
+      607,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2448,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      336
+     ],
+     [
+      "styleLayout",
+      261
+     ],
+     [
+      "paintCompositeRender",
+      103
+     ],
+     [
+      "scriptEvaluation",
+      71
+     ],
+     [
+      "scriptParseCompile",
+      39
+     ],
+     [
+      "parseHTML",
+      39
+     ]
+    ],
+    "obs2": {
+     "fp": 167,
+     "si": 260,
+     "lastVisual": 2495
+    },
+    "tti": 2430.5146650000006,
+    "boot": [
+     [
+      "/financing",
+      526,
+      11
+     ],
+     [
+      "Unattributable",
+      164,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      116,
+      47
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.5156,
+    "largest-contentful-paint": 2170.2734,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.5156,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7578,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":45.46678284840198,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":359.06353654981956,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1312.9852806017784,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      46
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      67
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      36,
+      63
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      38,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      39,
+      58
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      40,
+      55
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      46,
+      67
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      72,
+      78
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      73,
+      85
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      159,
+      162
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      185,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      185,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      185,
+      189
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      185,
+      190
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 161,
+     "lcp": 161,
+     "dcl": 0,
+     "load": 154
+    },
+    "cpu": 828.0480000000008,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      74
+     ],
+     [
+      "/financing",
+      683,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2419,
+      62
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      335
+     ],
+     [
+      "styleLayout",
+      254
+     ],
+     [
+      "paintCompositeRender",
+      94
+     ],
+     [
+      "scriptEvaluation",
+      81
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ]
+    ],
+    "obs2": {
+     "fp": 161,
+     "si": 256,
+     "lastVisual": 2502
+    },
+    "tti": 2411.32258,
+    "boot": [
+     [
+      "/financing",
+      476,
+      12
+     ],
+     [
+      "Unattributable",
+      185,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      135,
+      60
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.7056,
+    "largest-contentful-paint": 2325.4112000000005,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1207.7056,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.8528,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":363.0475639197349,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1508.5108360802656,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      63
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      29,
+      63
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      60
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      30,
+      55
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      44,
+      64
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      74,
+      79
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      74,
+      88
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      174,
+      177
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      206,
+      210
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      207,
+      210
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      207,
+      211
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      207,
+      211
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 181,
+     "lcp": 181,
+     "dcl": 0,
+     "load": 167
+    },
+    "cpu": 880.4640000000005,
+    "lt": [
+     [
+      "/financing",
+      676,
+      91
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2427,
+      60
+     ],
+     [
+      "Unattributable",
+      604,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      312
+     ],
+     [
+      "styleLayout",
+      300
+     ],
+     [
+      "paintCompositeRender",
+      110
+     ],
+     [
+      "scriptEvaluation",
+      77
+     ],
+     [
+      "parseHTML",
+      47
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ]
+    ],
+    "obs2": {
+     "fp": 181,
+     "si": 277,
+     "lastVisual": 2523
+    },
+    "tti": 2416.00208,
+    "boot": [
+     [
+      "/financing",
+      552,
+      12
+     ],
+     [
+      "Unattributable",
+      160,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      122,
+      57
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1208.8589,
+    "largest-contentful-paint": 2325.7178000000004,
+    "total-blocking-time": 4,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1208.8589,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.42945,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":329.65548458048295,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1541.6328654195174,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      29,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      60
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      30,
+      61
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      30,
+      39
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      30,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      31,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      40,
+      65
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      72,
+      80
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      77,
+      86
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      177,
+      180
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      208,
+      214
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      208,
+      214
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      213,
+      216
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      213,
+      216
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 182,
+     "lcp": 182,
+     "dcl": 0,
+     "load": 163
+    },
+    "cpu": 874.1160000000001,
+    "lt": [
+     [
+      "/financing",
+      679,
+      80
+     ],
+     [
+      "Unattributable",
+      604,
+      69
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2427,
+      58
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      344
+     ],
+     [
+      "styleLayout",
+      275
+     ],
+     [
+      "paintCompositeRender",
+      108
+     ],
+     [
+      "scriptEvaluation",
+      85
+     ],
+     [
+      "parseHTML",
+      34
+     ],
+     [
+      "scriptParseCompile",
+      29
+     ]
+    ],
+    "obs2": {
+     "fp": 182,
+     "si": 278,
+     "lastVisual": 2527
+    },
+    "tti": 2478.5969425000003,
+    "boot": [
+     [
+      "/financing",
+      488,
+      12
+     ],
+     [
+      "Unattributable",
+      196,
+      15
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      119,
+      53
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.2141,
+    "largest-contentful-paint": 2315.4282,
+    "total-blocking-time": 2.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.2141,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.60705,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":317.40354966130957,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1545.4176003386901,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      46
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      47
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      57
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      31,
+      57
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      32,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      51
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      32,
+      55
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      47,
+      58
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      66,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      66,
+      80
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      160,
+      163
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      177,
+      180
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      177,
+      179
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      178,
+      181
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      178,
+      181
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 174,
+     "lcp": 174,
+     "dcl": 0,
+     "load": 153
+    },
+    "cpu": 835.1760000000008,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      89
+     ],
+     [
+      "/financing",
+      698,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2418,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      301
+     ],
+     [
+      "styleLayout",
+      274
+     ],
+     [
+      "paintCompositeRender",
+      92
+     ],
+     [
+      "scriptEvaluation",
+      79
+     ],
+     [
+      "parseHTML",
+      53
+     ],
+     [
+      "scriptParseCompile",
+      36
+     ]
+    ],
+    "obs2": {
+     "fp": 174,
+     "si": 267,
+     "lastVisual": 2504
+    },
+    "tti": 2403.403005,
+    "boot": [
+     [
+      "/financing",
+      499,
+      22
+     ],
+     [
+      "Unattributable",
+      179,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      114,
+      48
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-89-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.1533,
+    "largest-contentful-paint": 2318.3066,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.1533,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":541,\"left\":0,\"right\":412,\"width\":412,\"height\":541},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.07665,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":65.63160730506718,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":107.57967000193423,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":1693.0186726929985,\"percent\":\"73%\"}]}]}",
+    "req": [
+     [
+      "/financing",
+      "Document",
+      "VeryHigh",
+      6,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      33,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      39,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      40,
+      68
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      40,
+      49
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      40,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      41,
+      67
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      41,
+      66
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      45,
+      69
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      77,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      78,
+      89
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      176,
+      179
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      215,
+      219
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      216,
+      220
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      217,
+      220
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      217,
+      221
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 0,
+     "load": 168
+    },
+    "cpu": 927.7520000000013,
+    "lt": [
+     [
+      "/financing",
+      684,
+      92
+     ],
+     [
+      "Unattributable",
+      602,
+      77
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2412,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      374
+     ],
+     [
+      "styleLayout",
+      303
+     ],
+     [
+      "paintCompositeRender",
+      109
+     ],
+     [
+      "scriptEvaluation",
+      83
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 280,
+     "lastVisual": 2530
+    },
+    "tti": 2404.9599,
+    "boot": [
+     [
+      "/financing",
+      531,
+      21
+     ],
+     [
+      "Unattributable",
+      228,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      127,
+      53
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ],
+ "/tempe-landscaping": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.9684,
+    "largest-contentful-paint": 2316.9367999999995,
+    "total-blocking-time": 2.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.9684,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.9842,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":19.0858382290225,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":311.35414987168286,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1533.5126118992941,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      45
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      34,
+      57
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      36,
+      49
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      36,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      42,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      59,
+      68
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      61,
+      74
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      148,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      172,
+      177
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      173,
+      180
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      176,
+      181
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      176,
+      181
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 172,
+     "lcp": 172,
+     "dcl": 0,
+     "load": 145
+    },
+    "cpu": 797.820000000001,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      75
+     ],
+     [
+      "/tempe-landscaping",
+      680,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2421,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      329
+     ],
+     [
+      "styleLayout",
+      250
+     ],
+     [
+      "paintCompositeRender",
+      85
+     ],
+     [
+      "scriptEvaluation",
+      73
+     ],
+     [
+      "scriptParseCompile",
+      36
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 172,
+     "si": 308,
+     "lastVisual": 2514
+    },
+    "tti": 2405.7036200000002,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      451,
+      12
+     ],
+     [
+      "Unattributable",
+      198,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      115,
+      52
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.6952,
+    "largest-contentful-paint": 2313.3904,
+    "total-blocking-time": 3,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.6952,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.8476,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":100.67105631566136,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":300.9909223192876,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1459.8808213650514,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      33,
+      36
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      42,
+      51
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      43,
+      66
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      43,
+      50
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      43,
+      64
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      44,
+      60
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      50,
+      67
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      75,
+      79
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      75,
+      85
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      162,
+      163
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      185,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      186,
+      189
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      186,
+      189
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      186,
+      189
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 182,
+     "lcp": 182,
+     "dcl": 0,
+     "load": 153
+    },
+    "cpu": 853.5480000000014,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      95
+     ],
+     [
+      "/tempe-landscaping",
+      713,
+      70
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2413,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      345
+     ],
+     [
+      "styleLayout",
+      278
+     ],
+     [
+      "scriptEvaluation",
+      89
+     ],
+     [
+      "paintCompositeRender",
+      84
+     ],
+     [
+      "parseHTML",
+      30
+     ],
+     [
+      "scriptParseCompile",
+      28
+     ]
+    ],
+    "obs2": {
+     "fp": 182,
+     "si": 321,
+     "lastVisual": 2511
+    },
+    "tti": 2399.7703600000004,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      514,
+      27
+     ],
+     [
+      "Unattributable",
+      190,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      110,
+      52
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.0559,
+    "largest-contentful-paint": 2317.1117999999997,
+    "total-blocking-time": 2.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.0559,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.02795,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":28.697733608071815,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":318.13321811211483,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1517.252898279813,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      55
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      55
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      55
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      33,
+      56
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      36,
+      52
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      36,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      50,
+      56
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      67,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      69,
+      81
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      150,
+      151
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      164,
+      169
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      164,
+      170
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      164,
+      170
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      165,
+      171
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 165,
+     "lcp": 165,
+     "dcl": 0,
+     "load": 141
+    },
+    "cpu": 806.1960000000006,
+    "lt": [
+     [
+      "/tempe-landscaping",
+      629,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2421,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      305
+     ],
+     [
+      "styleLayout",
+      273
+     ],
+     [
+      "paintCompositeRender",
+      87
+     ],
+     [
+      "scriptEvaluation",
+      75
+     ],
+     [
+      "parseHTML",
+      38
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ]
+    ],
+    "obs2": {
+     "fp": 165,
+     "si": 302,
+     "lastVisual": 2489
+    },
+    "tti": 2405.9704950000005,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      480,
+      13
+     ],
+     [
+      "Unattributable",
+      168,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      115,
+      53
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1209.4758,
+    "largest-contentful-paint": 2328.9516000000003,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1209.4758,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.7379,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":17.900516736063423,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":460.27934123551614,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1396.0338420284206,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      45
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      32,
+      64
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      38
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      64
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      44,
+      66
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      70,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      70,
+      82
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      159,
+      161
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      191,
+      196
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      191,
+      197
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      192,
+      197
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      192,
+      197
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":605},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 163,
+     "lcp": 163,
+     "dcl": 0,
+     "load": 147
+    },
+    "cpu": 773.976000000001,
+    "lt": [
+     [
+      "/tempe-landscaping",
+      676,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2433,
+      60
+     ],
+     [
+      "Unattributable",
+      605,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      321
+     ],
+     [
+      "styleLayout",
+      223
+     ],
+     [
+      "paintCompositeRender",
+      87
+     ],
+     [
+      "scriptEvaluation",
+      79
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "parseHTML",
+      30
+     ]
+    ],
+    "obs2": {
+     "fp": 163,
+     "si": 305,
+     "lastVisual": 2508
+    },
+    "tti": 2421.4011900000005,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      440,
+      17
+     ],
+     [
+      "Unattributable",
+      182,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      123,
+      53
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.1691,
+    "largest-contentful-paint": 2314.3382,
+    "total-blocking-time": 3,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.1691,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.08455,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":191.3985488944474,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":1670.8551011055529,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      32
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      48
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      27,
+      48
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      47
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      48
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      56,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      58,
+      73
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      154,
+      160
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      180,
+      181
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      180,
+      182
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      180,
+      182
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      180,
+      183
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 176,
+     "lcp": 176,
+     "dcl": 0,
+     "load": 147
+    },
+    "cpu": 832.936000000001,
+    "lt": [
+     [
+      "/tempe-landscaping",
+      679,
+      78
+     ],
+     [
+      "Unattributable",
+      602,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2415,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      309
+     ],
+     [
+      "styleLayout",
+      259
+     ],
+     [
+      "paintCompositeRender",
+      80
+     ],
+     [
+      "scriptEvaluation",
+      69
+     ],
+     [
+      "parseHTML",
+      63
+     ],
+     [
+      "scriptParseCompile",
+      53
+     ]
+    ],
+    "obs2": {
+     "fp": 176,
+     "si": 314,
+     "lastVisual": 2504
+    },
+    "tti": 2401.215755,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      504,
+      12
+     ],
+     [
+      "Unattributable",
+      171,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      117,
+      49
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.6398,
+    "largest-contentful-paint": 2323.2796,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.6398,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.3199,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":427.2429682876448,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1442.7167317123549,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      65
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      31,
+      66
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      43
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      36,
+      57
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      38,
+      61
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      44,
+      66
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      72,
+      81
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      73,
+      87
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      154,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      178,
+      182
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      178,
+      183
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      178,
+      184
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      181,
+      184
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 176,
+     "lcp": 176,
+     "dcl": 0,
+     "load": 151
+    },
+    "cpu": 842.756000000001,
+    "lt": [
+     [
+      "/tempe-landscaping",
+      686,
+      70
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2420,
+      60
+     ],
+     [
+      "Unattributable",
+      603,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      302
+     ],
+     [
+      "styleLayout",
+      265
+     ],
+     [
+      "paintCompositeRender",
+      97
+     ],
+     [
+      "scriptEvaluation",
+      76
+     ],
+     [
+      "parseHTML",
+      64
+     ],
+     [
+      "scriptParseCompile",
+      38
+     ]
+    ],
+    "obs2": {
+     "fp": 176,
+     "si": 315,
+     "lastVisual": 2507
+    },
+    "tti": 2412.4193999999998,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      496,
+      11
+     ],
+     [
+      "Unattributable",
+      170,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      125,
+      56
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.4236,
+    "largest-contentful-paint": 2326.8472,
+    "total-blocking-time": 8,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.4236,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/after-29-1280.avif'); --hero-bg-m: url('/img/pr…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7118,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":433.57379323223216,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1440.561606767768,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/tempe-landscaping",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      29,
+      47
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      47
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      63
+     ],
+     [
+      "/img/projects/after-29-768.avif",
+      "Image",
+      "High",
+      64,
+      33,
+      66
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      56
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      37,
+      61
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      47,
+      67
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      71,
+      75
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      72,
+      85
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      172,
+      174
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      197,
+      202
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      199,
+      203
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      200,
+      203
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      200,
+      204
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 177,
+     "lcp": 177,
+     "dcl": 0,
+     "load": 159
+    },
+    "cpu": 816.7200000000008,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      84
+     ],
+     [
+      "/tempe-landscaping",
+      697,
+      66
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2419,
+      66
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      338
+     ],
+     [
+      "styleLayout",
+      240
+     ],
+     [
+      "paintCompositeRender",
+      86
+     ],
+     [
+      "scriptEvaluation",
+      75
+     ],
+     [
+      "scriptParseCompile",
+      53
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 177,
+     "si": 316,
+     "lastVisual": 2520
+    },
+    "tti": 2415.0419800000004,
+    "boot": [
+     [
+      "/tempe-landscaping",
+      423,
+      12
+     ],
+     [
+      "Unattributable",
+      218,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      135,
+      53
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
