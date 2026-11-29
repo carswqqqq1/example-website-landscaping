@@ -94,23 +94,24 @@ const bodyFaces = (fam, o) => sans(fam, 300, SANS, o.w300 || 93.67, 93.67, 108.8
 const CANDIDATES = [];
 let n = 0;
 for (const [name, o] of [
-  ['base', {}],
+  ['400 93.0', { w400: 93.0 }],
+  ['400 93.67', { w400: 93.67 }],
+  ['400 94.0', { w400: 94.0 }],
+  ['400 94.25', { w400: 94.25 }],
   ['400 94.5', { w400: 94.5 }],
-  ['400 94.6', { w400: 94.6 }],
-  ['400 94.7', { w400: 94.7 }],
   ['400 94.75', { w400: 94.75 }],
-  ['400 94.8', { w400: 94.8 }],
-  ['400 94.85', { w400: 94.85 }],
-  ['400 94.9', { w400: 94.9 }],
-  ['400 94.95', { w400: 94.95 }],
   ['400 95.0', { w400: 95.0 }],
-  ['400 95.1', { w400: 95.1 }],
+  ['400 95.25', { w400: 95.25 }],
+  ['400 95.5', { w400: 95.5 }],
+  ['400 95.75', { w400: 95.75 }],
+  ['400 96.0', { w400: 96.0 }],
+  ['400 96.5', { w400: 96.5 }],
 ]) { n++; CANDIDATES.push({ name, css: headFaces('PH' + n) + bodyFaces('PB' + n, o), head: 'PH' + n, body: 'PB' + n, score: {} }); }
 
 (async () => {
   const server = await serve(siteDir);
   const base = 'http://127.0.0.1:' + server.address().port;
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ args: ['--font-render-hinting=none'] });
   const report = { pages: {}, widths: {} };
   for (const pagePath of PAGES) {
     report.pages[pagePath] = {};
