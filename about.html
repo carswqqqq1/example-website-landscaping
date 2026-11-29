@@ -18,11 +18,10 @@
   <link rel="canonical" href="https://demo.tryarroyo.com/about" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="preload" as="image" href="/img/projects/slide4-1280.avif" type="image/avif" media="(min-width: 701px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/img/projects/slide4-640.avif" type="image/avif" media="(max-width: 700px)" fetchpriority="high" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innersvc" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innersvc" />
-  <link rel="stylesheet" href="/pages.min.css?v=20261129innersvc" />
+  <link rel="preload" as="image" href="/img/projects/slide4-1280.avif" type="image/avif" fetchpriority="high" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerabout3" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129innerabout3" />
+  <link rel="stylesheet" href="/pages.min.css?v=20261129innerabout3" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -75,16 +74,23 @@
 
   <main id="main-content">
 
-    <section class="page-hero page-hero--about">
-      <div class="page-hero__bg page-hero__bg--about" aria-hidden="true"></div>
-      <div class="page-hero__overlay"></div>
-      <div class="container page-hero__inner">
-        <h1>One Team From Design Through Construction</h1>
-        <p>Mesa Wren is a Scottsdale-based residential landscape design-build company. Planning, materials, scheduling and construction stay under one roof, with one point of contact from the first site walk to the final walkthrough.</p>
-        <div class="page-hero__actions">
-          <a href="/free-consultation" class="btn btn--solid">Get a Free Quote</a>
-          <a href="/portfolio" class="btn btn--ghost">View Our Work</a>
+    <section class="inner-hero" aria-labelledby="about-heading">
+      <div class="inner-hero__inner">
+        <div class="inner-hero__content">
+          <h1 class="inner-hero__heading" id="about-heading">One Team From Design Through Construction</h1>
+          <p class="inner-hero__sub">Mesa Wren is a Scottsdale-based residential landscape design-build company. Planning, materials, scheduling and construction stay under one roof, with one point of contact from the first site walk to the final walkthrough.</p>
+          <div class="inner-hero__actions">
+            <a href="/free-consultation" class="inner-hero__btn">Get a Free Quote</a>
+            <a href="/portfolio" class="inner-hero__btn inner-hero__btn--ghost">View Our Work</a>
+          </div>
         </div>
+        <figure class="inner-hero__media">
+          <picture>
+            <source type="image/avif" srcset="/img/projects/slide4-1280.avif" />
+            <img class="inner-hero__photo" src="/img/projects/slide4.webp" width="1620" height="860" alt="A backyard pool beside turf with stepping pavers, a blue outdoor sofa and a fire pit" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -238,7 +244,7 @@
     <a href="tel:4805550142" class="btn btn--solid" data-site-phone-link>Call Now</a>
     <a href="/free-consultation" class="btn btn--outline-dark">Get a Free Quote</a>
   </div>
-  <script src="/site-config.js?v=20261129innersvc" defer></script>
-  <script src="/script.min.js?v=20261129innersvc" defer></script>
+  <script src="/site-config.js?v=20261129innerabout3" defer></script>
+  <script src="/script.min.js?v=20261129innerabout3" defer></script>
 </body>
 </html>
