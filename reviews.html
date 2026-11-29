@@ -53,6 +53,8 @@
   <link rel="stylesheet" href="/fonts.min.css?v=20261129reviewcards1" />
   <link rel="stylesheet" href="/styles.min.css?v=20261129reviewcards1" />
   <link rel="stylesheet" href="/pages.min.css?v=20261129reviewcards1" />
+  <!-- Without JavaScript "Show next" can't work, so show every pre-rendered review and drop the button. -->
+  <noscript><style>.reviews-page .review-card[hidden] { display: flex !important; } .reviews-page__pagination { display: none; }</style></noscript>
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",

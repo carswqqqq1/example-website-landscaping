@@ -24,13 +24,13 @@ const state = () => {
 (async () => {
   const browser = await chromium.launch(); const s = await serve(); const base = 'http://127.0.0.1:' + s.address().port; const res = {};
   async function run(label, opts, after) {
-    const ctx = await browser.newContext({ viewport: { width: 768, height: 1000 }, javaScriptEnabled: opts.js !== false, reducedMotion: 'reduce' });
+    const ctx = await browser.newContext({ viewport: { width: opts.width || 768, height: 1000 }, javaScriptEnabled: opts.js !== false, reducedMotion: 'reduce' });
     const page = await ctx.newPage();
     if (opts.dropOne) await page.route('**/google-reviews.json*', async (route) => { const r = await route.fetch(); const d = await r.json(); d.reviews = d.reviews.slice(1); await route.fulfill({ response: r, json: d }); });
     if (opts.failFeed) await page.route('**/google-reviews.json*', (route) => route.abort());
     await page.goto(base + '/reviews', { waitUntil: 'networkidle' }); await page.waitForTimeout(1000);
     res[label] = opts.js === false ? 'js off' : await page.evaluate(state);
-    if (opts.js === false) res[label] = await page.$$eval('#reviews-grid .review-card', (c) => ({ cards: c.length, visible: c.filter((x) => x.getClientRects().length).length }));
+    if (opts.js === false) res[label] = await page.evaluate(() => { const c = [...document.querySelectorAll('#reviews-grid .review-card')]; const p = document.querySelector('[data-reviews-pagination]'); return { cards: c.length, visible: c.filter((x) => x.getClientRects().length).length, paginationShown: !!(p && p.getClientRects().length) }; });
     if (after) { await page.click('.reviews-page__more'); await page.waitForTimeout(300); res[label + ' after Show next'] = await page.evaluate(state); }
     await ctx.close();
   }
@@ -38,6 +38,8 @@ const state = () => {
   await run('feed fails', { failFeed: true }, true);
   await run('feed differs (7 reviews)', { dropOne: true }, true);
   await run('js off', { js: false });
+  await run('feed matches at 390', { width: 390 }, true);
+  await run('js off at 390', { js: false, width: 390 });
   s.close(); await browser.close();
   fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.writeFileSync(OUT, JSON.stringify(res, null, 1) + '\n');
 })().catch((e) => { console.error(e); process.exit(1); });

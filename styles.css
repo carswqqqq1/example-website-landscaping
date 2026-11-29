@@ -6689,8 +6689,8 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   display: flex;
   flex-direction: column;
 }
-/* Pre-rendered cards past the first batch wait hidden until "Show next" (scripts/render-review-cards.js). */
-.reviews-page .review-card[hidden] { display: none; }
+/* Pre-rendered cards past the first batch wait hidden until "Show next" (scripts/render-review-cards.js). !important beats the mobile nth-child(n+5) display rule. */
+.reviews-page .review-card[hidden] { display: none !important; }
 .review-card::before { content: none; }
 .review-card__sample {
   position: absolute;
