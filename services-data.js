@@ -1082,12 +1082,12 @@
           label: 'Poolside Planting'
         },
         {
-          src: 'img/projects/slide10.webp',
-          alt: 'Turf edges, boulders and desert planting around a pool and paver deck below red rock mountains',
+          src: 'img/projects/slide2.webp',
+          alt: 'Paver deck beside a lit water wall, with barrel cactus and desert trees along the back wall at dusk',
           width: 1630,
           height: 860,
-          chip: 'Turf',
-          label: 'Turf & Desert Edges'
+          chip: 'Planting',
+          label: 'Patio & Desert Edges'
         }
       ]
     }
