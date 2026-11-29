@@ -120,13 +120,13 @@
   font-style: normal;
   font-weight: 500;
   src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif');
-  /* Tuned down from the measured 89.01% so the service page titles (weight 500) break onto
-     the same lines in the fallback as in Alegreya. At 87% and above "Landscape Design & Build
-     in Scottsdale and Phoenix" took 4 lines at 390 instead of 3. Ascent and descent are
-     rescaled so the line box height stays the same. */
-  size-adjust: 86%;
-  ascent-override: 103.49%;
-  descent-override: 34.89%;
+  /* 89%, about the measured 89.01%. A sweep of every page at 390, 768 and 1440 (85% to 91%) had
+     the fewest section headings changing line count when Alegreya arrived here: 1 with font
+     hinting off (close to Mac, Windows, iOS and Android), 4 with Linux full hinting, against 11
+     and 6 at the old 86%. Ascent and descent are rescaled so the line box height stays the same. */
+  size-adjust: 89%;
+  ascent-override: 100%;
+  descent-override: 33.71%;
   line-gap-override: 0%;
 }
 
@@ -135,9 +135,11 @@
   font-style: normal;
   font-weight: 600 800;
   src: local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT'), local('Liberation Serif Bold');
-  size-adjust: 84.44%;
-  ascent-override: 105.41%;
-  descent-override: 35.53%;
+  /* 84% from the measured 84.44%: the same sweep (82% to 87%) had the fewest bold titles changing
+     line count here, 2 with hinting off and 7 with full hinting, against 3 and 12. */
+  size-adjust: 84%;
+  ascent-override: 105.96%;
+  descent-override: 35.72%;
   line-gap-override: 0%;
 }
 
@@ -157,13 +159,15 @@
   font-style: normal;
   font-weight: 400;
   src: local('Arial'), local('ArialMT'), local('Liberation Sans');
-  /* Tuned up from the measured 93.67% so the inner hero subtitles (400, about 16px) break onto
-     the same lines in the fallback as in Source Sans 3. At 93.67% the irrigation, pergola,
-     hardscaping and about subtitles took one line fewer and grew when the font swapped in.
+  /* 94%. The same sweep (93% to 98%) had the fewest paragraphs changing line count here: 12
+     with hinting off and 45 with full hinting, against 35 and 50 at the old 96%. The two
+     renderings disagree by about 5% at body sizes (the fallback is wider than Source Sans 3
+     without hinting and narrower with it), so no single value matches both. The inner hero
+     subtitles, which 96% was raised for, now keep a reserved line count at every width.
      Ascent and descent are rescaled so the line box height stays the same. 300 keeps 93.67%. */
-  size-adjust: 96%;
-  ascent-override: 106.25%;
-  descent-override: 41.66%;
+  size-adjust: 94%;
+  ascent-override: 108.51%;
+  descent-override: 42.55%;
   line-gap-override: 0%;
 }
 
