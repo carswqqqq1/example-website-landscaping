@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: [cls, diff]
+        job: [sub]
         hinting: [full, none]
     steps:
       - uses: actions/checkout@v4
@@ -27,7 +27,9 @@ jobs:
       - run: |
           if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
           D=docs/screenshots/reviews-font
-          if [ "${{ matrix.job }}" = sweep ]; then
+          if [ "${{ matrix.job }}" = sub ]; then
+            node .github/shots/sub-lines.js .before $D/sub-lines-${{ matrix.hinting }}.json
+          elif [ "${{ matrix.job }}" = sweep ]; then
             node .github/shots/cap-sweep.js . $D/sweep-${{ matrix.hinting }}.json
           elif [ "${{ matrix.job }}" = diff ]; then
             export PAGES=/reviews
