@@ -1,0 +1,796 @@
+{
+ "/services/desert-landscaping": [
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-112-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 307.9146,
+    "largest-contentful-paint": 543.8719000000001,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001704698480831545,
+    "speed-index": 324.8692362651331,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide5-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Front yard with decomposed granite, boulders, a dry creek bed and desert p…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Front yard with decomposed granite, boulders, a dry creek bed and desert plants\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.9573,\"percent\":\"23%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":419.91460000000006,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/services/desert-landscaping",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      16,
+      27
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      18,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      38
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      19,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      46,
+      53
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      49,
+      57
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      52,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      52,
+      63
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      129
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      92,
+      94
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      131,
+      135
+     ],
+     [
+      "/img/projects/slide6-1280.avif",
+      "Image",
+      "Low",
+      142,
+      133,
+      139
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      155
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      149,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      150,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      156
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":84},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":124},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 141,
+     "lcp": 141,
+     "dcl": 0,
+     "load": 131
+    },
+    "cpu": 148.08900000000008,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      58
+     ],
+     [
+      "other",
+      50
+     ],
+     [
+      "scriptEvaluation",
+      18
+     ],
+     [
+      "scriptParseCompile",
+      7
+     ],
+     [
+      "parseHTML",
+      7
+     ],
+     [
+      "paintCompositeRender",
+      7
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 141,
+     "si": 149,
+     "lastVisual": 412
+    },
+    "tti": 547.8719000000001,
+    "boot": [
+     [
+      "/services/desert-landscaping",
+      78,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-112-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 304.2411,
+    "largest-contentful-paint": 539.3616499999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001704698480831545,
+    "speed-index": 327.25519623033847,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide5-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Front yard with decomposed granite, boulders, a dry creek bed and desert p…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Front yard with decomposed granite, boulders, a dry creek bed and desert plants\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":122.12055,\"percent\":\"23%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":417.24109999999996,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/services/desert-landscaping",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      16,
+      26
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      16,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      37
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      23
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      37
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      19,
+      37
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      45,
+      52
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      48,
+      58
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      51,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      51,
+      61
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      93,
+      133
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      94,
+      98
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      136,
+      139
+     ],
+     [
+      "/img/projects/slide6-1280.avif",
+      "Image",
+      "Low",
+      142,
+      137,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      167,
+      168
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      167,
+      172
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      167,
+      173
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      167,
+      173
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      167,
+      173
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":82},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":122},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 153,
+     "lcp": 153,
+     "dcl": 0,
+     "load": 137
+    },
+    "cpu": 180.58200000000005,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      69
+     ],
+     [
+      "other",
+      67
+     ],
+     [
+      "scriptEvaluation",
+      16
+     ],
+     [
+      "parseHTML",
+      10
+     ],
+     [
+      "scriptParseCompile",
+      10
+     ],
+     [
+      "paintCompositeRender",
+      6
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 153,
+     "si": 160,
+     "lastVisual": 429
+    },
+    "tti": 543.36165,
+    "boot": [
+     [
+      "/services/desert-landscaping",
+      92,
+      2
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-112-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 286.3995,
+    "largest-contentful-paint": 498.199125,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001704698480831545,
+    "speed-index": 312.2292294847299,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide5-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Front yard with decomposed granite, boulders, a dry creek bed and desert p…\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Front yard with decomposed granite, boulders, a dry creek bed and desert plants\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.19975,\"percent\":\"25%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":374.999375,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/services/desert-landscaping",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      17,
+      27
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      29
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      35
+     ],
+     [
+      "/services.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      26,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      38
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      41,
+      44
+     ],
+     [
+      "/services-data.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      12,
+      43,
+      47
+     ],
+     [
+      "/services.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      7,
+      46,
+      49
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      46,
+      53
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      88,
+      131
+     ],
+     [
+      "/img/projects/zen-garden-640.avif",
+      "Image",
+      "Low",
+      52,
+      90,
+      92
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      135,
+      139
+     ],
+     [
+      "/img/projects/slide6-1280.avif",
+      "Image",
+      "Low",
+      142,
+      135,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      166
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      166
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      156,
+      166
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      156,
+      167
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      156,
+      166
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129pageperf\",\"totalBytes\":4747,\"wastedMs\":83},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":123},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 139,
+     "lcp": 139,
+     "dcl": 8,
+     "load": 135
+    },
+    "cpu": 183.46900000000014,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      71
+     ],
+     [
+      "other",
+      70
+     ],
+     [
+      "scriptEvaluation",
+      17
+     ],
+     [
+      "scriptParseCompile",
+      9
+     ],
+     [
+      "parseHTML",
+      8
+     ],
+     [
+      "paintCompositeRender",
+      8
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 139,
+     "si": 146,
+     "lastVisual": 413
+    },
+    "tti": 499.3790875,
+    "boot": [
+     [
+      "/services/desert-landscaping",
+      96,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
