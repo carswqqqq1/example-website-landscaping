@@ -19,16 +19,20 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: |
           npm install --no-save --no-audit --no-fund playwright@1.61.0
           npx playwright install --with-deps chromium
       - run: |
-          rm -rf shots-out; node .github/shots/mobile.js . shots-out
-          D=docs/screenshots/mobile-390/raw-${TAG:-run}; rm -rf $D; mkdir -p $D; cp shots-out/* $D/
+          git fetch -q --depth=1 origin bf44354f || git fetch -q origin master
+          git worktree add -f base bf44354 || git worktree add -f base origin/master
+          rm -rf shots-out shots-base; node .github/shots/mobile.js . shots-out; node .github/shots/mobile.js base shots-base
+          D=docs/screenshots/mobile-390/raw-${TAG:-run}; rm -rf $D; mkdir -p $D/after $D/before; cp shots-out/* $D/after/; cp shots-base/* $D/before/
         env:
-          TAG: run1
+          TAG: run2
+          SKIPV: '1'
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

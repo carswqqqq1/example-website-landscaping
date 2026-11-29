@@ -74,23 +74,34 @@ const CHECKS = () => {
     await ctx.close();
     // Returning visit: consent stored.
     ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
-    await ctx.addInitScript(() => { try { localStorage.setItem('tg_cookie_consent', 'accepted'); } catch (e) {} });
+    await ctx.addInitScript(() => { try { localStorage.setItem('tg_cookie_consent', 'accepted'); } catch (e) {}
+      window.__cls = 0; window.__shifts = [];
+      try { new PerformanceObserver((l) => { for (const e of l.getEntries()) { if (!e.hadRecentInput) { window.__cls += e.value; window.__shifts.push({ v: +e.value.toFixed(4), t: Math.round(e.startTime), src: (e.sources || []).map((x) => x.node ? (x.node.className || x.node.nodeName || '').toString().slice(0, 40) : '') }); } } }).observe({ type: 'layout-shift', buffered: true }); } catch (e) {} });
     page = await ctx.newPage();
     page.on('pageerror', (e) => r.errors.push(String(e).slice(0, 200)));
-    await page.goto(base + p, { waitUntil: 'load' }); await page.waitForTimeout(1500);
+    await page.goto(base + p, { waitUntil: 'load' }); await page.waitForTimeout(2500);
+    r.clsLoad = await page.evaluate(() => +window.__cls.toFixed(4));
     const H = await page.evaluate(() => document.documentElement.scrollHeight);
     let k = 0;
     for (let y = 0; y < H; y += 700) {
       await page.evaluate((yy) => window.scrollTo(0, yy), y); await page.waitForTimeout(450);
-      if (y > 0 && k < 30) { await page.screenshot({ path: path.join(OUT, `${slug}-v${String(k).padStart(2, '0')}.jpg`), type: 'jpeg', quality: 60 }); k++; }
+      if (!process.env.SKIPV && y > 0 && k < 30) { await page.screenshot({ path: path.join(OUT, `${slug}-v${String(k).padStart(2, '0')}.jpg`), type: 'jpeg', quality: 60 }); k++; }
     }
     await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(600);
+    r.clsScroll = await page.evaluate(() => +window.__cls.toFixed(4));
+    r.shifts = await page.evaluate(() => window.__shifts.slice(0, 20));
     r.checks = await page.evaluate(CHECKS);
+    for (const [name, sel] of [['footer', '.footer__bottom'], ['slider', '.form-field:has(#calc-size)'], ['field', '.form-field:has(#full_name)']]) {
+      const loc = page.locator(sel).first();
+      if (await loc.count()) { await loc.scrollIntoViewIfNeeded(); await page.waitForTimeout(400); await loc.screenshot({ path: path.join(OUT, `${slug}-el-${name}.jpg`), type: 'jpeg', quality: 75 }); }
+    }
+    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(600);
     r.views = k;
     await page.screenshot({ path: path.join(OUT, slug + '-full.jpg'), type: 'jpeg', quality: 60, fullPage: true });
     // Menu open.
     const burger = await page.$('#nav-burger');
-    if (burger) { await burger.click(); await page.waitForTimeout(700); await page.screenshot({ path: path.join(OUT, slug + '-menu.jpg'), type: 'jpeg', quality: 70 }); }
+    if (burger) { await burger.click(); await page.waitForTimeout(700); await page.screenshot({ path: path.join(OUT, slug + '-menu.jpg'), type: 'jpeg', quality: 70 });
+      const mc = page.locator('.nav__overlay-contact').first(); if (await mc.count()) await mc.screenshot({ path: path.join(OUT, slug + '-el-menu.jpg'), type: 'jpeg', quality: 75 }); }
     await ctx.close();
   }
   report.missing = [...new Set(missing)];
