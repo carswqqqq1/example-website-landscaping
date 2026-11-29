@@ -8,10 +8,8 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 const range = (a, b, s) => { const r = []; for (let x = a; x <= b; x += s) r.push(x); return r; };
 const PHONE = [360, 375, 390, 414, 430, 480, 600, 700];
 const CASES = [
-  { page: '/services/landscape-design', sel: '#service-heading', widths: [...PHONE, 701, 768, 900, 1000, 1001, 1280, 1440, 1920],
-    css: { cur: '', w74: '#service-heading{max-width:7.4em}', w75: '#service-heading{max-width:7.5em}', w76: '#service-heading{max-width:7.6em}', w78: '#service-heading{max-width:7.8em}', w80: '#service-heading{max-width:8em}' } },
-  { page: '/faq', sel: '.page-grid--thirds .page-card__body p', widths: [...PHONE, ...range(701, 1001, 50), 1280, 1440, 1920], css: { cur: '' } },
-  { page: '/paradise-valley-landscaping', sel: 'main > section:nth-of-type(2) .reveal > p', widths: [...PHONE, ...range(701, 1001, 10), 1280, 1440], css: { cur: '' } }
+  { page: '/services/landscape-design', sel: '#service-heading', widths: [360, 375, 390, 414, 430, 600, 768, 1001, 1280, 1440],
+    css: { cur: '', imp76: '#service-heading{max-width:7.6em!important}', imp8: '#service-heading{max-width:8em!important}', ls: '#service-heading{letter-spacing:-.02em}', fs95: '#service-heading{font-size:95%!important}', nobal: '#service-heading{text-wrap:wrap}' } }
 ];
 function serve() {
   const s = http.createServer((req, res) => {
@@ -25,7 +23,7 @@ function serve() {
 const count = ([sel, css]) => {
   let st = document.getElementById('__probe'); if (!st) { st = document.createElement('style'); st.id = '__probe'; document.head.appendChild(st); }
   st.textContent = css;
-  return [...document.querySelectorAll(sel)].map((el) => { const lh = parseFloat(getComputedStyle(el).lineHeight); const r = el.getBoundingClientRect(); return { lines: Math.round(r.height / lh), w: Math.round(r.width), text: el.textContent.trim().slice(0, 24) }; });
+  return [...document.querySelectorAll(sel)].map((el) => { const lh = parseFloat(getComputedStyle(el).lineHeight); const r = el.getBoundingClientRect(); const cs = getComputedStyle(el); const pr = el.parentElement.getBoundingClientRect(); return { lines: Math.round(r.height / lh), w: Math.round(r.width), text: cs.maxWidth + ' ' + cs.fontSize + ' ' + cs.display + ' p' + Math.round(pr.width) + ' ' + getComputedStyle(el.parentElement).display + ' ' + cs.textWrap + ' ' + el.innerHTML.slice(0, 80) }; });
 };
 (async () => {
   const s = await serve(); const base = 'http://127.0.0.1:' + s.address().port;
