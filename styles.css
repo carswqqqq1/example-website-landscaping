@@ -8080,3 +8080,14 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   }
   .inner-hero__photo { border-radius: 0; }
 }
+
+/* Page-level fixes for the font swap (see the end of fonts.css). The elements with these classes
+   kept their lines with the old fallback sizes and changed with the new ones, so they keep the old
+   ones. Measured on each page at 390, 768 and 1440 in both font renderings. */
+.inner-hero__heading.fallback-prev-head,
+.page-hero h1.fallback-prev-head { font-family: 'Alegreya', 'Alegreya Fallback Prev', Georgia, serif; }
+.fallback-prev-body,
+.page-hero p.fallback-prev-body { font-family: 'Source Sans 3', 'Source Sans 3 Fallback Prev', system-ui, sans-serif; }
+/* Two lines reserved: these card notes take two lines in Source Sans 3 at every width, but one in
+   the fallback at some widths, so the card grew when the font arrived. 3.36em is two lines at 1.68. */
+.page-card__body p.reserve-2-lines { min-height: 3.36em; }
