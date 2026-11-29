@@ -107,16 +107,8 @@ async function settle(page) {
   }
   await page.waitForTimeout(900);
   await page.evaluate(() => window.scrollTo(0, 0));
-  // Show the first hero slide, held, so every run captures the same photo.
-  // Clicked from the page so it also works where the dots are hidden (phones).
-  const hasHero = await page.evaluate(() => {
-    const dot = document.querySelector('.hero__dot[data-slide="0"]');
-    if (!dot) return false;
-    dot.click();
-    const pause = document.querySelector('.hero__pause[aria-pressed="false"]');
-    if (pause) pause.click();
-    return true;
-  });
+  // The homepage hero is one photo; give its entrance time to finish before the shot.
+  const hasHero = await page.evaluate(() => Boolean(document.querySelector('.hero__photo')));
   if (hasHero) {
     await page.mouse.move(1, 1);
     await page.waitForTimeout(2400);
@@ -221,7 +213,7 @@ async function metrics(page) {
     document.querySelectorAll('body *').forEach((el) => {
       const r = el.getBoundingClientRect();
       if (r.right > vw + 1 && r.width > 0 && getComputedStyle(el).position !== 'fixed') {
-        if (!el.closest('[aria-hidden="true"], .hero__slides')) wide.push((el.className && String(el.className).split(' ')[0]) || el.tagName);
+        if (!el.closest('[aria-hidden="true"]')) wide.push((el.className && String(el.className).split(' ')[0]) || el.tagName);
       }
     });
     return {

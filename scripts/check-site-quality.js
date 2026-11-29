@@ -232,8 +232,15 @@ htmlFiles.forEach((file) => {
     if (!width || !height) failures.push(`${file}: image ${src} is missing width/height`);
     if (!localAssetExists(src, file)) failures.push(`${file}: image src points to missing asset ${src}`);
 
+    // The homepage hero photo is the first thing on screen, so it loads eagerly with high priority instead of lazily.
+    const isHeroPhoto = /\bhero__photo\b/.test(className || '');
+    if (isHeroPhoto) {
+      if (/loading="lazy"/i.test(tag)) failures.push(`${file}: hero photo ${src} must not be lazy loaded`);
+      if (!/fetchpriority="high"/i.test(tag)) failures.push(`${file}: hero photo ${src} is missing fetchpriority="high"`);
+    }
+
     if (!isLogo) {
-      if (!/loading="lazy"/i.test(tag)) failures.push(`${file}: image ${src} is missing loading="lazy"`);
+      if (!isHeroPhoto && !/loading="lazy"/i.test(tag)) failures.push(`${file}: image ${src} is missing loading="lazy"`);
       if (!/decoding="async"/i.test(tag)) failures.push(`${file}: image ${src} is missing decoding="async"`);
     }
   });

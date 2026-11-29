@@ -32,14 +32,14 @@
   <link rel="manifest" href="/manifest.json" />
   <link rel="canonical" href="https://demo.tryarroyo.com/" />
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/" />
-  <link rel="preload" as="image" href="/img/projects/hero-1-2880.avif" type="image/avif" media="(min-width: 701px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/img/projects/hero-1-m.avif" type="image/avif" media="(max-width: 700px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/img/projects/hero-2-2880.avif" type="image/avif" media="(min-width: 701px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/img/projects/hero-2-m.avif" type="image/avif" media="(max-width: 700px)" fetchpriority="high" />
   <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="preconnect" href="https://www.google-analytics.com" />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261128imgs" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261128imgs" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129hero" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129hero" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -299,35 +299,26 @@
   <main id="main-content">
 
     <!-- ============================================================
-         HERO — Image slideshow
+         HERO: split layout, words on the left, one photo on the right
     ============================================================ -->
-    <section class="hero hero--golden" id="hero" aria-label="Hero">
-      <div class="hero__slides" aria-hidden="true">
-        <div class="hero__slide hero__slide--first is-active" data-hero-image-avif="img/projects/hero-1-2880.avif" data-hero-image-webp="img/projects/hero-1-2880.webp" data-hero-image-avif-mobile="img/projects/hero-1-m.avif" data-hero-image-webp-mobile="img/projects/hero-1-m.webp"></div>
-        <div class="hero__slide" data-hero-image-avif="img/projects/hero-2-2880.avif" data-hero-image-webp="img/projects/hero-2-2880.webp" data-hero-image-avif-mobile="img/projects/hero-2-m.avif" data-hero-image-webp-mobile="img/projects/hero-2-m.webp"></div>
-        <div class="hero__slide" data-hero-image-avif="img/projects/hero-3-2880.avif" data-hero-image-webp="img/projects/hero-3-2880.webp" data-hero-image-avif-mobile="img/projects/hero-3-m.avif" data-hero-image-webp-mobile="img/projects/hero-3-m.webp"></div>
-        <div class="hero__slide" data-hero-image-avif="img/projects/hero-4-2880.avif" data-hero-image-webp="img/projects/hero-4-2880.webp" data-hero-image-avif-mobile="img/projects/hero-4-m.avif" data-hero-image-webp-mobile="img/projects/hero-4-m.webp"></div>
-        <div class="hero__slide" data-hero-image-avif="img/projects/hero-5-2880.avif" data-hero-image-webp="img/projects/hero-5-2880.webp" data-hero-image-avif-mobile="img/projects/hero-5-m.avif" data-hero-image-webp-mobile="img/projects/hero-5-m.webp"></div>
-      </div>
-      <div class="hero__overlay"></div>
-
-      <div class="hero__content">
-        <div class="hero__panel">
-          <h1 class="hero__heading">Scottsdale Outdoor Living, Planned Before You Build</h1>
-          <p class="hero__sub">Design-build landscaping for Scottsdale and the Valley, from focused first phases to complete outdoor living spaces.</p>
+    <section class="hero hero--split" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__heading" id="hero-heading">Scottsdale Outdoor Living, Planned Before You Build</h1>
+          <p class="hero__sub">Design-build landscaping for Scottsdale and the Valley, from a first phase to a full outdoor living space.</p>
           <div class="hero__actions">
             <a href="/free-consultation?source=homepage_hero&autostart=1" class="btn btn--solid">Get a Free Quote</a>
-            <a href="tel:4805550142" class="btn btn--ghost" data-site-phone-link>Call (480) 555-0142</a>
           </div>
         </div>
-      </div>
-
-      <div class="hero__indicators" aria-label="Project photo slideshow">
-        <button class="hero__dot is-active" data-slide="0" aria-label="Show project photo 1" aria-current="true"></button>
-        <button class="hero__dot" data-slide="1" aria-label="Show project photo 2"></button>
-        <button class="hero__dot" data-slide="2" aria-label="Show project photo 3"></button>
-        <button class="hero__dot" data-slide="3" aria-label="Show project photo 4"></button>
-        <button class="hero__dot" data-slide="4" aria-label="Show project photo 5"></button>
+        <figure class="hero__media">
+          <picture>
+            <source media="(max-width: 700px)" type="image/avif" srcset="/img/projects/hero-2-m.avif" width="1290" height="2150" />
+            <source media="(max-width: 700px)" type="image/webp" srcset="/img/projects/hero-2-m.webp" width="1290" height="2150" />
+            <source type="image/avif" srcset="/img/projects/hero-2-2880.avif" width="2880" height="1620" />
+            <img class="hero__photo" src="/img/projects/hero-2-2880.webp" width="2880" height="1620" alt="A stone patio with a long dining table under a vine-covered pergola, with agaves and ornamental grasses beyond" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
 
       <div class="sample-preview sample-preview--strip" data-sample-preview>
@@ -1043,9 +1034,9 @@
     <a href="/free-consultation?source=homepage_sticky&autostart=1" class="btn btn--outline-dark">Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261128imgs" defer></script>
-  <script src="/services-data.min.js?v=20261128imgs" defer></script>
-  <script src="/projects-data.min.js?v=20261128imgs" defer></script>
-  <script src="/script.min.js?v=20261128imgs" defer></script>
+  <script src="/site-config.js?v=20261129hero" defer></script>
+  <script src="/services-data.min.js?v=20261129hero" defer></script>
+  <script src="/projects-data.min.js?v=20261129hero" defer></script>
+  <script src="/script.min.js?v=20261129hero" defer></script>
 </body>
 </html>
