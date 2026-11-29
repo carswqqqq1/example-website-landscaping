@@ -3605,6 +3605,9 @@ button { cursor: pointer; font-family: var(--font-body); border: none; backgroun
 .service-type-group[hidden] { display: none !important; }
 .consult-drawer__grid:has(> [hidden]) { grid-template-columns: 1fr; }
 .resource-gate__form .service-type { margin-bottom: 1rem; }
+/* script.js hides the checklist's "What do you need?" chooser in demo mode, but .form-field sets
+   display: flex, which beat the hidden attribute, so it showed anyway and pushed the form down after load. */
+.service-type[hidden] { display: none; }
 @media (max-width: 560px) {
   .service-type__options { grid-template-columns: 1fr; }
   .service-type__option { padding: .75rem .85rem; }
