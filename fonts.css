@@ -203,3 +203,40 @@
   descent-override: 43.47%;
   line-gap-override: 0%;
 }
+
+/* Page-level exceptions. A few titles and paragraphs broke onto different lines in the new fallback
+   sizes above than in the web font, though the old sizes matched them. They keep the old fallback
+   size through the .fallback-prev-head and .fallback-prev-body classes in styles.css, set only on
+   the elements measured. The web fonts are unchanged. */
+@font-face {
+  font-family: 'Alegreya Fallback Prev';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif');
+  size-adjust: 86%;
+  ascent-override: 103.49%;
+  descent-override: 34.89%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Alegreya Fallback Prev';
+  font-style: normal;
+  font-weight: 600 800;
+  src: local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT'), local('Liberation Serif Bold');
+  size-adjust: 84.44%;
+  ascent-override: 105.41%;
+  descent-override: 35.53%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback Prev';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  size-adjust: 96%;
+  ascent-override: 106.25%;
+  descent-override: 41.66%;
+  line-gap-override: 0%;
+}

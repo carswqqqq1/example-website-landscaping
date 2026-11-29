@@ -1,4 +1,4 @@
-name: Hero font lines2 (temporary)
+name: Hero font fixes (temporary)
 on:
   push:
     branches: [claude/project-thread-r551in-hero-fonts]
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -28,12 +28,13 @@ jobs:
       - run: |
           npm install --no-save --no-audit --no-fund playwright@1.61.0
           npx playwright install --with-deps chromium
-      - run: node .github/shots/lines.js . docs/screenshots/hero-fonts/probe/lines2-${{ matrix.hinting }}.json
+      - run: node .github/shots/sweep.js . docs/screenshots/hero-fonts/cls/fixes-${{ matrix.hinting }}.json
         env:
           HINTING_NONE: ${{ matrix.hinting == 'none' && '1' || '' }}
+          PAGES: /services/landscape-design,/faq,/paradise-valley-landscaping,/arcadia-landscaping,/landscaping-cost-scottsdale
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/screenshots/hero-fonts/probe
-          git commit -m "Hero font lines2 ${{ matrix.hinting }}" || exit 0
+          git add docs/screenshots/hero-fonts/cls
+          git commit -m "Hero font fixes ${{ matrix.hinting }}" || exit 0
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
