@@ -11,7 +11,9 @@ const NEW_FACES = `
 @font-face{font-family:'Alegreya Fallback';font-style:normal;font-weight:500;src:local('Times New Roman'),local('TimesNewRomanPSMT'),local('Liberation Serif');size-adjust:89%;ascent-override:100%;descent-override:33.71%;line-gap-override:0%}
 @font-face{font-family:'Alegreya Fallback';font-style:normal;font-weight:600 800;src:local('Times New Roman Bold'),local('TimesNewRomanPS-BoldMT'),local('Liberation Serif Bold');size-adjust:84%;ascent-override:105.96%;descent-override:35.72%;line-gap-override:0%}
 @font-face{font-family:'Source Sans 3 Fallback';font-style:normal;font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans');size-adjust:94%;ascent-override:108.51%;descent-override:42.55%;line-gap-override:0%}`;
-const CASES = JSON.parse(process.env.CASES_FILE ? fs.readFileSync(process.env.CASES_FILE, 'utf8') : process.env.CASES);
+const ALL = JSON.parse(process.env.CASES_FILE ? fs.readFileSync(process.env.CASES_FILE, 'utf8') : process.env.CASES);
+const [SI, SN] = (process.env.SHARD || '0/1').split('/').map(Number);
+const CASES = ALL.filter((c, i) => i % SN === SI);
 function serve() {
   const s = http.createServer((req, res) => {
     const p = decodeURIComponent(req.url.split('?')[0]); let f = null;
@@ -26,7 +28,7 @@ const collect = (sel) => {
   const seen = new Set();
   return els.filter((el) => { if (seen.has(el)) return false; seen.add(el); const r = el.getBoundingClientRect(); return r.height > 0 && r.top + scrollY < 2200; }).map((el) => {
     const cs = getComputedStyle(el); const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2; const r = el.getBoundingClientRect();
-    const id = el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') + (typeof el.className === 'string' && el.className.trim() ? '.' + el.className.trim().split(/\s+/).join('.') : '');
+    const id = (el.dataset.probe ? '[' + el.dataset.probe + ']' : '') + el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') + (typeof el.className === 'string' && el.className.trim() ? '.' + el.className.trim().split(/\s+/).join('.') : '');
     return { id, top: Math.round(r.top + scrollY), h: Math.round(r.height), w: Math.round(r.width), lines: Math.round(r.height / lh), font: cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.maxWidth, text: el.textContent.trim().replace(/\s+/g, ' ').slice(0, 70) };
   });
 };
