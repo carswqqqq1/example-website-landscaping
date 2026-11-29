@@ -1,0 +1,45 @@
+name: Font CLS measure (temporary)
+
+# Temporary helper: measures layout shift on master and on this branch with
+# Playwright's Chromium, calibrates fallback font metrics, takes screenshots,
+# and commits the results to docs/screenshots/font-cls. Removed before review.
+on:
+  push:
+    branches: [claude/project-thread-r551in-font-cls]
+    paths-ignore:
+      - 'docs/screenshots/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: font-cls-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          path: .before
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - name: Measure
+        run: node .github/shots/font-cls.js .before . docs/screenshots/font-cls
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/font-cls
+          git commit -m "Font CLS results for $(git rev-parse --short HEAD)" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
