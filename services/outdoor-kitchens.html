@@ -23,13 +23,12 @@
   <link rel="manifest" href="/manifest.json" />
   <link rel="canonical" href="https://demo.tryarroyo.com/services/outdoor-kitchens" />
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/services/outdoor-kitchens" />
-  <link rel="preload" as="image" href="../img/projects/shade-structure-1280.avif" type="image/avif" media="(min-width: 769px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="../img/projects/shade-structure-640.avif" type="image/avif" media="(max-width: 768px)" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/shade-structure-640.avif 1200w, /img/projects/shade-structure-1280.avif 2000w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innercontact2" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innercontact2" />
-  <link rel="stylesheet" href="/services.min.css?v=20261129innercontact2" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerservice1" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129innerservice1" />
+  <link rel="stylesheet" href="/services.min.css?v=20261129innerservice1" />
 
   <script type="application/ld+json">
     {
@@ -147,16 +146,23 @@
   </nav>
 
   <main id="main-content">
-    <section class="service-hero">
-      <div class="service-hero__bg" aria-hidden="true"></div>
-      <div class="service-hero__overlay" aria-hidden="true"></div>
-      <div class="container service-hero__content">
-        <h1 id="service-heading">Outdoor Kitchens in Scottsdale and Phoenix</h1>
-        <p class="service-hero__sub" id="service-subtext">Create an outdoor kitchen that is beautiful, functional, and built for real entertaining in Arizona conditions.</p>
-        <div class="service-hero__actions">
-          <a href="/free-consultation?service=outdoor-kitchens&source=service_page&autostart=1" class="btn btn--solid" data-service-consultation-link>Plan My Outdoor Kitchen</a>
-          <a href="tel:4805550142" class="btn btn--ghost" data-site-phone-link>Call Now</a>
+    <section class="inner-hero" aria-labelledby="service-heading">
+      <div class="inner-hero__inner">
+        <div class="inner-hero__content">
+          <h1 class="inner-hero__heading" id="service-heading">Outdoor Kitchens in Scottsdale and Phoenix</h1>
+          <p class="inner-hero__sub" id="service-subtext">Create an outdoor kitchen that is beautiful, functional, and built for real entertaining in Arizona conditions.</p>
+          <div class="inner-hero__actions">
+            <a href="/free-consultation?service=outdoor-kitchens&source=service_page&autostart=1" class="inner-hero__btn" data-service-consultation-link>Plan My Outdoor Kitchen</a>
+            <a href="tel:4805550142" class="inner-hero__btn inner-hero__btn--ghost" data-site-phone-link>Call Now</a>
+          </div>
         </div>
+        <figure class="inner-hero__media">
+          <picture>
+            <source type="image/avif" srcset="/img/projects/shade-structure-640.avif 1200w, /img/projects/shade-structure-1280.avif 2000w" sizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" />
+            <img class="inner-hero__photo" src="/img/projects/shade-structure.jpg" width="2000" height="1336" alt="Paver patio with a dining set, grill and string lights at dusk" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -368,9 +374,9 @@
     <a href="/free-consultation?service=outdoor-kitchens&source=service_page&autostart=1" class="btn btn--outline-dark" data-service-consultation-link>Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129innercontact2" defer></script>
-  <script src="/services-data.min.js?v=20261129innercontact2" defer></script>
-  <script src="/services.min.js?v=20261129innercontact2" defer></script>
-  <script src="/script.min.js?v=20261129innercontact2" defer></script>
+  <script src="/site-config.js?v=20261129innerservice1" defer></script>
+  <script src="/services-data.min.js?v=20261129innerservice1" defer></script>
+  <script src="/services.min.js?v=20261129innerservice1" defer></script>
+  <script src="/script.min.js?v=20261129innerservice1" defer></script>
 </body>
 </html>
