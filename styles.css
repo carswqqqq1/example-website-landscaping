@@ -8052,7 +8052,12 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
     padding: 92px var(--dp-gutter) 0;
   }
   .inner-hero__heading { font-size: clamp(2.1rem, 9vw, 2.7rem); }
-  .inner-hero__actions { margin-top: 1.4rem; }
+  /* The same reserve as tablets, with its own count, --sub-lines-sm. The 20.6em cap gives one box width
+     (336px) from 376 to 700px, and the font size is fixed here, so 1.6em is still one line in either
+     face. Each page reserves one line more than its copy takes from 375 to 700px. Narrower phones may
+     wrap one line more, which the spare line covers today. Measured with one extra word in PR 59. */
+  .inner-hero__sub { min-height: calc(var(--sub-lines-sm, 0) * 1.6em); text-wrap: balance; }
+  .inner-hero__actions { margin-top: .9rem; }
   /* One button fills the row; two share it, and wrap only if they can't fit. */
   .inner-hero__btn { flex: 1 1 auto; padding-inline: 1rem; }
   .inner-hero__media {
