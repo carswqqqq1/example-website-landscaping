@@ -98,3 +98,85 @@
   src: url('/fonts/source-sans-3-latin-700.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+
+/* Fallback faces with matched metrics, so text keeps the same width and line height
+   while the web fonts load. Without them the swap reflowed the hero, the trust strip
+   and the section below at tablet width (layout shift 0.076 at 768).
+   Times New Roman and Arial share metrics with Liberation Serif and Liberation Sans.
+   Values were measured in Chromium against the faces above, including Alegreya's 88% size-adjust. */
+@font-face {
+  font-family: 'Alegreya Fallback';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif');
+  size-adjust: 88.1%;
+  ascent-override: 101.03%;
+  descent-override: 34.05%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Alegreya Fallback';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif');
+  size-adjust: 89.01%;
+  ascent-override: 99.99%;
+  descent-override: 33.71%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Alegreya Fallback';
+  font-style: normal;
+  font-weight: 600 800;
+  src: local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT'), local('Liberation Serif Bold');
+  size-adjust: 84.44%;
+  ascent-override: 105.41%;
+  descent-override: 35.53%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  font-style: normal;
+  font-weight: 300 400;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  size-adjust: 93.67%;
+  ascent-override: 108.89%;
+  descent-override: 42.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  size-adjust: 94.76%;
+  ascent-override: 107.64%;
+  descent-override: 42.21%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  size-adjust: 89.37%;
+  ascent-override: 114.14%;
+  descent-override: 44.76%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Source Sans 3 Fallback';
+  font-style: normal;
+  font-weight: 700 800;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+  size-adjust: 92.01%;
+  ascent-override: 110.86%;
+  descent-override: 43.47%;
+  line-gap-override: 0%;
+}
