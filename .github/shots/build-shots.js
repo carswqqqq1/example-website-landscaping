@@ -57,7 +57,8 @@ const metrics = {};
           await page.evaluate((i) => {
             const step = document.querySelector('[data-build-step="' + i + '"]');
             const r = step.getBoundingClientRect();
-            scrollTo(0, scrollY + r.top + r.height / 2 - innerHeight / 2 + (i === 4 ? 0 : 20));
+            const line = innerWidth <= 900 ? innerHeight * 0.62 : innerHeight / 2 - r.height / 2 + 20;
+            scrollTo(0, scrollY + r.top - line);
           }, i);
           await page.waitForTimeout(1100);
           m.stages.push(await page.evaluate(() => ({
