@@ -48,14 +48,14 @@
       serviceSlugs: ['fire-features', 'hardscaping']
     },
     {
-      title: 'Pergola & Outdoor Kitchen',
+      title: 'Patio Dining & Grill',
       location: 'Phoenix, AZ',
       type: 'Shade Structure',
-      scope: 'Lit pergola, outdoor kitchen, paver patio, turf',
+      scope: 'String-lit paver patio, dining area, grill',
       timeline: '3 weeks',
-      proof: 'Put cooking and seating under one shade structure in a compact backyard.',
+      proof: 'Put cooking and seating on one patio in a compact backyard.',
       image: 'img/projects/shade-structure.jpg',
-      imageAlt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf in Phoenix Arizona',
+      imageAlt: 'Paver patio with a dining set, grill and string lights at dusk',
       width: 1000,
       height: 668,
       styleSlug: 'outdoor',
