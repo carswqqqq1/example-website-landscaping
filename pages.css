@@ -891,3 +891,10 @@
 @media (min-width: 1001px) {
   .simple-page .fit-lg { max-width: var(--fit-lg); }
 }
+
+/* Hero photo is set per page as --hero-bg, with a 768px wide copy for phones as --hero-bg-m.
+   Both live in this sheet so a phone never starts the desktop download before the sheet loads. */
+.page-hero__bg { background-image: var(--hero-bg); }
+@media (max-width: 700px) {
+  .page-hero__bg { background-image: var(--hero-bg-m); }
+}

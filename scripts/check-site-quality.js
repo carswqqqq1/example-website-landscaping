@@ -245,7 +245,7 @@ htmlFiles.forEach((file) => {
     }
   });
 
-  [...html.matchAll(/background-image\s*:\s*url\((['"]?)([^'")]+)\1\)/gi)].forEach((match) => {
+  [...html.matchAll(/(?:background-image|--hero-bg(?:-m)?)\s*:\s*url\((['"]?)([^'")]+)\1\)/gi)].forEach((match) => {
     const imagePath = match[2].trim();
     if (!localAssetExists(imagePath, file)) {
       failures.push(`${file}: background image points to missing asset ${imagePath}`);

@@ -6311,7 +6311,8 @@ summary:focus-visible,
 .thank-you-preview-link[hidden] { display: none !important; }
 
 /* 2.01 / 2.03: footer link to the current page renders as plain text */
-.footer a.is-current { text-decoration: none; cursor: default; opacity: .75; }
+.footer a.is-current { text-decoration: none; opacity: .75; }
+.contact-help__aside a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* 2.06: hidden fixed controls are also visibility:hidden (delayed so the fade still plays) */
 .sticky-bar,
