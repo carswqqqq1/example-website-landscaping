@@ -8007,6 +8007,10 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   .inner-hero__sub { grid-column: 2; grid-row: 1; max-width: none; margin-top: 0; }
   /* Buttons sit on the right under the sub, as on services in PR 50. */
   .inner-hero__actions { grid-column: 2; grid-row: 2; margin-top: 1.25rem; }
+  /* Two buttons (about) would stack in the narrow right column and leave a hole above the heading,
+     so they get their own row under both, as in PR 51. One button stays under the sub. */
+  .inner-hero__content:has(.inner-hero__btn--ghost) .inner-hero__heading { grid-row: 1; }
+  .inner-hero__content:has(.inner-hero__btn--ghost) .inner-hero__actions { grid-column: 1 / -1; grid-row: 2; margin-top: 1.5rem; }
   .inner-hero__media { min-height: 0; aspect-ratio: 21 / 9; }
   .inner-hero__photo { border-radius: 6px; }
 }
