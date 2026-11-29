@@ -8009,9 +8009,23 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
     align-items: start;
   }
   .inner-hero__heading { grid-column: 1; grid-row: 1 / span 2; max-width: none; font-size: clamp(2.4rem, 5.4vw, 3.3rem); }
-  .inner-hero__sub { grid-column: 2; grid-row: 1; max-width: none; margin-top: 0; }
+  /* The subtitle box keeps one height while the web font swaps in, and after a small copy edit.
+     1. A 16em cap keeps the box the same width at every viewport from 701 to 1000px, so its line
+        count doesn't depend on the window. 16em leaves room for a 17px classic scrollbar at 701px.
+     2. Each page reserves lines with --sub-lines on its .inner-hero__sub: one more than the most
+        lines its copy takes in Source Sans 3 or the fallback face, with or without font hinting.
+        1.6em is exactly one line here, in either face, so the box can't grow until the copy needs
+        two more lines than it has today. Measured with one extra word on all 13 pages in PR 59.
+     3. text-wrap: balance evens out the lines without changing how many there are.
+     If you add more than a few words to a subtitle, re-measure and raise its --sub-lines.
+     check-site-quality.js flags a subtitle that has outgrown its value. */
+  .inner-hero__sub {
+    grid-column: 2; grid-row: 1; max-width: 16em; margin-top: 0;
+    min-height: calc(var(--sub-lines, 0) * 1.6em);
+    text-wrap: balance;
+  }
   /* Buttons sit on the right under the sub, as on services in PR 50. */
-  .inner-hero__actions { grid-column: 2; grid-row: 2; margin-top: 1.25rem; }
+  .inner-hero__actions { grid-column: 2; grid-row: 2; margin-top: .75rem; }
   /* Two buttons (about) would stack in the narrow right column and leave a hole above the heading,
      so they get their own row under both, as in PR 51. One button stays under the sub. */
   .inner-hero__content:has(.inner-hero__btn--ghost) .inner-hero__heading { grid-row: 1; }
@@ -8038,7 +8052,12 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
     padding: 92px var(--dp-gutter) 0;
   }
   .inner-hero__heading { font-size: clamp(2.1rem, 9vw, 2.7rem); }
-  .inner-hero__actions { margin-top: 1.4rem; }
+  /* The same reserve as tablets, with its own count, --sub-lines-sm. The 20.6em cap gives one box width
+     (336px) from 376 to 700px, and the font size is fixed here, so 1.6em is still one line in either
+     face. Each page reserves one line more than its copy takes from 375 to 700px. Narrower phones may
+     wrap one line more, which the spare line covers today. Measured with one extra word in PR 59. */
+  .inner-hero__sub { min-height: calc(var(--sub-lines-sm, 0) * 1.6em); text-wrap: balance; }
+  .inner-hero__actions { margin-top: .9rem; }
   /* One button fills the row; two share it, and wrap only if they can't fit. */
   .inner-hero__btn { flex: 1 1 auto; padding-inline: 1rem; }
   .inner-hero__media {
