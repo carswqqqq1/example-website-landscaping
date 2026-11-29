@@ -7580,8 +7580,8 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   gap: clamp(2rem, 4.5vw, 4.5rem);
   padding-top: clamp(104px, 13vh, 132px);
   padding-bottom: clamp(2rem, 5vh, 3.5rem);
-  /* Text lines up with the page container; the photo runs to the right edge. */
-  padding-left: max(var(--dp-gutter), calc((100% - 1240px) / 2 + var(--dp-gutter)));
+  /* Text lines up with the nav and page container; the photo runs to the right edge. */
+  padding-left: max(var(--dp-gutter), calc((100% - 1160px) / 2 + var(--dp-gutter)));
   padding-right: 0;
 }
 .hero.hero--split .hero__inner .hero__content {
@@ -7592,7 +7592,7 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   animation: heroSplitIn .6s var(--ease-out) .05s both;
 }
 .hero.hero--split .hero__heading {
-  max-width: 13ch;
+  max-width: 15ch;
   margin: 0 0 1.25rem;
   font-size: clamp(2.6rem, 4.7vw, 4.6rem);
   font-weight: 500;
