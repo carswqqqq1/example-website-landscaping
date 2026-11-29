@@ -2,7 +2,7 @@
 /* Server-renders the parts of each service detail page that services.js used
    to inject after load: the trust line (proof strip), the Scope and
    Deliverables list, the typical range, fit, quote guide and proof blurb cards,
-   and the photo band after the first block. It runs services.js itself, so the
+   the photo band after the first block, and the Example Projects gallery. It runs services.js itself, so the
    markup is the same template the browser would build, and services.js skips
    anything already in the page. Having it in the HTML stops the layout shift.
    Run after editing services-data.js or services.js: npm run render:service-pages */
@@ -34,7 +34,7 @@ if (typeof markupFor !== 'function') throw new Error('services.js did not hand o
 const pad = (n) => ' '.repeat(n);
 // One top-level element per line, like the hub render.
 const lines = (html, indent) => html
-  .replace(/(<(?:article|div|section) class="(?:service-proof__item|service-range|service-fit|service-quote-guide|service-proof-blurbs|service-band)[ "])/g, '\n$1')
+  .replace(/(<(?:article|div|section|a) class="(?:service-proof__item|service-gallery__item|service-range|service-fit|service-quote-guide|service-proof-blurbs|service-band)[ "])/g, '\n$1')
   .trim()
   .split('\n')
   .map((line) => pad(indent) + line)
@@ -60,6 +60,11 @@ files.forEach((name) => {
   page = page.replace(/(<ul[^>]*id="service-what-you-get"[^>]*>)[\s\S]*?<\/ul>(\s*<!-- service-cards -->[\s\S]*?<!-- \/service-cards -->)?/, (match, open) =>
     open + markup.whatYouGet + '</ul>' +
     (markup.cards ? '\n        <!-- service-cards -->\n' + lines(markup.cards, 8) + '\n        <!-- /service-cards -->' : ''));
+
+  // Example Projects gallery (below the fold, but keeps the HTML true to the data).
+  if (!/<div[^>]*id="service-gallery"/.test(page)) throw new Error(file + ': no #service-gallery');
+  page = page.replace(/(<div[^>]*id="service-gallery")[^>]*>[\s\S]*?<\/div>(<!-- \/service-gallery -->)?/, (match, open) =>
+    open + ' data-prerendered>\n' + lines(markup.gallery, 10) + '\n        </div><!-- /service-gallery -->');
 
   // Photo band after the first service block.
   page = page.replace(/\n\s*<!-- service-band -->[\s\S]*?<!-- \/service-band -->/, '');

@@ -88,12 +88,12 @@
           label: 'Pool & Rock Waterfall'
         },
         {
-          src: 'img/projects/slide7.webp',
-          alt: 'Backyard with a gravel planting island, palms, turf and a pool',
+          src: 'img/projects/slide1.webp',
+          alt: 'Pool and cabana with a fireplace under palms',
           width: 1630,
           height: 860,
-          chip: 'Planning',
-          label: 'Gravel Island & Turf'
+          chip: 'Pool Deck',
+          label: 'Pool & Cabana'
         },
         {
           src: 'img/projects/shade-structure.jpg',
@@ -207,12 +207,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/fireplace.jpg',
-          alt: 'Covered patio with a fireplace, lounge seating and travertine pavers',
-          width: 1600,
-          height: 1066,
-          chip: 'Pavers',
-          label: 'Travertine Fireplace Patio'
+          src: 'img/projects/slide3.webp',
+          alt: 'Fire table on a paver patio beside a lit pool',
+          width: 1630,
+          height: 860,
+          chip: 'Paver Patio',
+          label: 'Pavers & Fire Table'
         },
         {
           src: 'img/projects/slide4.webp',
@@ -334,12 +334,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/shade-structure.jpg',
-          alt: 'Paver patio with a dining set, grill and string lights at dusk',
-          width: 1000,
-          height: 668,
-          chip: 'Kitchen',
-          label: 'Grill & Dining Patio'
+          src: 'img/projects/slide8.webp',
+          alt: 'Covered patio with a dining table beside a lit pool at dusk',
+          width: 1630,
+          height: 860,
+          chip: 'Covered Dining',
+          label: 'Covered Patio Dining'
         },
         {
           src: 'img/projects/fireplace.jpg',
@@ -445,12 +445,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/slide8.webp',
-          alt: 'Covered patio with a dining table beside a lit pool at dusk',
-          width: 1630,
-          height: 860,
-          chip: 'Pool Lighting',
-          label: 'Lit Pool Patio'
+          src: 'img/projects/pergola-lights.jpg',
+          alt: 'Wood pergola with string lights over a patio',
+          width: 1000,
+          height: 668,
+          chip: 'String Lights',
+          label: 'String-Lit Pergola'
         },
         {
           src: 'img/projects/after-30.jpg',
@@ -556,12 +556,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/pergola-lights.jpg',
-          alt: 'Wood pergola with string lights over a patio',
+          src: 'img/projects/shade-structure.jpg',
+          alt: 'Paver patio with a dining set, grill and string lights at dusk',
           width: 1000,
           height: 668,
-          chip: 'Pergola',
-          label: 'String-Lit Pergola'
+          chip: 'Outdoor Living',
+          label: 'Patio Dining & Grill'
         },
         {
           src: 'img/projects/fireplace.jpg',
@@ -666,12 +666,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/firepit.jpg',
-          alt: 'Round stone fire pit on a travertine patio beside a pool',
-          width: 1600,
-          height: 900,
-          chip: 'Fire Pit',
-          label: 'Round Fire Pit'
+          src: 'img/projects/slide1.webp',
+          alt: 'Pool and cabana with a fireplace under palms',
+          width: 1630,
+          height: 860,
+          chip: 'Fireplace',
+          label: 'Cabana Fireplace'
         },
         {
           src: 'img/projects/fireplace.jpg',
@@ -792,12 +792,12 @@
           label: 'Desert Side Yard'
         },
         {
-          src: 'img/projects/slide5.webp',
-          alt: 'Front yard with decomposed granite, boulders, a dry creek bed and desert plants',
+          src: 'img/projects/slide10.webp',
+          alt: 'A backyard pool with a boulder waterfall, two blue umbrellas, turf and desert plants below red rock mountains at sunset',
           width: 1630,
           height: 860,
-          chip: 'Front Yard',
-          label: 'Desert Front Yard'
+          chip: 'Desert Planting',
+          label: 'Boulders & Desert Planting'
         },
         {
           src: 'img/projects/slide7.webp',
@@ -835,7 +835,7 @@
     },
     {
       slug: 'artificial-turf',
-      heroImage: 'img/projects/slide4.webp',
+      heroImage: 'img/projects/turf-patio.jpg',
       path: '/services/artificial-turf',
       navLabel: 'Artificial Turf',
       title: 'Artificial Turf',
@@ -940,12 +940,12 @@
           label: 'Turf & Gravel Island'
         },
         {
-          src: 'img/projects/turf-patio.jpg',
-          alt: 'Backyard lawn and paver patio with a pergola frame',
-          width: 1000,
-          height: 668,
+          src: 'img/projects/slide10.webp',
+          alt: 'A backyard pool with a boulder waterfall, two blue umbrellas, turf and desert plants below red rock mountains at sunset',
+          width: 1630,
+          height: 860,
           chip: 'Turf',
-          label: 'Turf by the Pergola'
+          label: 'Turf by the Pool'
         },
         {
           src: 'img/projects/zen-garden.jpg',
@@ -1042,12 +1042,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/zen-garden.jpg',
-          alt: 'Side yard with stepping stones, desert plants and a small water feature',
-          width: 1600,
-          height: 954,
+          src: 'img/projects/slide4.webp',
+          alt: 'Paver steps, turf with stepping pavers and lounge seating beside a pool',
+          width: 1620,
+          height: 860,
           chip: 'Planting',
-          label: 'Desert Planting Beds'
+          label: 'Planters & Turf Strips'
         },
         {
           src: 'img/projects/slide5.webp',

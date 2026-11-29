@@ -353,6 +353,21 @@
     return markup;
   }
 
+  function buildServiceGalleryMarkup(service) {
+    return service.gallery.map(function (item) {
+      var sourceSet = sourceSetForImage(item.src);
+      return '' +
+        '<a class="service-gallery__item" href="' + serviceGalleryQuoteHref(service, item) + '" aria-label="Request a project like ' + item.label + '">' +
+        '  <picture>' +
+        '    <source type="image/avif" srcset="' + sourceSet.avif + '" />' +
+        '    <img src="' + sourceSet.fallback + '" alt="' + item.alt + '" title="' + item.alt + '" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="' + item.width + '" height="' + item.height + '" />' +
+        '  </picture>' +
+        '  <span class="service-gallery__chip">' + item.chip + '</span>' +
+        '  <span class="service-gallery__label">' + item.label + '</span>' +
+        '</a>';
+    }).join('');
+  }
+
   function buildWhatYouGetMarkup(service) {
     return service.whatYouGet.map(function (item) {
       return '<li>' + item + '</li>';
@@ -436,9 +451,9 @@
     'hardscaping': ['slide2', 'Paver deck, spillway wall and lit planters', 'Scottsdale, AZ'],
     'outdoor-kitchens': ['fireplace', 'Covered patio with fireplace and lounge', 'Scottsdale, AZ'],
     'fire-features': ['slide3', 'Poolside fire pit and lounge seating', 'Scottsdale, AZ'],
-    'desert-landscaping': ['slide5', 'Desert planting, boulders and dry creek bed', 'Cave Creek, AZ'],
+    'desert-landscaping': ['slide6', 'Pool, boulders and desert planting below red rock', ''],
     'artificial-turf': ['slide7', 'Turf lawn framed by desert planting', 'Phoenix, AZ'],
-    'outdoor-lighting': ['slide8', 'Covered patio and pool edge lit at dusk', 'Example project'],
+    'outdoor-lighting': ['slide3', 'Pool deck and fire table lit at dusk', ''],
     'pergola-shade': ['slide4', 'Covered patio, pool deck and lounge seating', 'Scottsdale, AZ'],
     'irrigation': ['slide7', 'Planting beds on drip around a turf lawn', 'Phoenix, AZ']
   };
@@ -450,7 +465,7 @@
     return '' +
       '<section class="service-band" id="service-photo-band" aria-label="Example project photo">' +
       '<img src="' + base + '-1280.avif" srcset="' + base + '-640.avif 640w, ' + base + '-1280.avif 1280w" sizes="100vw" alt="' + photo[1] + '" loading="lazy" decoding="async" width="1280" height="675" />' +
-      '<p class="service-band__caption"><strong>' + photo[1] + '</strong><span>' + photo[2] + ' &middot; Example project</span></p>' +
+      '<p class="service-band__caption"><strong>' + photo[1] + '</strong><span>' + (photo[2] ? photo[2] + ' &middot; ' : '') + 'Example project</span></p>' +
       '</section>';
   }
 
@@ -469,7 +484,8 @@
       proof: buildProofMarkup(),
       whatYouGet: buildWhatYouGetMarkup(service),
       cards: buildServiceCardsMarkup(service),
-      band: buildServicePhotoBandMarkup(service)
+      band: buildServicePhotoBandMarkup(service),
+      gallery: buildServiceGalleryMarkup(service)
     };
   }
 
@@ -548,19 +564,8 @@
       }).join('');
     }
 
-    if (gallery) {
-      gallery.innerHTML = service.gallery.map(function (item) {
-        var sourceSet = sourceSetForImage(item.src);
-        return '' +
-          '<a class="service-gallery__item" href="' + serviceGalleryQuoteHref(service, item) + '" aria-label="Request a project like ' + item.label + '">' +
-          '  <picture>' +
-          '    <source type="image/avif" srcset="' + sourceSet.avif + '" />' +
-          '    <img src="' + sourceSet.fallback + '" alt="' + item.alt + '" title="' + item.alt + '" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="' + item.width + '" height="' + item.height + '" />' +
-          '  </picture>' +
-          '  <span class="service-gallery__chip">' + item.chip + '</span>' +
-          '  <span class="service-gallery__label">' + item.label + '</span>' +
-          '</a>';
-      }).join('');
+    if (gallery && !gallery.hasAttribute('data-prerendered')) {
+      gallery.innerHTML = buildServiceGalleryMarkup(service);
     }
 
     if (gallerySection) {
