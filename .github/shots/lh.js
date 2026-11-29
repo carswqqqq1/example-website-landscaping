@@ -36,7 +36,7 @@ const server = http.createServer((req, res) => {
   const report = {};
   for (const p of only) {
     const res = [];
-    for (let i = 0; i < runs; i++) {
+    for (let i = 0, tries = 0; i < runs; i++) {
       const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless=new', '--no-sandbox', '--disable-gpu'] });
       try {
         const r = await lighthouse(base + p, { port: chrome.port, output: 'json', logLevel: 'error' });
@@ -63,7 +63,8 @@ const server = http.createServer((req, res) => {
           diag.rb = rb && rb.details ? JSON.stringify(rb.details.items || []).slice(0, 1200) : '';
           diag.vp = lhr.configSettings && lhr.configSettings.screenEmulation;
         }
-        res.push({ cats, fails, m, warn: lhr.runWarnings, diag });
+        if (lhr.runtimeError && tries < 2) { tries++; i--; await chrome.kill(); continue; }
+        res.push({ cats, fails, m, warn: lhr.runWarnings, diag, tries });
       } catch (e) { res.push({ error: String(e).slice(0, 300) }); }
       await chrome.kill();
     }
