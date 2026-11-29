@@ -1,0 +1,2552 @@
+{
+ "/portfolio": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.5338,
+    "largest-contentful-paint": 2106.5337999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1266.3339646932664,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2669,\"percent\":\"22%\"},{\"phase\":\"Load Delay\",\"timing\":61.08811808390652,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":429.4056212358024,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1162.7731606802909,\"percent\":\"55%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      39
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      27,
+      49
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      44
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      36,
+      49
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      54,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      55,
+      66
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      55,
+      64
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      120
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      121
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      122
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      123
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      125
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      130,
+      133
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      131,
+      136
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      131,
+      136
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      132,
+      136
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      132,
+      137
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      132,
+      138
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      135,
+      138
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      137,
+      139
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      137,
+      139
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      154
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      149,
+      155
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      149,
+      155
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      156
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 112,
+     "lcp": 112,
+     "dcl": 0,
+     "load": 132
+    },
+    "cpu": 588.8440000000007,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      56
+     ],
+     [
+      "/portfolio",
+      662,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      253
+     ],
+     [
+      "styleLayout",
+      198
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "paintCompositeRender",
+      32
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 112,
+     "si": 202,
+     "lastVisual": 2475
+    },
+    "tti": 2106.5337999999997,
+    "boot": [
+     [
+      "/portfolio",
+      274,
+      14
+     ],
+     [
+      "Unattributable",
+      183,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      95,
+      34
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.4757,
+    "largest-contentful-paint": 2107.4757,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1259.9243609886885,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.73785,\"percent\":\"22%\"},{\"phase\":\"Load Delay\",\"timing\":52.82453689940968,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":470.714578305339,\"percent\":\"22%\"},{\"phase\":\"Render Delay\",\"timing\":1130.1987347952513,\"percent\":\"54%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      42
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      27,
+      53
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      46
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      28,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      37,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      57,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      57,
+      69
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      58,
+      66
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      88,
+      118
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      119
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      120
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      120
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      121
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      130
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      126,
+      138
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      126,
+      139
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      129,
+      139
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      129,
+      139
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      129,
+      140
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      130,
+      141
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      140,
+      142
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      140,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      153,
+      157
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      153,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      154,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      154,
+      157
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      158
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 117,
+     "lcp": 117,
+     "dcl": 0,
+     "load": 127
+    },
+    "cpu": 593.7600000000012,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      68
+     ],
+     [
+      "/portfolio",
+      676,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      251
+     ],
+     [
+      "styleLayout",
+      190
+     ],
+     [
+      "scriptEvaluation",
+      69
+     ],
+     [
+      "paintCompositeRender",
+      33
+     ],
+     [
+      "parseHTML",
+      28
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 117,
+     "si": 209,
+     "lastVisual": 2462
+    },
+    "tti": 2107.4757,
+    "boot": [
+     [
+      "/portfolio",
+      290,
+      24
+     ],
+     [
+      "Unattributable",
+      181,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      82,
+      34
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.2696,
+    "largest-contentful-paint": 2181.4044000000004,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.2696,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.1348,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":83.62715253123798,\"percent\":\"4%\"},{\"phase\":\"Render Delay\",\"timing\":1645.6424474687624,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      24
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      24
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      19,
+      29
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      22
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      28
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      20,
+      28
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      23,
+      30
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      36,
+      42
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      36,
+      45
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      37,
+      45
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      108
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      109
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      110
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      111
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      78,
+      113
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      116,
+      117
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      119,
+      125
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      119,
+      126
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      120,
+      126
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      120,
+      126
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      120,
+      128
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      120,
+      128
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      126,
+      129
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      126,
+      129
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      138,
+      143
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      138,
+      144
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      138,
+      144
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      139,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      145
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 121,
+     "lcp": 121,
+     "dcl": 0,
+     "load": 118
+    },
+    "cpu": 658.9680000000005,
+    "lt": [
+     [
+      "/portfolio",
+      650,
+      71
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      260
+     ],
+     [
+      "styleLayout",
+      226
+     ],
+     [
+      "scriptEvaluation",
+      83
+     ],
+     [
+      "paintCompositeRender",
+      34
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 121,
+     "si": 200,
+     "lastVisual": 2467
+    },
+    "tti": 2188.9044000000004,
+    "boot": [
+     [
+      "/portfolio",
+      345,
+      28
+     ],
+     [
+      "Unattributable",
+      180,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      100,
+      45
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 91,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.89,
+     "w": 10,
+     "dv": "1.8 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.69,
+     "w": 25,
+     "dv": "3.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1810.40925,
+    "largest-contentful-paint": 3304.3487500000006,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1810.40925,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.46975,\"percent\":\"14%\"},{\"phase\":\"Load Delay\",\"timing\":14.32941305575389,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":536.704572461843,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":2299.8450144824037,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      27
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      21,
+      47
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      41
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      49,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      49,
+      59
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      51,
+      59
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      101,
+      127
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      101,
+      129
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      101,
+      130
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      101,
+      131
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      101,
+      136
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      105,
+      107
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      108,
+      117
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      109,
+      117
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      109,
+      119
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      110,
+      121
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      110,
+      121
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      110,
+      121
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      117,
+      123
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      121,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      125,
+      129
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      125,
+      129
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      125,
+      130
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      126,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      126,
+      130
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 156,
+     "lcp": 156,
+     "dcl": 0,
+     "load": 109
+    },
+    "cpu": 563.2280000000009,
+    "lt": [
+     [
+      "/script.min.js?v=20261129pageperf",
+      3767,
+      62
+     ],
+     [
+      "Unattributable",
+      610,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      272
+     ],
+     [
+      "styleLayout",
+      158
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 156,
+     "si": 231,
+     "lastVisual": 2468
+    },
+    "tti": 3356.848750000001,
+    "boot": [
+     [
+      "/portfolio",
+      190,
+      17
+     ],
+     [
+      "Unattributable",
+      186,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      154,
+      36
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.337,
+    "largest-contentful-paint": 2183.0055,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1244.6272799871324,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.6685,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":290.819121933141,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1439.5178780668593,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      30
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      26,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      29
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      44
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      28,
+      41
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      48
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      52,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      55,
+      64
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      55,
+      63
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      115
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      116
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      117
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      118
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      118
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      121,
+      125
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      122,
+      133
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      122,
+      133
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      123,
+      133
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      123,
+      133
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      123,
+      134
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      132,
+      136
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      133,
+      136
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      134,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      151
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      148,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      149,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      152
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 131,
+     "lcp": 131,
+     "dcl": 0,
+     "load": 124
+    },
+    "cpu": 625.0720000000007,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      74
+     ],
+     [
+      "/portfolio",
+      679,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      280
+     ],
+     [
+      "styleLayout",
+      207
+     ],
+     [
+      "scriptEvaluation",
+      63
+     ],
+     [
+      "paintCompositeRender",
+      33
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 131,
+     "si": 224,
+     "lastVisual": 2456
+    },
+    "tti": 2190.5055,
+    "boot": [
+     [
+      "/portfolio",
+      296,
+      12
+     ],
+     [
+      "Unattributable",
+      202,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      92,
+      40
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.0643,
+    "largest-contentful-paint": 2127.09645,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1270.98847483886,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.53215,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":308.23239171713965,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1366.3319082828602,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      31
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      23,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      39
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      37
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      40
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      44,
+      48
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      45,
+      55
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      46,
+      53
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      108
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      109
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      81,
+      111
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      82,
+      112
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      82,
+      112
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      116,
+      119
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      117,
+      124
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      118,
+      129
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      119,
+      130
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      119,
+      131
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      122,
+      131
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      122,
+      132
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      128,
+      132
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      130,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      139
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      133,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      134,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      143
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 118
+    },
+    "cpu": 521.3960000000004,
+    "lt": [
+     [
+      "/portfolio",
+      606,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      210
+     ],
+     [
+      "styleLayout",
+      175
+     ],
+     [
+      "scriptEvaluation",
+      64
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 206,
+     "lastVisual": 2457
+    },
+    "tti": 2129.2996650000005,
+    "boot": [
+     [
+      "/portfolio",
+      252,
+      12
+     ],
+     [
+      "Unattributable",
+      154,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      91,
+      41
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-106-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.1102,
+    "largest-contentful-paint": 2179.1102,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1285.1279039749138,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,7,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":343,\"bottom\":618,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide1-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Pool and cabana with a fireplace under palms\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Pool and cabana with a fireplace under palms\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.0551,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":190.39321886215276,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1536.6618811378473,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/portfolio",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      34
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      20,
+      34
+     ],
+     [
+      "/fonts-home.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      32
+     ],
+     [
+      "/portfolio.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      31
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      28,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      10,
+      43,
+      46
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      40,
+      44,
+      56
+     ],
+     [
+      "/portfolio.min.js?v=20261129pageperf",
+      "Script",
+      "Low",
+      3,
+      47,
+      55
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1630 860'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      83,
+      108
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1066'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      83,
+      109
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 954'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      83,
+      110
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 668'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      83,
+      111
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      84,
+      111
+     ],
+     [
+      "/fonts-late.min.css?v=20261129pageperf",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      120,
+      123
+     ],
+     [
+      "/img/projects/slide6-768.avif",
+      "Image",
+      "Low",
+      35,
+      120,
+      131
+     ],
+     [
+      "/img/projects/fireplace-768.avif",
+      "Image",
+      "Low",
+      29,
+      120,
+      131
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "Low",
+      54,
+      121,
+      131
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "Low",
+      58,
+      121,
+      131
+     ],
+     [
+      "/img/projects/shade-structure-768.avif",
+      "Image",
+      "Low",
+      56,
+      122,
+      132
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "Low",
+      19,
+      127,
+      132
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "Low",
+      23,
+      131,
+      135
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "Low",
+      44,
+      131,
+      135
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      137,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      137,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      137,
+      141
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      138,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      138,
+      141
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129pageperf\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/portfolio.min.css?v=20261129pageperf\",\"totalBytes\":3652,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129pageperf\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 117,
+     "lcp": 117,
+     "dcl": 0,
+     "load": 122
+    },
+    "cpu": 574.5840000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      216
+     ],
+     [
+      "styleLayout",
+      188
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      38
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ]
+    ],
+    "obs2": {
+     "fp": 117,
+     "si": 209,
+     "lastVisual": 2444
+    },
+    "tti": 2186.6102,
+    "boot": [
+     [
+      "/portfolio",
+      267,
+      13
+     ],
+     [
+      "Unattributable",
+      160,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129pageperf",
+      100,
+      42
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
