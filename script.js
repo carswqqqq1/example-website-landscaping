@@ -1337,12 +1337,51 @@
     };
   }
 
+  // Same as signature() in scripts/render-review-cards.js, which pre-renders the reviews page.
+  function reviewListSignature(list) {
+    var raw = (isDemoMode() ? 'd1' : 'd0') + '|' + list.map(function (r) {
+      return [r.author, r.text, r.location, r.projectType, r.reviewDate, r.sourceUrl, r.rating, r.ratingOnly ? 1 : 0].join('\u001f');
+    }).join('\u001e');
+    var hash = 5381;
+    for (var i = 0; i < raw.length; i += 1) hash = ((hash * 33) ^ raw.charCodeAt(i)) >>> 0;
+    return list.length + '-' + hash.toString(36);
+  }
+
+  // The pre-rendered page holds every card, those past the first batch hidden. Show next reveals them.
+  function wirePrerenderedReviews(grid) {
+    if (grid.getAttribute('data-review-wired')) return;
+    grid.setAttribute('data-review-wired', '1');
+    var pagination = grid.parentNode && grid.parentNode.querySelector('[data-reviews-pagination]');
+    var button = pagination && pagination.querySelector('.reviews-page__more');
+    var status = pagination && pagination.querySelector('.reviews-page__status');
+    if (!button) return;
+    button.addEventListener('click', function () {
+      var cards = grid.querySelectorAll('.review-card');
+      var waiting = grid.querySelectorAll('.review-card[hidden]');
+      for (var i = 0; i < waiting.length && i < 6; i += 1) waiting[i].hidden = false;
+      var remaining = grid.querySelectorAll('.review-card[hidden]').length;
+      if (status) status.textContent = 'Showing ' + (cards.length - remaining) + ' of ' + cards.length + ' reviews.';
+      button.disabled = remaining === 0;
+      button.textContent = remaining ? 'Show next ' + Math.min(6, remaining) + ' reviews' : 'All reviews shown';
+    });
+  }
+
   function renderReviewCards(reviews) {
     var grid = document.getElementById('reviews-grid');
     var reviewList = Array.isArray(reviews) ? reviews.filter(function (review) {
       return review && (String(review.text || review.originalText || '').trim() || review.ratingOnly);
     }) : [];
     if (!grid) return;
+
+    // Keep the cards reviews.html shipped while the feed is loading, or when it brings the same reviews.
+    var prerendered = grid.getAttribute('data-review-signature');
+    if (prerendered) {
+      if (!reviewList.length || reviewListSignature(reviewList) === prerendered) {
+        wirePrerenderedReviews(grid);
+        return;
+      }
+      grid.removeAttribute('data-review-signature');
+    }
 
     var existingPagination = grid.parentNode && grid.parentNode.querySelector('[data-reviews-pagination]');
     if (existingPagination) existingPagination.remove();
