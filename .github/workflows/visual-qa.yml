@@ -1,9 +1,6 @@
 name: Visual QA 390 and 1440 (temporary)
 on:
-  push:
-    branches: [claude/project-thread-r551in-home-perf-scratch]
-    paths-ignore:
-      - 'docs/screenshots/**'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:

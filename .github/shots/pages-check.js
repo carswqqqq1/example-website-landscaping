@@ -8,7 +8,7 @@ const OUT = path.resolve(process.argv[2]); fs.mkdirSync(OUT, { recursive: true }
 const PAGE = process.argv[3];
 const builds = process.argv.slice(4).map((s) => { const [n, d] = s.split('='); return { name: n, dir: path.resolve(d) }; });
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.woff2': 'font/woff2' };
-const PRELOADED = /alegreya-latin-500\.woff2|source-sans-3-latin-400\.woff2/;
+const PRELOADED = /alegreya-latin-500\.woff2|source-sans-3-latin-400\.woff2|source-sans-3-latin-600\.woff2/;
 function serve(root, lateDelay) {
   const server = http.createServer((req, res) => {
     const p = decodeURIComponent(req.url.split('?')[0]);

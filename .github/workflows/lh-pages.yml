@@ -1,6 +1,9 @@
 name: Changed pages mobile Lighthouse (temporary)
 on:
-  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-r551in-home-perf-scratch]
+    paths-ignore:
+      - 'docs/screenshots/**'
 permissions:
   contents: write
 concurrency:
@@ -42,9 +45,9 @@ jobs:
             rm -f docs/screenshots/lighthouse-pages/${TAG}-check/$SLUG/*.jpg
           done
         env:
-          TAG: fix39
+          TAG: semi39
           ALL: '/about /ahwatukee-landscape-design /arcadia-landscaping /cave-creek-landscaping /faq /financing /fountain-hills-landscaping /gilbert-landscaping /glendale-hardscaping / /mesa-artificial-turf /mesa-landscaping /outdoor-kitchen-planning-arizona /paradise-valley-landscaping /paradise-valley-outdoor-lighting /pavers-vs-concrete-arizona /peoria-artificial-turf /phoenix-outdoor-kitchens /portfolio /process /resources /reviews /scottsdale-hardscaping /scottsdale-landscaping /services /tempe-landscaping /tempe-pergola-shade /warranty /xeriscape-vs-turf-arizona /yard-maintenance /services/artificial-turf /services/desert-landscaping /services/fire-features /services/hardscaping /services/irrigation /services/landscape-design /services/outdoor-kitchens /services/outdoor-lighting /services/pergola-shade'
-          LH_REFS: 'master=origin/master head=origin/claude/project-thread-r551in-sweep97'
+          LH_REFS: 'master=origin/master head=origin/claude/project-thread-r551in-preload600'
           LH_RUNS: '7'
           LH_WARMUP: '1'
           LH_DIAG: '1'
@@ -52,5 +55,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/screenshots/lighthouse-pages
-          git commit -m "Lighthouse fix30 shard ${{ matrix.shard }}" || exit 0
+          git commit -m "Lighthouse semi39 shard ${{ matrix.shard }}" || exit 0
           for i in $(seq 1 15); do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5 + RANDOM % 10)); done; exit 1
