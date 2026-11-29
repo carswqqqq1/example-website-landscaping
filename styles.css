@@ -6059,7 +6059,8 @@ body.has-nav-overlay-open .cookie-banner {
   text-decoration-thickness: 1px;
   text-underline-offset: .22em;
 }
-.nav__overlay .nav__overlay-contact a::before { content: "Call "; }
+/* A no-break space: the link is inline-flex on phones, which trims a plain trailing space. */
+.nav__overlay .nav__overlay-contact a::before { content: "Call\00a0"; }
 .nav__overlay .nav__overlay-close {
   top: calc(.75rem + env(safe-area-inset-top));
   right: .75rem;
@@ -8091,3 +8092,18 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
 /* Two lines reserved: these card notes take two lines in Source Sans 3 at every width, but one in
    the fallback at some widths, so the card grew when the font arrived. 3.36em is two lines at 1.68. */
 .page-card__body p.reserve-2-lines { min-height: 3.36em; }
+
+/* 390px mobile pass. iOS Safari zooms the page when a text field under 16px gets focus, so the
+   quote, calculator and checklist fields use 16px on phones. The range slider and checkboxes
+   don't zoom and keep their sizes. */
+@media (max-width: 768px) {
+  .form-field input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  .form-field select,
+  .form-field textarea,
+  .resource-gate__form input { font-size: 1rem; }
+  /* The footer credit link wraps under the label on phones, so the dot between them would end a line. */
+  .footer__sample-sep { display: none; }
+  .footer__bottom .footer__sample-label a { display: flex; width: fit-content; }
+}
+/* The calculator slider drew the browser's default blue. */
+.form-field input[type="range"] { accent-color: var(--green); }
