@@ -916,14 +916,6 @@
       ],
       gallery: [
         {
-          src: 'img/projects/slide4.webp',
-          alt: 'Paver steps, turf with stepping pavers and lounge seating beside a pool',
-          width: 1620,
-          height: 860,
-          chip: 'Turf',
-          label: 'Turf & Stepping Pavers'
-        },
-        {
           src: 'img/projects/slide6.webp',
           alt: 'Pool with a rock waterfall, turf and desert planting below Camelback Mountain',
           width: 1630,
@@ -962,6 +954,14 @@
           height: 670,
           chip: 'Turf',
           label: 'Turf Along the Patio'
+        },
+        {
+          src: 'img/projects/slide1.webp',
+          alt: 'Pool and cabana with a fireplace under palms',
+          width: 1630,
+          height: 860,
+          chip: 'Pool Deck',
+          label: 'Pool & Cabana'
         }
       ]
     },
