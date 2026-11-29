@@ -869,13 +869,20 @@
 }
 
 /* Fixed widths, in em, for a few text blocks that took a different number of lines in the fallback
-   font than in the web font, so the page moved when the font arrived. --fit-sm applies on phones and
-   --fit-md on tablets. Each value sits in the middle of the range where the fallback faces (master's
-   and the adjusted ones) and the web font give the same line count, measured in CI. Re-measure if
-   the copy changes. */
+   font than in the web font, so the page moved when the font arrived. --fit-sm applies on phones,
+   --fit-md on tablets and --fit-lg on wider screens. Each value sits inside the range where the
+   fallback faces and the web font give the same line count, measured in CI with and without font
+   hinting. Re-measure if the copy changes. */
 @media (max-width: 700px) {
   .simple-page .fit-sm { max-width: var(--fit-sm); }
 }
 @media (min-width: 701px) and (max-width: 1000px) {
   .simple-page .fit-md { max-width: var(--fit-md); }
+  /* Fixed column widths for a table whose rows changed height when the font arrived. */
+  .simple-page .comparison-table--fit-md { table-layout: fixed; }
+  .simple-page .comparison-table--fit-md thead th:nth-child(1) { width: 18%; }
+  .simple-page .comparison-table--fit-md thead th:nth-child(2) { width: 38%; }
+}
+@media (min-width: 1001px) {
+  .simple-page .fit-lg { max-width: var(--fit-lg); }
 }
