@@ -1,5 +1,217 @@
 {
- "note": "Layout shift (CLS, median of 3 runs), [PR 58 head, this branch]. fonts-delayed-1500ms = web fonts held 1.5s; slow4g-cpu4x = slow 4G plus 4x CPU. hinting_full = CI Linux Chromium default (glyph widths snapped to whole pixels). hinting_none = --font-render-hinting=none (fractional glyph widths, closer to Mac, Windows and Android).",
+ "note": "Layout shift (CLS, median of 3 runs), [master, this branch]. fonts-delayed-1500ms = web fonts held 1.5s; slow4g-cpu4x = slow 4G plus 4x CPU. hinting_none = --font-render-hinting=none (fractional glyph widths, close to Mac, Windows and Android), fonts-delayed only. hinting_full = CI Linux Chromium default (glyph widths snapped to whole pixels).",
+ "hinting_none": {
+  "about": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0.0174,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "contact": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0.0002
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0.0002
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0.0001
+   ]
+  },
+  "free-consultation": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0.0001
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "home": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "portfolio": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0.0001,
+    0.0001
+   ]
+  },
+  "services-artificial-turf": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-desert-landscaping": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-fire-features": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-hardscaping": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0.012,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-irrigation": {
+   "fonts-delayed-1500ms 390": [
+    0.0189,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0.0017,
+    0
+   ]
+  },
+  "services-landscape-design": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-outdoor-kitchens": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-outdoor-lighting": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services-pergola-shade": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  },
+  "services": {
+   "fonts-delayed-1500ms 390": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 768": [
+    0,
+    0
+   ],
+   "fonts-delayed-1500ms 1440": [
+    0,
+    0
+   ]
+  }
+ },
  "hinting_full": {
   "about": {
    "slow4g-cpu4x 390": [
@@ -332,7 +544,7 @@
    ],
    "fonts-delayed-1500ms 768": [
     0,
-    0.012
+    0
    ],
    "fonts-delayed-1500ms 1440": [
     0.0001,
@@ -384,7 +596,7 @@
    ],
    "fonts-delayed-1500ms 768": [
     0,
-    0.0178
+    0
    ],
    "fonts-delayed-1500ms 1440": [
     0.0001,
@@ -392,216 +604,540 @@
    ]
   }
  },
- "hinting_none": {
-  "about": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0.0174,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "contact": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0.0002
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0.0002
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0.0001
-   ]
-  },
-  "free-consultation": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0.0001
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "home": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "portfolio": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0.0001,
-    0.0001
-   ]
-  },
-  "services-artificial-turf": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-desert-landscaping": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-fire-features": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-hardscaping": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0.012,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-irrigation": {
-   "fonts-delayed-1500ms 390": [
-    0.0189,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0.0017,
-    0
-   ]
-  },
-  "services-landscape-design": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-outdoor-kitchens": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-outdoor-lighting": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services-pergola-shade": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
-  },
-  "services": {
-   "fonts-delayed-1500ms 390": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 768": [
-    0,
-    0
-   ],
-   "fonts-delayed-1500ms 1440": [
-    0,
-    0
-   ]
+ "subtitle_cap_sweep_768": {
+  "note": "Inner hero subtitles whose line count differs between Source Sans 3 and its fallback, per max-width cap in em, 13 pages.",
+  "caps": {
+   "15": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": [
+     "/portfolio",
+     "/services/irrigation"
+    ]
+   },
+   "16": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "15.02": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": [
+     "/services/irrigation"
+    ]
+   },
+   "15.04": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": [
+     "/services/irrigation"
+    ]
+   },
+   "15.06": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": [
+     "/services/irrigation"
+    ]
+   },
+   "15.08": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": [
+     "/services/irrigation"
+    ]
+   },
+   "15.1": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": []
+   },
+   "15.12": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping"
+    ],
+    "none": []
+   },
+   "15.14": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping",
+     "/services/irrigation"
+    ],
+    "none": []
+   },
+   "15.16": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping",
+     "/services/irrigation"
+    ],
+    "none": []
+   },
+   "15.18": {
+    "full": [
+     "/portfolio",
+     "/services/hardscaping",
+     "/services/irrigation"
+    ],
+    "none": []
+   },
+   "15.2": {
+    "full": [
+     "/portfolio",
+     "/services/irrigation"
+    ],
+    "none": []
+   },
+   "15.22": {
+    "full": [
+     "/portfolio",
+     "/services/irrigation"
+    ],
+    "none": []
+   },
+   "15.24": {
+    "full": [
+     "/portfolio",
+     "/services/irrigation"
+    ],
+    "none": [
+     "/services/desert-landscaping"
+    ]
+   },
+   "15.26": {
+    "full": [],
+    "none": [
+     "/services/desert-landscaping"
+    ]
+   },
+   "15.28": {
+    "full": [],
+    "none": [
+     "/services/desert-landscaping"
+    ]
+   },
+   "15.3": {
+    "full": [],
+    "none": [
+     "/services/desert-landscaping"
+    ]
+   },
+   "15.32": {
+    "full": [],
+    "none": []
+   },
+   "15.34": {
+    "full": [],
+    "none": []
+   },
+   "15.36": {
+    "full": [],
+    "none": []
+   },
+   "15.38": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.4": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.42": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.44": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.46": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.48": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.5": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.52": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.54": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.56": {
+    "full": [
+     "/services/desert-landscaping"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.58": {
+    "full": [
+     "/services/desert-landscaping",
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.6": {
+    "full": [
+     "/services/desert-landscaping",
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.62": {
+    "full": [
+     "/services/desert-landscaping",
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.64": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.66": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.68": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.7": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.72": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.74": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.76": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.78": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.8": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ]
+   },
+   "15.82": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/landscape-design"
+    ]
+   },
+   "15.84": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "15.86": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "15.88": {
+    "full": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ],
+    "none": []
+   },
+   "15.9": {
+    "full": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ],
+    "none": []
+   },
+   "15.92": {
+    "full": [
+     "/services/landscape-design",
+     "/services/outdoor-kitchens"
+    ],
+    "none": []
+   },
+   "15.94": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "15.96": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "15.98": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "16.02": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "16.04": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "16.06": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "16.08": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": []
+   },
+   "16.1": {
+    "full": [
+     "/services/landscape-design"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.12": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.14": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.16": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.18": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.2": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.22": {
+    "full": [],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.24": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.26": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.28": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.3": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.32": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.34": {
+    "full": [
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.36": {
+    "full": [
+     "/services/artificial-turf",
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.38": {
+    "full": [
+     "/services/artificial-turf",
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   },
+   "16.4": {
+    "full": [
+     "/services/artificial-turf",
+     "/services/pergola-shade"
+    ],
+    "none": [
+     "/services/pergola-shade"
+    ]
+   }
   }
  }
 }
