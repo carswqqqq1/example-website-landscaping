@@ -19,10 +19,9 @@ function serve(root) {
     const s = await serve(root); const base = 'http://127.0.0.1:' + s.address().port;
     for (const w of [390, 768, 1440]) {
       const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, reducedMotion: 'reduce' });
-      await ctx.addInitScript(() => { try { localStorage.setItem('mw_cookie_consent', 'declined'); } catch (e) {} });
       const page = await ctx.newPage();
       await page.goto(base + '/services/artificial-turf', { waitUntil: 'networkidle' });
-      await page.addStyleTag({ content: '.nav, #nav, .cookie-banner, [class*="cookie"] { display: none !important; } .reveal { opacity: 1 !important; transform: none !important; }' });
+      await page.evaluate(() => { const b = document.querySelector('.cookie-banner, #cookie-banner, [data-cookie-banner]'); if (b) b.remove(); });
       const g = await page.$('.service-gallery');
       await g.scrollIntoViewIfNeeded(); await page.waitForTimeout(1500);
       await g.screenshot({ path: path.join(outDir, `turf-gallery-${label}-${w}.jpg`), type: 'jpeg', quality: 62, scale: 'css' });
