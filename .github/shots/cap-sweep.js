@@ -19,13 +19,16 @@ function serve() {
 }
 const probe = ([sel, caps]) => {
   const el = [...document.querySelectorAll(sel)].find((e) => /Read homeowner feedback/.test(e.textContent) && e.getClientRects().length);
+  el.id = el.id || 'cap-probe';
   const lh = parseFloat(getComputedStyle(el).lineHeight);
   const lines = () => { const r = document.createRange(); r.selectNodeContents(el); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size; };
-  const o = { avail: el.parentElement.clientWidth, lh, current: lines(), h: el.getBoundingClientRect().height, w: el.getBoundingClientRect().width, caps: {}, dbg: {} };
-  for (const c of caps) { el.style.maxWidth = c + 'px'; void el.offsetHeight; o.caps[c] = lines(); o.dbg[c] = [Math.round(el.getBoundingClientRect().width), Math.round(el.getBoundingClientRect().height * 10) / 10, getComputedStyle(el).maxWidth]; }
-  el.style.maxWidth = ''; el.style.whiteSpace = 'nowrap'; el.style.width = 'max-content';
+  const o = { avail: el.parentElement.clientWidth, lh, current: lines(), w: el.getBoundingClientRect().width, caps: {}, dbg: {} };
+  const st = document.createElement('style'); document.head.appendChild(st);
+  for (const c of caps) { st.textContent = '#' + el.id + '{max-width:' + c + 'px !important}'; void el.offsetHeight; o.caps[c] = lines(); o.dbg[c] = Math.round(el.getBoundingClientRect().width); }
+  el.style.maxWidth = '600px'; o.inlineTest = [el.getAttribute('style'), getComputedStyle(el).maxWidth];
+  st.textContent = '#' + el.id + '{max-width:none !important; width:max-content !important; white-space:nowrap !important}';
   o.natural = Math.round(el.getBoundingClientRect().width * 10) / 10;
-  el.style.whiteSpace = ''; el.style.width = '';
+  st.remove();
   return o;
 };
 (async () => {
