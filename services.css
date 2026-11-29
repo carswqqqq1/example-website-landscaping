@@ -1067,11 +1067,7 @@ body[data-service-slug="irrigation"] .service-hero__bg {
 }
 
 /* ----- 5.05 Services hub: a short grouped directory ----- */
-.hub-intro { background: var(--paper); padding: 7.5rem 0 1.75rem; }
-.hub-intro h1 { font-family: var(--font-head); font-size: clamp(2.1rem, 4.5vw, 3.2rem); font-weight: 600; line-height: 1.08; color: var(--ink); max-width: 20ch; }
-.hub-intro__sub { margin-top: .75rem; max-width: 60ch; color: var(--ink-light); font-size: 1rem; line-height: 1.6; }
-.hub-intro__jump { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; color: var(--green); font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
-.hub-list { background: var(--paper); padding-bottom: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 88px; }
+.hub-list { background: var(--paper); padding-top: clamp(.75rem, 2vw, 1.5rem); padding-bottom: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 88px; }
 .hub-group { padding-top: 1.75rem; }
 .hub-group + .hub-group { margin-top: 1.25rem; border-top: 1px solid var(--paper-alt); }
 .hub-group__title { font-family: var(--font-head); font-size: 1.7rem; font-weight: 600; color: var(--ink); }
@@ -1084,7 +1080,6 @@ body[data-service-slug="irrigation"] .service-hero__bg {
 .hub-card:hover .hub-card__name, .hub-card:focus-visible .hub-card__name { color: var(--green); text-decoration: underline; text-underline-offset: .2em; }
 .hub-card:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; border-radius: var(--r-md); }
 @media (max-width: 560px) {
-  .hub-intro { padding-top: 6rem; padding-bottom: 1rem; }
   .hub-group__cards { grid-template-columns: 1fr; gap: 1rem; }
   .hub-card { display: grid; grid-template-columns: 38% 1fr; column-gap: .9rem; align-items: start; }
   .hub-card img { grid-row: span 2; margin-bottom: 0; }

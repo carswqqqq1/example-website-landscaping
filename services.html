@@ -27,9 +27,9 @@
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/services" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129fontcls" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129fontcls" />
-  <link rel="stylesheet" href="/services.min.css?v=20261129fontcls" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129innersvc" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129innersvc" />
+  <link rel="stylesheet" href="/services.min.css?v=20261129innersvc" />
 
   <script type="application/ld+json">
     {
@@ -125,11 +125,22 @@
   <nav class="breadcrumbs" aria-label="Breadcrumb"><div class="container"><ol class="breadcrumbs__list"><li><a href="/">Home</a></li><li class="breadcrumbs__sep" aria-hidden="true">›</li><li><span class="breadcrumbs__current">Services</span></li></ol></div></nav>
 
   <main id="main-content">
-    <section class="hub-intro" data-hub-static>
-      <div class="container">
-        <h1>What are you planning for your yard?</h1>
-        <p class="hub-intro__sub">Ten services in three groups. Pick the one closest to your project to see what it covers, what changes the scope and example work.</p>
-        <a class="hub-intro__jump" href="#service-list">See every service</a>
+    <section class="inner-hero" data-hub-static aria-labelledby="services-heading">
+      <div class="inner-hero__inner">
+        <div class="inner-hero__content">
+          <h1 class="inner-hero__heading" id="services-heading">What are you planning for your yard?</h1>
+          <p class="inner-hero__sub">Ten services in three groups. Pick the one closest to your project to see what it covers, what changes the scope and example work.</p>
+          <div class="inner-hero__actions">
+            <a class="inner-hero__btn" href="#service-list">See every service</a>
+          </div>
+        </div>
+        <figure class="inner-hero__media">
+          <picture>
+            <source type="image/avif" srcset="/img/projects/slide10-640.avif 640w, /img/projects/slide10-1280.avif 1280w" sizes="(max-width: 1000px) 100vw, 55vw" />
+            <img class="inner-hero__photo" src="/img/projects/slide10.webp" width="1630" height="860" alt="A pool with a rock waterfall and blue umbrellas, with desert plants and a red rock mountain behind it at sunset" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -295,9 +306,9 @@
     <a href="/free-consultation?source=services_hub&autostart=1" class="btn btn--outline-dark">Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129fontcls" defer></script>
-  <script src="/services-data.min.js?v=20261129fontcls" defer></script>
-  <script src="/services.min.js?v=20261129fontcls" defer></script>
-  <script src="/script.min.js?v=20261129fontcls" defer></script>
+  <script src="/site-config.js?v=20261129innersvc" defer></script>
+  <script src="/services-data.min.js?v=20261129innersvc" defer></script>
+  <script src="/services.min.js?v=20261129innersvc" defer></script>
+  <script src="/script.min.js?v=20261129innersvc" defer></script>
 </body>
 </html>
