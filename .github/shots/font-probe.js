@@ -30,6 +30,21 @@ function serve(root) {
   return new Promise((r) => server.listen(0, () => r(server)));
 }
 
+const BREAKS = () => {
+  const out = {};
+  document.querySelectorAll('h1, .inner-hero__sub, .hero__sub').forEach((el, n) => {
+    const words = []; const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let node; while ((node = walker.nextNode())) {
+      const re = /\S+/g; let m;
+      while ((m = re.exec(node.data))) { const r = document.createRange(); r.setStart(node, m.index); r.setEnd(node, m.index + m[0].length); const b = r.getBoundingClientRect(); words.push({ w: m[0], top: Math.round(b.top), width: b.width }); }
+    }
+    const lines = []; let cur = null;
+    for (const w of words) { if (!cur || Math.abs(w.top - cur.top) > 4) { cur = { top: w.top, text: [], width: 0 }; lines.push(cur); } cur.text.push(w.w); cur.width += w.width; }
+    out[n + ' ' + el.tagName + ' ' + Math.round(el.getBoundingClientRect().width)] = lines.map((l) => l.text.join(' ') + ' [' + Math.round(l.width) + ']');
+  });
+  return out;
+};
+
 const COLLECT = () => {
   const out = {};
   const sel = 'h1,h2,h3,h4,p,li,a,button,span,label,strong,figcaption,blockquote';
@@ -90,6 +105,7 @@ for (const adj of [93.0, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATE
         await page.evaluate(() => document.fonts.ready);
         await page.waitForTimeout(1200);
         layouts[fonts] = await page.evaluate(COLLECT);
+        if (/landscape-design|irrigation|pergola/.test(pagePath) && vp.name === '390') { report.breaks = report.breaks || {}; report.breaks[pagePath + ' ' + fonts] = await page.evaluate(BREAKS); }
         if (fonts === 'web' && vp.name === '1440') report.widths[pagePath] = await page.evaluate(WIDTHS);
         if (fonts === 'fallback') {
           // Try other size-adjust values for the two fallback faces that carry most text.
@@ -102,6 +118,7 @@ for (const adj of [93.0, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATE
             await page.evaluate(() => document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))));
             await page.waitForTimeout(80);
             const lay = await page.evaluate(COLLECT);
+            if (/landscape-design|irrigation/.test(pagePath) && vp.name === '390') { report.breaks[pagePath + ' ' + cand.name] = await page.evaluate(BREAKS); }
             cand.score[pagePath + ' ' + vp.name] = { web: null, lay };
           }
           await page.evaluate(() => { const t = document.getElementById('__probe_faces'); if (t) t.remove(); });
