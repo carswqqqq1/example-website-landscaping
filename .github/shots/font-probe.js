@@ -69,8 +69,8 @@ const FACE = (family, weight, src, adj, asc, desc) => `@font-face{font-family:'$
 const SERIF = "local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif')";
 const SANS = "local('Arial'), local('ArialMT'), local('Liberation Sans')";
 const CANDIDATES = [];
-for (const adj of [86.75, 87.0, 87.25, 87.5, 87.75, 88.0, 88.25, 88.5, 88.75, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
-for (const adj of [92.75, 93.25, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
+for (const adj of [83.0, 84.0, 85.0, 86.0, 86.5, 87.0, 87.5, 87.75, 88.0, 88.5, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
+for (const adj of [93.67, 94.25, 94.75, 95.0, 95.25, 95.5, 96.0, 96.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
 
 (async () => {
   const server = await serve(siteDir);
@@ -110,14 +110,14 @@ for (const adj of [92.75, 93.25, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) C
       }
       for (const cand of CANDIDATES) {
         const entry = cand.score[pagePath + ' ' + vp.name];
-        let mism = 0, dh = 0, dhView = 0;
+        let mism = 0, dh = 0, dhView = 0; const which = [];
         for (const k of Object.keys(layouts.web)) {
           const a = entry.lay[k], b = layouts.web[k];
           if (!a) continue;
-          if (a.lines !== b.lines) mism++;
+          if (a.lines !== b.lines) { mism++; if (b.top < vp.height) which.push(b.text.slice(0, 30) + ' ' + a.lines + '/' + b.lines + ' w' + a.w); }
           const d = Math.abs(a.h - b.h); dh += d; if (b.top < vp.height) dhView += d;
         }
-        cand.score[pagePath + ' ' + vp.name] = { mism, dh, dhView };
+        cand.score[pagePath + ' ' + vp.name] = { mism, dh, dhView, which };
       }
       const diffs = [];
       for (const k of Object.keys(layouts.web)) {
