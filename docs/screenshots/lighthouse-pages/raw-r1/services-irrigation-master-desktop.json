@@ -1,0 +1,769 @@
+{
+ "/services/irrigation": [
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 440.46320000000003,
+    "largest-contentful-paint": 639.3896,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 440.46320000000003,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/zen-garden-768.avif\\\" width=\\\"1600\\\" height=\\\"954\\\" alt=\\\"Side yard with stepping stones, desert plants and a small water feature\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Side yard with stepping stones, desert plants and a small water feature\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.2316,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":516.158,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/irrigation",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      16,
+      25
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      16,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      16,
+      53
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      17,
+      21
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      17,
+      29
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      17,
+      39
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      24,
+      30
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      31,
+      40
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      31,
+      46
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      32,
+      46
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      32,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      69,
+      71
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      116
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      116
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      112,
+      116
+     ],
+     [
+      "/img/projects/slide7-1280.avif",
+      "Image",
+      "Low",
+      162,
+      120,
+      127
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      121,
+      126
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":83},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":163},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 164,
+     "lcp": 164,
+     "dcl": 0,
+     "load": 128
+    },
+    "cpu": 146.2650000000001,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      55
+     ],
+     [
+      "styleLayout",
+      48
+     ],
+     [
+      "scriptEvaluation",
+      22
+     ],
+     [
+      "scriptParseCompile",
+      10
+     ],
+     [
+      "parseHTML",
+      6
+     ],
+     [
+      "paintCompositeRender",
+      5
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 164,
+     "si": 185,
+     "lastVisual": 423
+    },
+    "tti": 641.3896,
+    "boot": [
+     [
+      "/script.min.js?v=20261129lighthouse",
+      50,
+      9
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 371.3172,
+    "largest-contentful-paint": 642.6344000000001,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 371.3172,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/zen-garden-768.avif\\\" width=\\\"1600\\\" height=\\\"954\\\" alt=\\\"Side yard with stepping stones, desert plants and a small water feature\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Side yard with stepping stones, desert plants and a small water feature\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.7724,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":518.8620000000001,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/irrigation",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      17,
+      26
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      51
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      42
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      46
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      26,
+      31
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      28,
+      44
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      30,
+      46
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      31,
+      43
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      43,
+      52
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      109
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      107,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      112
+     ],
+     [
+      "/img/projects/slide7-1280.avif",
+      "Image",
+      "Low",
+      162,
+      104,
+      113
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      104,
+      112
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      116,
+      118
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":84},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":164},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 166,
+     "lcp": 166,
+     "dcl": 0,
+     "load": 147
+    },
+    "cpu": 147.44300000000018,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      56
+     ],
+     [
+      "styleLayout",
+      48
+     ],
+     [
+      "scriptEvaluation",
+      20
+     ],
+     [
+      "scriptParseCompile",
+      12
+     ],
+     [
+      "paintCompositeRender",
+      5
+     ],
+     [
+      "parseHTML",
+      5
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 166,
+     "si": 177,
+     "lastVisual": 435
+    },
+    "tti": 644.6344000000001,
+    "boot": [
+     [
+      "/services/irrigation",
+      63,
+      2
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 371.21895,
+    "largest-contentful-paint": 642.4378999999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 371.21895,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":600,\"left\":710,\"right\":1335,\"width\":626,\"height\":432},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/zen-garden-768.avif\\\" width=\\\"1600\\\" height=\\\"954\\\" alt=\\\"Side yard with stepping stones, desert plants and a small water feature\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Side yard with stepping stones, desert plants and a small water feature\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":123.73965,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":518.6982499999999,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/irrigation",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      15,
+      18
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      15,
+      18
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      15,
+      39
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      15,
+      17
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      16,
+      36
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      21,
+      39
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      21,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      30,
+      43
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      30,
+      50
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      39,
+      43
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      40,
+      47
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      106,
+      111
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      114
+     ],
+     [
+      "/img/projects/slide7-1280.avif",
+      "Image",
+      "Low",
+      162,
+      106,
+      115
+     ],
+     [
+      "/img/projects/slide4-640.avif",
+      "Image",
+      "Low",
+      114,
+      106,
+      114
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      111,
+      115
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":84},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":164},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 157,
+     "lcp": 157,
+     "dcl": 0,
+     "load": 148
+    },
+    "cpu": 158.52300000000017,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      62
+     ],
+     [
+      "styleLayout",
+      55
+     ],
+     [
+      "scriptEvaluation",
+      23
+     ],
+     [
+      "scriptParseCompile",
+      6
+     ],
+     [
+      "parseHTML",
+      6
+     ],
+     [
+      "paintCompositeRender",
+      5
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 157,
+     "si": 169,
+     "lastVisual": 429
+    },
+    "tti": 644.4378999999999,
+    "boot": [
+     [
+      "/services/irrigation",
+      73,
+      2
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
