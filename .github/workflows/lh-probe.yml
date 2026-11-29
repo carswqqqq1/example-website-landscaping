@@ -30,9 +30,10 @@ jobs:
           node /tmp/lh/lh.js "$GITHUB_WORKSPACE/dist" "$GITHUB_WORKSPACE/lh-out" "$GITHUB_WORKSPACE"
           D=docs/screenshots/lighthouse/raw-${TAG}; rm -rf $D; mkdir -p $D; cp lh-out/* $D/
         env:
-          TAG: run4
-          LH_RUNS: '1'
+          TAG: diag5
+          LH_RUNS: '3'
           LH_DIAG: '1'
+          LH_PAGES: '/,/about,/portfolio,/reviews,/services,/services/artificial-turf,/services/desert-landscaping,/services/fire-features,/services/irrigation,/services/landscape-design,/services/outdoor-kitchens,/services/pergola-shade,/faq'
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

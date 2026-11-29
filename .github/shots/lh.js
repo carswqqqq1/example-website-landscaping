@@ -62,6 +62,10 @@ const server = http.createServer((req, res) => {
           const rb = lhr.audits['render-blocking-insight'] || lhr.audits['render-blocking-resources'];
           diag.rb = rb && rb.details ? JSON.stringify(rb.details.items || []).slice(0, 1200) : '';
           diag.vp = lhr.configSettings && lhr.configSettings.screenEmulation;
+          const mt = lhr.audits.metrics && lhr.audits.metrics.details && lhr.audits.metrics.details.items && lhr.audits.metrics.details.items[0];
+          if (mt) diag.obs = { fcp: mt.observedFirstContentfulPaint, lcp: mt.observedLargestContentfulPaint, dcl: mt.observedDomContentLoaded, load: mt.observedLoad };
+          const mt2 = lhr.audits['mainthread-work-breakdown']; diag.cpu = mt2 && mt2.numericValue;
+          const bt = lhr.audits['bootup-time']; diag.boot = bt && bt.details ? (bt.details.items || []).slice(0, 5).map((it) => [String(it.url).replace('http://127.0.0.1:8080', '').slice(0, 60), Math.round(it.total), Math.round(it.scripting)]) : [];
         }
         if (lhr.runtimeError && tries < 2) { tries++; i--; await chrome.kill(); continue; }
         res.push({ cats, fails, m, warn: lhr.runWarnings, diag, tries });
