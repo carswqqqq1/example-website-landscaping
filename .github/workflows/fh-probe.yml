@@ -1,0 +1,49 @@
+name: Fit headroom probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-r551in-fit-headroom]
+    paths:
+      - '.github/workflows/fh-probe.yml'
+      - '.github/shots/**'
+      - '*.css'
+      - '*.html'
+permissions:
+  contents: write
+concurrency:
+  group: fhprobe-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        hinting: [full, none]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - run: |
+          D=docs/screenshots/fit-headroom
+          if [ "$JOB" = elems ]; then
+            SHARD=${{ matrix.shard }}/20 CASES_FILE=.github/shots/cases.json node .github/shots/elems.js . $D/probe/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
+          else
+            SHARD=${{ matrix.shard }}/20 node .github/shots/sweep.js . $D/cls/$TAG-${{ matrix.hinting }}-${{ matrix.shard }}.json
+          fi
+        env:
+          HINTING_NONE: ${{ matrix.hinting == 'none' && '1' || '' }}
+          JOB: elems
+          TAG: cand
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/fit-headroom
+          git commit -m "Fit headroom $TAG ${{ matrix.hinting }} ${{ matrix.shard }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
+        env:
+          TAG: cand
