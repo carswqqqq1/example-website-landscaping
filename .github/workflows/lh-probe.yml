@@ -28,12 +28,14 @@ jobs:
           export CHROME_PATH=$(which google-chrome || which google-chrome-stable)
           cp .github/shots/lh.js /tmp/lh/lh.js
           node /tmp/lh/lh.js "$GITHUB_WORKSPACE/dist" "$GITHUB_WORKSPACE/lh-out" "$GITHUB_WORKSPACE"
-          D=docs/screenshots/lighthouse/raw-${TAG}; rm -rf $D; mkdir -p $D; cp lh-out/* $D/
+          LH_DESKTOP=1 node /tmp/lh/lh.js "$GITHUB_WORKSPACE/dist" "$GITHUB_WORKSPACE/lh-out-d" "$GITHUB_WORKSPACE"
+          D=docs/screenshots/lighthouse/raw-${TAG}; rm -rf $D; mkdir -p $D/desktop; cp lh-out/* $D/; cp lh-out-d/* $D/desktop/
         env:
-          TAG: diag5
-          LH_RUNS: '3'
+          TAG: shots6
+          LH_RUNS: '1'
           LH_DIAG: '1'
-          LH_PAGES: '/,/about,/portfolio,/reviews,/services,/services/artificial-turf,/services/desert-landscaping,/services/fire-features,/services/irrigation,/services/landscape-design,/services/outdoor-kitchens,/services/pergola-shade,/faq'
+          LH_SHOTS: '1'
+          LH_PAGES: '/,/scottsdale-landscaping,/services,/about,/warranty'
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

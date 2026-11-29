@@ -39,7 +39,10 @@ const server = http.createServer((req, res) => {
     for (let i = 0, tries = 0; i < runs; i++) {
       const chrome = await chromeLauncher.launch({ chromeFlags: ['--headless=new', '--no-sandbox', '--disable-gpu'] });
       try {
-        const r = await lighthouse(base + p, { port: chrome.port, output: 'json', logLevel: 'error' });
+        const cfg = process.env.LH_DESKTOP ? (await import('lighthouse/core/config/desktop-config.js')).default : undefined;
+        const r = await lighthouse(base + p, { port: chrome.port, output: 'json', logLevel: 'error' }, cfg);
+        const fs2 = r.lhr.audits['final-screenshot'];
+        if (process.env.LH_SHOTS && fs2 && fs2.details && fs2.details.data) fs.writeFileSync(path.join(OUT, (process.env.LH_DESKTOP ? 'd' : 'm') + p.replace(/\//g, '_') + '.jpg'), Buffer.from(fs2.details.data.split(',')[1], 'base64'));
         const lhr = r.lhr; const cats = {};
         for (const [k, c] of Object.entries(lhr.categories)) cats[k] = c.score === null ? null : Math.round(c.score * 100);
         const fails = {};
