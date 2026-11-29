@@ -452,7 +452,7 @@
     'outdoor-kitchens': ['fireplace', 'Covered patio with fireplace and lounge', 'Scottsdale, AZ'],
     'fire-features': ['slide3', 'Poolside fire pit and lounge seating', 'Scottsdale, AZ'],
     'desert-landscaping': ['slide6', 'Pool, boulders and desert planting below red rock', ''],
-    'artificial-turf': ['slide7', 'Turf lawn framed by desert planting', 'Phoenix, AZ'],
+    'artificial-turf': ['slide4', 'Turf with stepping pavers beside a pool', ''],
     'outdoor-lighting': ['slide3', 'Pool deck and fire table lit at dusk', ''],
     'pergola-shade': ['slide4', 'Covered patio, pool deck and lounge seating', 'Scottsdale, AZ'],
     'irrigation': ['slide7', 'Planting beds on drip around a turf lawn', 'Phoenix, AZ']

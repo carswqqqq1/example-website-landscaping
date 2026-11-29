@@ -835,7 +835,7 @@
     },
     {
       slug: 'artificial-turf',
-      heroImage: 'img/projects/turf-patio.jpg',
+      heroImage: 'img/projects/slide7.webp',
       path: '/services/artificial-turf',
       navLabel: 'Artificial Turf',
       title: 'Artificial Turf',
@@ -916,14 +916,6 @@
       ],
       gallery: [
         {
-          src: 'img/projects/slide4.webp',
-          alt: 'Paver steps, turf with stepping pavers and lounge seating beside a pool',
-          width: 1620,
-          height: 860,
-          chip: 'Turf',
-          label: 'Turf & Stepping Pavers'
-        },
-        {
           src: 'img/projects/slide6.webp',
           alt: 'Pool with a rock waterfall, turf and desert planting below Camelback Mountain',
           width: 1630,
@@ -932,12 +924,12 @@
           label: 'Turf Around the Pool'
         },
         {
-          src: 'img/projects/slide7.webp',
-          alt: 'Backyard with a gravel planting island, palms, turf and a pool',
-          width: 1630,
-          height: 860,
+          src: 'img/projects/turf-patio.jpg',
+          alt: 'Backyard lawn and paver patio with a pergola frame',
+          width: 1000,
+          height: 668,
           chip: 'Turf',
-          label: 'Turf & Gravel Island'
+          label: 'Turf & Paver Patio'
         },
         {
           src: 'img/projects/slide10.webp',
@@ -962,6 +954,14 @@
           height: 670,
           chip: 'Turf',
           label: 'Turf Along the Patio'
+        },
+        {
+          src: 'img/projects/slide1.webp',
+          alt: 'Pool and cabana with a fireplace under palms',
+          width: 1630,
+          height: 860,
+          chip: 'Pool Deck',
+          label: 'Pool & Cabana'
         }
       ]
     },
