@@ -8107,3 +8107,29 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
 }
 /* The calculator slider drew the browser's default blue. */
 .form-field input[type="range"] { accent-color: var(--green); }
+
+/* 390px follow-up: the smaller items from the mobile pass. */
+@media (max-width: 768px) {
+  /* Footer links fill their column, so short ones like FAQ aren't a 22px wide target. */
+  .footer .footer__col li a:not(.footer__social-link):not(.nav__logo) { display: flex; }
+  /* Short area links like Mesa get 8px more target on each side. The negative margin keeps
+     the layout where it was, and the 1.5rem gap keeps neighbours from overlapping. */
+  .areas__chips a { padding-inline: .5rem; margin-inline: -.5rem; }
+  /* The whole consent label is already a 44px tall target. The box itself grows to 28px. */
+  .form-consent { grid-template-columns: 28px 1fr; }
+  .form-consent input { width: 28px; height: 28px; }
+}
+@media (max-width: 640px) {
+  /* Was .72rem (11.5px). */
+  .footer__meta-item { font-size: .8125rem; }
+}
+/* Phones: the three link lists share two columns, Services beside Company, and Resources
+   below in two columns of its own, so the footer is about half as long. Contact and the
+   brand block stay full width. */
+@media (max-width: 480px) {
+  .footer__top { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
+  .footer__col:not(:last-child) { grid-column: auto; }
+  .footer__col:nth-child(4) { grid-column: 1 / -1; }
+  .footer__col:nth-child(4) ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1rem; }
+  .footer__col ul li a { line-height: 1.3; }
+}
