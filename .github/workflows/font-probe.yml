@@ -1,0 +1,41 @@
+name: Font swap probe (temporary)
+
+# Temporary helper: lists text that changes size when the web fonts replace the fallback faces.
+# Removed before review.
+on:
+  push:
+    branches: [claude/project-thread-r551in-font-swap]
+    paths-ignore:
+      - 'docs/screenshots/**'
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - name: Probe
+        run: |
+          fc-list | grep -i -E "liberation|times|arial" | head -5
+          node .github/shots/font-probe.js . docs/screenshots/font-swap/probe.json
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/font-swap
+          git commit -m "Font probe for $(git rev-parse --short HEAD)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 7))
+          done
+          exit 1

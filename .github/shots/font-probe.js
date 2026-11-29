@@ -1,0 +1,103 @@
+// Temporary diagnosis helper (removed before review).
+// For each page and width, lay the page out with the web fonts blocked (fallback faces only)
+// and again with them loaded, and list every visible text element whose height or line count
+// changes. Also compares text widths of the web fonts and their fallback faces.
+// Usage: node .github/shots/font-probe.js <siteDir> <outFile>
+const fs = require('fs');
+const path = require('path');
+const http = require('http');
+const { chromium } = require('playwright');
+
+const [siteDir, outFile] = process.argv.slice(2, 4).map((v) => path.resolve(v));
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.woff2': 'font/woff2', '.ico': 'image/x-icon' };
+const PAGES = ['/', '/about', '/services', '/portfolio', '/contact', '/process', '/reviews', '/faq',
+  '/services/landscape-design', '/services/hardscaping', '/services/outdoor-kitchens', '/services/fire-features',
+  '/services/desert-landscaping', '/services/artificial-turf', '/services/outdoor-lighting', '/services/pergola-shade', '/services/irrigation'];
+const VIEWPORTS = [{ name: '390', width: 390, height: 844 }, { name: '768', width: 768, height: 1024 }, { name: '1440', width: 1440, height: 900 }];
+
+function serve(root) {
+  const server = http.createServer((req, res) => {
+    const p = decodeURIComponent(req.url.split('?')[0]);
+    let f = null;
+    for (const c of [p, p + '.html', path.join(p, 'index.html')]) {
+      const full = path.join(root, c);
+      if (full.startsWith(root) && fs.existsSync(full) && fs.statSync(full).isFile()) { f = full; break; }
+    }
+    if (!f) { res.writeHead(404); return res.end('nf'); }
+    res.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+    fs.createReadStream(f).pipe(res);
+  });
+  return new Promise((r) => server.listen(0, () => r(server)));
+}
+
+const COLLECT = () => {
+  const out = {};
+  const sel = 'h1,h2,h3,h4,p,li,a,button,span,label,strong,figcaption,blockquote';
+  const limit = window.innerHeight * 1.6;
+  let i = 0;
+  document.querySelectorAll(sel).forEach((el) => {
+    const r = el.getBoundingClientRect();
+    if (!r.height || r.top > limit || r.bottom < 0) return;
+    if (!el.textContent.trim()) return;
+    if ([...el.children].some((c) => /^(H1|H2|H3|H4|P|LI|DIV|UL)$/.test(c.tagName))) return;
+    const cs = getComputedStyle(el);
+    const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.2;
+    const key = (i++) + ' ' + el.tagName.toLowerCase() + (el.id ? '#' + el.id : '') + (typeof el.className === 'string' && el.className ? '.' + el.className.trim().split(/\s+/)[0] : '');
+    out[key] = { top: Math.round(r.top), h: Math.round(r.height), w: Math.round(r.width), lines: Math.round(r.height / lh), font: cs.fontFamily.split(',')[0] + ' ' + cs.fontWeight + ' ' + cs.fontSize, text: el.textContent.trim().slice(0, 70) };
+  });
+  return out;
+};
+
+const WIDTHS = () => {
+  const samples = [...document.querySelectorAll('h1,h2,h3')].map((e) => e.textContent.trim()).filter(Boolean);
+  const body = [...document.querySelectorAll('p,li')].map((e) => e.textContent.trim()).filter(Boolean).slice(0, 40);
+  const c = document.createElement('canvas').getContext('2d');
+  const w = (font, t) => { c.font = font; return c.measureText(t).width; };
+  const res = {};
+  for (const [label, weight, list, web, fb] of [
+    ['head 500', 500, samples, "'Alegreya'", "'Alegreya Fallback'"],
+    ['head 600', 600, samples, "'Alegreya'", "'Alegreya Fallback'"],
+    ['body 400', 400, body, "'Source Sans 3'", "'Source Sans 3 Fallback'"],
+    ['body 600', 600, body, "'Source Sans 3'", "'Source Sans 3 Fallback'"]
+  ]) {
+    res[label] = list.map((t) => ({ t: t.slice(0, 60), ratio: +(w(weight + ' 100px ' + fb, t) / w(weight + ' 100px ' + web, t)).toFixed(4) }));
+  }
+  return res;
+};
+
+(async () => {
+  const server = await serve(siteDir);
+  const base = 'http://127.0.0.1:' + server.address().port;
+  const browser = await chromium.launch();
+  const report = { pages: {}, widths: {} };
+  for (const pagePath of PAGES) {
+    report.pages[pagePath] = {};
+    for (const vp of VIEWPORTS) {
+      const layouts = {};
+      for (const fonts of ['fallback', 'web']) {
+        const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, deviceScaleFactor: 1 });
+        await ctx.addInitScript(() => { try { sessionStorage.setItem('splashShown', '1'); localStorage.setItem('cookieConsent', 'declined'); } catch (e) {} });
+        const page = await ctx.newPage();
+        if (fonts === 'fallback') await page.route('**/*.woff2', (r) => r.abort());
+        await page.goto(base + pagePath, { waitUntil: 'load' });
+        await page.evaluate(() => document.fonts.ready);
+        await page.waitForTimeout(1200);
+        layouts[fonts] = await page.evaluate(COLLECT);
+        if (fonts === 'web' && vp.name === '1440') report.widths[pagePath] = await page.evaluate(WIDTHS);
+        await ctx.close();
+      }
+      const diffs = [];
+      for (const k of Object.keys(layouts.web)) {
+        const a = layouts.fallback[k], b = layouts.web[k];
+        if (!a) { diffs.push({ k, missingInFallback: true, web: b }); continue; }
+        if (a.h !== b.h || a.lines !== b.lines || Math.abs(a.top - b.top) > 1) diffs.push({ k, text: b.text, font: b.font, fallback: { top: a.top, h: a.h, lines: a.lines, w: a.w }, web: { top: b.top, h: b.h, lines: b.lines, w: b.w } });
+      }
+      report.pages[pagePath][vp.name] = diffs;
+    }
+  }
+  await browser.close();
+  server.close();
+  fs.mkdirSync(path.dirname(outFile), { recursive: true });
+  fs.writeFileSync(outFile, JSON.stringify(report, null, 1));
+  console.log('font probe written');
+})();
