@@ -33,7 +33,10 @@ jobs:
           npm install --no-save --no-audit --no-fund playwright@1.61.0
           npx playwright install --with-deps chromium
       - name: Shoot
-        run: node .github/shots/inner-shots.js .before . docs/screenshots/inner-portfolio /portfolio
+        run: |
+          node .github/shots/inner-shots.js .before . docs/screenshots/inner-portfolio /portfolio
+          node .github/shots/inner-shots.js .before . docs/screenshots/inner-portfolio/shared-services /services
+          node .github/shots/inner-shots.js .before . docs/screenshots/inner-portfolio/shared-about /about
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"

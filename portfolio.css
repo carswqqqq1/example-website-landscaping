@@ -722,3 +722,6 @@ body.has-pf-lightbox-open .scroll-top {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
+
+/* Inner hero crop: at the 21:9 tablet crop keep the lights and canopy, not the wall. */
+.inner-hero__photo[src*="pergola-lights"] { object-position: 50% 25%; }
