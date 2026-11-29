@@ -867,3 +867,15 @@
 @media (max-width: 700px) {
   .page-grid > .page-card:not(:has(.page-card__media)) { grid-template-columns: 1fr; padding: 1rem 0; }
 }
+
+/* Fixed widths, in em, for a few text blocks that took a different number of lines in the fallback
+   font than in the web font, so the page moved when the font arrived. --fit-sm applies on phones and
+   --fit-md on tablets. Each value sits in the middle of the range where the fallback faces (master's
+   and the adjusted ones) and the web font give the same line count, measured in CI. Re-measure if
+   the copy changes. */
+@media (max-width: 700px) {
+  .simple-page .fit-sm { max-width: var(--fit-sm); }
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .simple-page .fit-md { max-width: var(--fit-md); }
+}
