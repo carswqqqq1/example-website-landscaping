@@ -22,10 +22,7 @@ function serve() {
   });
   return new Promise((r) => s.listen(0, () => r(s)));
 }
-const collect = ([sel, css, faces]) => {
-  let st = document.getElementById('__probe'); if (!st) { st = document.createElement('style'); st.id = '__probe'; document.head.appendChild(st); }
-  st.textContent = (faces || '') + (css || '');
-  document.body.offsetHeight;
+const collect = (sel) => {
   const els = sel ? [...document.querySelectorAll(sel)] : [...document.querySelectorAll('main h1, main h2, main h3, main h4, main p, main li, main a, main dt, main dd, header h1, header p, .page-hero h1, .page-hero p')];
   const seen = new Set();
   return els.filter((el) => { if (seen.has(el)) return false; seen.add(el); const r = el.getBoundingClientRect(); return r.height > 0 && r.top + scrollY < 1600; }).map((el) => {
@@ -41,16 +38,23 @@ const collect = ([sel, css, faces]) => {
   for (const c of CASES) {
     for (const w of c.widths) {
       const ph = w < 700; const h = ph ? 844 : (w < 1000 ? 1024 : 900);
-      const mk = async (block) => { const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: ph ? 2 : 1, isMobile: ph, hasTouch: ph, reducedMotion: 'reduce' }); if (block) await ctx.route('**/*.woff2', (r) => r.abort()); const p = await ctx.newPage(); await p.goto(base + c.page, { waitUntil: 'networkidle', timeout: 90000 }); if (!block) await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(400); return { ctx, p }; };
-      const F = await mk(true); const W = await mk(false);
+      // A fresh page per candidate and mode, with the candidate CSS (and PR 67's faces for N) added at the end of <head> on DOMContentLoaded.
+      const ctxOf = async (block) => { const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: ph ? 2 : 1, isMobile: ph, hasTouch: ph, reducedMotion: 'reduce' }); if (block) await ctx.route('**/*.woff2', (r) => r.abort()); return ctx; };
+      const FC = await ctxOf(true); const WC = await ctxOf(false);
+      const load = async (ctx, block, text) => {
+        const p = await ctx.newPage();
+        if (text) await p.addInitScript((t) => { document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.id = '__probe'; st.textContent = t; document.head.appendChild(st); }); }, text);
+        await p.goto(base + c.page, { waitUntil: 'networkidle', timeout: 90000 }); if (!block) await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
+        const r = await p.evaluate(collect, c.sel); await p.close(); return r;
+      };
       for (const [label, css] of Object.entries(c.css || { cur: '' })) {
-        const a = await F.p.evaluate(collect, [c.sel, css, '']);
-        const n = await F.p.evaluate(collect, [c.sel, css, NEW_FACES]);
-        const b = await W.p.evaluate(collect, [c.sel, css, '']);
-        const rows = a.map((x, i) => ({ id: x.id, text: x.text, font: x.font, top: x.top, w: x.w, F: x.lines, N: n[i] ? n[i].lines : null, W: b[i] ? b[i].lines : null, hF: x.h, hW: b[i] ? b[i].h : null }));
+        const a = await load(FC, true, css);
+        const n = await load(FC, true, NEW_FACES + css);
+        const b = await load(WC, false, css);
+        const rows = a.map((x, i) => ({ id: x.id, text: x.text, font: x.font, top: x.top, w: x.w, wW: b[i] ? b[i].w : null, F: x.lines, N: n[i] ? n[i].lines : null, W: b[i] ? b[i].lines : null, hF: x.h, hW: b[i] ? b[i].h : null }));
         res[`${c.page} ${label} ${w}`] = c.sel ? rows : rows.filter((r) => r.F !== r.W || r.N !== r.W);
       }
-      await F.ctx.close(); await W.ctx.close();
+      await FC.close(); await WC.close();
     }
   }
   fs.mkdirSync(path.dirname(out), { recursive: true });
