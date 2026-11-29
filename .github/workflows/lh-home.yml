@@ -29,11 +29,18 @@ jobs:
             cp /tmp/out-$name/report.json $D/$name.json
           done
         env:
-          TAG: v1
+          TAG: v2
           LH_REFS: 'head=HEAD'
           LH_RUNS: '5'
           LH_DIAG: '1'
           LH_PAGES: '/'
+      - run: |
+          git worktree add -f /tmp/w-master origin/master && (cd /tmp/w-master && node scripts/build-cloudflare-pages.js >/dev/null)
+          cd /tmp/lh && npm install --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
+          cd $GITHUB_WORKSPACE && cp .github/shots/home-check.js /tmp/lh/home-check.js
+          node /tmp/lh/home-check.js docs/screenshots/lighthouse-home/check-${TAG} master=/tmp/w-master/dist head=$GITHUB_WORKSPACE/dist
+        env:
+          TAG: v2
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
