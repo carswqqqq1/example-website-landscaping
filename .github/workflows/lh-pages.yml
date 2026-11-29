@@ -1,4 +1,4 @@
-name: Fixed pages mobile Lighthouse (temporary)
+name: Changed pages mobile Lighthouse (temporary)
 on:
   push:
     branches: [claude/project-thread-r551in-home-perf-scratch]
@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -27,7 +27,7 @@ jobs:
           export CHROME_PATH=$(which google-chrome || which google-chrome-stable)
           cp .github/shots/lh.js .github/shots/pages-check.js /tmp/lh/
           D=docs/screenshots/lighthouse-pages/${TAG}; mkdir -p $D
-          PAGES=$(echo "$ALL" | tr ' ' '\n' | grep . | awk -v s=${{ matrix.shard }} 'NR % 15 == s' | paste -sd, -)
+          PAGES=$(echo "$ALL" | tr ' ' '\n' | grep . | awk -v s=${{ matrix.shard }} 'NR % 20 == s' | paste -sd, -)
           echo "shard ${{ matrix.shard }}: $PAGES"
           for spec in $LH_REFS; do
             name=${spec%%=*}; ref=${spec#*=}
@@ -45,8 +45,8 @@ jobs:
             rm -f docs/screenshots/lighthouse-pages/${TAG}-check/$SLUG/*.jpg
           done
         env:
-          TAG: fix30
-          ALL: '/yard-maintenance /services/outdoor-lighting /tempe-landscaping /resources /reviews /services/fire-features /services/hardscaping /services/landscape-design /scottsdale-landscaping /mesa-artificial-turf /phoenix-outdoor-kitchens /faq /financing /process /tempe-pergola-shade /fountain-hills-landscaping /gilbert-landscaping /warranty /glendale-hardscaping /scottsdale-hardscaping /xeriscape-vs-turf-arizona /mesa-landscaping /ahwatukee-landscape-design /outdoor-kitchen-planning-arizona /arcadia-landscaping /paradise-valley-landscaping /paradise-valley-outdoor-lighting /cave-creek-landscaping /pavers-vs-concrete-arizona /peoria-artificial-turf '
+          TAG: fix39
+          ALL: '/about /ahwatukee-landscape-design /arcadia-landscaping /cave-creek-landscaping /faq /financing /fountain-hills-landscaping /gilbert-landscaping /glendale-hardscaping / /mesa-artificial-turf /mesa-landscaping /outdoor-kitchen-planning-arizona /paradise-valley-landscaping /paradise-valley-outdoor-lighting /pavers-vs-concrete-arizona /peoria-artificial-turf /phoenix-outdoor-kitchens /portfolio /process /resources /reviews /scottsdale-hardscaping /scottsdale-landscaping /services /tempe-landscaping /tempe-pergola-shade /warranty /xeriscape-vs-turf-arizona /yard-maintenance /services/artificial-turf /services/desert-landscaping /services/fire-features /services/hardscaping /services/irrigation /services/landscape-design /services/outdoor-kitchens /services/outdoor-lighting /services/pergola-shade'
           LH_REFS: 'master=origin/master head=origin/claude/project-thread-r551in-sweep97'
           LH_RUNS: '7'
           LH_WARMUP: '1'
