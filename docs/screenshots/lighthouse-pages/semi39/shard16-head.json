@@ -1,0 +1,3743 @@
+{
+ "/pavers-vs-concrete-arizona": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.3743,
+    "largest-contentful-paint": 2148.56145,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.3743,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.18715,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":351.8697498323254,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1343.5045501676748,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      41
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      21,
+      41
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      40
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      51,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      55,
+      63
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      111,
+      113
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      133,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      138
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      134,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      138
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 111,
+     "lcp": 111,
+     "dcl": 1,
+     "load": 110
+    },
+    "cpu": 505.11200000000025,
+    "lt": [
+     [
+      "/pavers-vs-concrete-arizona",
+      607,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      226
+     ],
+     [
+      "styleLayout",
+      153
+     ],
+     [
+      "scriptEvaluation",
+      63
+     ],
+     [
+      "parseHTML",
+      25
+     ],
+     [
+      "scriptParseCompile",
+      19
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 111,
+     "si": 210,
+     "lastVisual": 2458
+    },
+    "tti": 2148.56145,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      251,
+      12
+     ],
+     [
+      "Unattributable",
+      136,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      84,
+      42
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.2086,
+    "largest-contentful-paint": 2151.8129,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.2086,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.6043,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":96.98207768382446,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":1602.2265223161753,\"percent\":\"74%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      47
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      21,
+      29
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      29
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      39
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      45
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      51,
+      54
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      51,
+      58
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      116,
+      117
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      133,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      136
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      133,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      137
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 118,
+     "lcp": 118,
+     "dcl": 105,
+     "load": 111
+    },
+    "cpu": 470.7560000000003,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      197
+     ],
+     [
+      "styleLayout",
+      156
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 118,
+     "si": 216,
+     "lastVisual": 2445
+    },
+    "tti": 2151.8129,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      223,
+      10
+     ],
+     [
+      "Unattributable",
+      130,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      90,
+      38
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.3139,
+    "largest-contentful-paint": 2148.97085,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.3139,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.65695,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":268.8012475453316,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1428.5126524546686,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      39
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      21,
+      39
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      36
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      40
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      44,
+      49
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      48,
+      56
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      117,
+      120
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      139,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      142
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      139,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      142
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 120,
+     "lcp": 120,
+     "dcl": 0,
+     "load": 115
+    },
+    "cpu": 540.2400000000004,
+    "lt": [
+     [
+      "/pavers-vs-concrete-arizona",
+      608,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      223
+     ],
+     [
+      "styleLayout",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      54
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ],
+     [
+      "paintCompositeRender",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 120,
+     "si": 214,
+     "lastVisual": 2448
+    },
+    "tti": 2148.97085,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      250,
+      10
+     ],
+     [
+      "Unattributable",
+      160,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      94,
+      37
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.5059,
+    "largest-contentful-paint": 2304.0118,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.5059,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.75295,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":479.5374074079302,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1371.7214425920702,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      54
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      26,
+      56
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      44
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      44
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      43,
+      56
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      64,
+      69
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      64,
+      73
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      128
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      143
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      144
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      141,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      145
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 139,
+     "lcp": 139,
+     "dcl": 0,
+     "load": 123
+    },
+    "cpu": 504.24800000000033,
+    "lt": [
+     [
+      "/pavers-vs-concrete-arizona",
+      654,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      198
+     ],
+     [
+      "styleLayout",
+      167
+     ],
+     [
+      "scriptEvaluation",
+      63
+     ],
+     [
+      "parseHTML",
+      35
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 139,
+     "si": 233,
+     "lastVisual": 2449
+    },
+    "tti": 2304.0118,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      238,
+      19
+     ],
+     [
+      "Unattributable",
+      138,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      92,
+      36
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1211.9875,
+    "largest-contentful-paint": 2161.9812500000003,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1211.9875,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.99375,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":186.31125959967926,\"percent\":\"9%\"},{\"phase\":\"Load Time\",\"timing\":457.60445786755497,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1062.071782532766,\"percent\":\"49%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      8
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      36,
+      49
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      39,
+      49
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      39,
+      68
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      40,
+      69
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      40,
+      48
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      40,
+      68
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      44,
+      62
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      49,
+      69
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      73,
+      76
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      73,
+      83
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      134,
+      136
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      148,
+      149
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      151
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      151,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      151,
+      153
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":606},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":306},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":156}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 136,
+     "lcp": 136,
+     "dcl": 0,
+     "load": 132
+    },
+    "cpu": 514.6800000000004,
+    "lt": [
+     [
+      "Unattributable",
+      606,
+      82
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      251
+     ],
+     [
+      "styleLayout",
+      145
+     ],
+     [
+      "scriptEvaluation",
+      62
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ],
+     [
+      "parseHTML",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 136,
+     "si": 231,
+     "lastVisual": 2461
+    },
+    "tti": 2161.9812500000007,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      213,
+      10
+     ],
+     [
+      "Unattributable",
+      172,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      97,
+      41
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.5751,
+    "largest-contentful-paint": 2297.1502,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.5751,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.78755,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":448.8305437467774,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1396.5321062532225,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      31
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      47
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      24,
+      50
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      50
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      31,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      53,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      53,
+      62
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      110,
+      111
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      135
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      132,
+      135
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      135
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 129,
+     "lcp": 129,
+     "dcl": 0,
+     "load": 107
+    },
+    "cpu": 445.4160000000002,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      186
+     ],
+     [
+      "styleLayout",
+      149
+     ],
+     [
+      "scriptEvaluation",
+      50
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ],
+     [
+      "parseHTML",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 129,
+     "si": 223,
+     "lastVisual": 2442
+    },
+    "tti": 2297.1502,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      211,
+      9
+     ],
+     [
+      "Unattributable",
+      124,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      86,
+      33
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.5912,
+    "largest-contentful-paint": 2305.1823999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.5912,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":480,\"left\":0,\"right\":412,\"width\":412,\"height\":480},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide1-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7956,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":59.22484455861087,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":419.80380227777914,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1373.3581531636096,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/pavers-vs-concrete-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      45
+     ],
+     [
+      "/img/projects/slide1-768.avif",
+      "Image",
+      "High",
+      54,
+      26,
+      47
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      29
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      40
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      26,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      30,
+      48
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      47,
+      54
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      47,
+      58
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      110,
+      112
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      131,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      137
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      134,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      137
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 118,
+     "lcp": 118,
+     "dcl": 0,
+     "load": 108
+    },
+    "cpu": 508.25200000000035,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      210
+     ],
+     [
+      "styleLayout",
+      160
+     ],
+     [
+      "scriptEvaluation",
+      73
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 118,
+     "si": 212,
+     "lastVisual": 2443
+    },
+    "tti": 2305.1823999999997,
+    "boot": [
+     [
+      "/pavers-vs-concrete-arizona",
+      256,
+      18
+     ],
+     [
+      "Unattributable",
+      131,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      96,
+      46
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/services/landscape-design": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.5045,
+    "largest-contentful-paint": 2164.26125,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.5045,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.25225,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":237.09599187733704,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1473.913008122663,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      23,
+      37
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      37
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      52
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      49
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      28,
+      50
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      37,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      57,
+      64
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      57,
+      65
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      60,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      60,
+      70
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      97,
+      134
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      148,
+      149
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      148,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      170,
+      174
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      170,
+      174
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      170,
+      175
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      170,
+      174
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 118,
+     "lcp": 118,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 605.4440000000005,
+    "lt": [
+     [
+      "/services/landscape-design",
+      670,
+      66
+     ],
+     [
+      "Unattributable",
+      603,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      236
+     ],
+     [
+      "styleLayout",
+      213
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      31
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      28
+     ]
+    ],
+    "obs2": {
+     "fp": 118,
+     "si": 235,
+     "lastVisual": 2483
+    },
+    "tti": 2164.2612500000005,
+    "boot": [
+     [
+      "/services/landscape-design",
+      284,
+      11
+     ],
+     [
+      "Unattributable",
+      168,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      102,
+      36
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.6254,
+    "largest-contentful-paint": 2159.0634999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.6254,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.8127,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":57.64768012238278,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":337.7376182895752,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1310.8655015880418,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      26,
+      43
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      43
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      43
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      29,
+      43
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      38,
+      46
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      50,
+      56
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      54,
+      60
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      55,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      55,
+      65
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      86,
+      121
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      128,
+      129
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      129,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      146,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      147,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      147,
+      151
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      147,
+      151
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 112,
+     "lcp": 112,
+     "dcl": 0,
+     "load": 125
+    },
+    "cpu": 609.9480000000007,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      69
+     ],
+     [
+      "/services/landscape-design",
+      695,
+      67
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      253
+     ],
+     [
+      "styleLayout",
+      212
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "scriptParseCompile",
+      29
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "parseHTML",
+      22
+     ]
+    ],
+    "obs2": {
+     "fp": 112,
+     "si": 228,
+     "lastVisual": 2458
+    },
+    "tti": 2159.0634999999997,
+    "boot": [
+     [
+      "/services/landscape-design",
+      306,
+      18
+     ],
+     [
+      "Unattributable",
+      169,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      96,
+      30
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.9096,
+    "largest-contentful-paint": 2150.774,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.9096,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.9548,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0.1827854987889168,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":1698.636414501211,\"percent\":\"79%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      2,
+      4
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      25,
+      30
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      57
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      57
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      54
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      29,
+      57
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      36,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      60,
+      67
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      61,
+      69
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      67,
+      70
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      67,
+      75
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      117,
+      144
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      161,
+      163
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      161,
+      164
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      180,
+      183
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      181,
+      184
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      181,
+      184
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      181,
+      184
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 146,
+     "lcp": 146,
+     "dcl": 0,
+     "load": 148
+    },
+    "cpu": 647.4960000000009,
+    "lt": [
+     [
+      "/services/landscape-design",
+      684,
+      72
+     ],
+     [
+      "Unattributable",
+      602,
+      71
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      254
+     ],
+     [
+      "styleLayout",
+      205
+     ],
+     [
+      "scriptEvaluation",
+      91
+     ],
+     [
+      "parseHTML",
+      39
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "paintCompositeRender",
+      27
+     ]
+    ],
+    "obs2": {
+     "fp": 146,
+     "si": 263,
+     "lastVisual": 2492
+    },
+    "tti": 2150.774,
+    "boot": [
+     [
+      "/services/landscape-design",
+      300,
+      17
+     ],
+     [
+      "Unattributable",
+      185,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      90,
+      37
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1209.2629,
+    "largest-contentful-paint": 2170.15725,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1209.2629,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.63145,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":106.9626210082539,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":1608.5631789917463,\"percent\":\"74%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      20,
+      29
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      45
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      45
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      45
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      54,
+      58
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      54,
+      59
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      54,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      54,
+      65
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      85,
+      123
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      143,
+      144
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      143,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      164,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      165,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      165,
+      169
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      165,
+      169
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":605},{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 115,
+     "lcp": 115,
+     "dcl": 0,
+     "load": 126
+    },
+    "cpu": 559.9400000000004,
+    "lt": [
+     [
+      "Unattributable",
+      605,
+      60
+     ],
+     [
+      "/services/landscape-design",
+      675,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      213
+     ],
+     [
+      "other",
+      203
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "paintCompositeRender",
+      26
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 115,
+     "si": 232,
+     "lastVisual": 2477
+    },
+    "tti": 2170.15725,
+    "boot": [
+     [
+      "/services/landscape-design",
+      273,
+      11
+     ],
+     [
+      "Unattributable",
+      139,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      101,
+      32
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.2753,
+    "largest-contentful-paint": 2161.68825,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.2753,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.13765,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":70.71631783739076,\"percent\":\"3%\"},{\"phase\":\"Render Delay\",\"timing\":1637.8342821626093,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      20,
+      27
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      34
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      34
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      21,
+      34
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      35
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      41,
+      44
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      43,
+      53
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      52,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      52,
+      64
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      93,
+      127
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      143,
+      144
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      144,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      165,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      166,
+      169
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      166,
+      169
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      166,
+      169
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 115,
+     "lcp": 115,
+     "dcl": 0,
+     "load": 132
+    },
+    "cpu": 597.0320000000003,
+    "lt": [
+     [
+      "/services/landscape-design",
+      654,
+      68
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      232
+     ],
+     [
+      "styleLayout",
+      202
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "parseHTML",
+      34
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ]
+    ],
+    "obs2": {
+     "fp": 115,
+     "si": 232,
+     "lastVisual": 2477
+    },
+    "tti": 2161.68825,
+    "boot": [
+     [
+      "/services/landscape-design",
+      285,
+      13
+     ],
+     [
+      "Unattributable",
+      158,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      99,
+      35
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.796,
+    "largest-contentful-paint": 2159.99,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.796,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.398,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":149.42927432121462,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":1557.1627256787851,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      20,
+      34
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      45
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      39
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      24,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      34,
+      46
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      48,
+      51
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      53,
+      64
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      53,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      53,
+      69
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      94,
+      131
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      139,
+      144
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      139,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      159,
+      161
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      159,
+      161
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      160,
+      163
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      160,
+      163
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 124,
+     "lcp": 124,
+     "dcl": 0,
+     "load": 135
+    },
+    "cpu": 596.6160000000003,
+    "lt": [
+     [
+      "/services/landscape-design",
+      666,
+      79
+     ],
+     [
+      "Unattributable",
+      603,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      234
+     ],
+     [
+      "other",
+      215
+     ],
+     [
+      "scriptEvaluation",
+      73
+     ],
+     [
+      "paintCompositeRender",
+      28
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 124,
+     "si": 240,
+     "lastVisual": 2470
+    },
+    "tti": 2159.99,
+    "boot": [
+     [
+      "/services/landscape-design",
+      297,
+      11
+     ],
+     [
+      "Unattributable",
+      145,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      104,
+      31
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-113-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.4343,
+    "largest-contentful-paint": 2154.5857499999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.4343,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.71715,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":52.78676747123012,\"percent\":\"2%\"},{\"phase\":\"Render Delay\",\"timing\":1649.0818325287696,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      8,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      21,
+      27
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      35
+     ],
+     [
+      "/services.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      24,
+      36
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      40
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      45,
+      56
+     ],
+     [
+      "/services-data.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      12,
+      46,
+      57
+     ],
+     [
+      "/services.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      7,
+      49,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      50,
+      62
+     ],
+     [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 675'%3E%3C/svg%3E",
+      "Image",
+      "Low",
+      0,
+      89,
+      123
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      133,
+      135
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      133,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      153,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      153,
+      157
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      153,
+      158
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      154,
+      158
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129semibold\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 119,
+     "lcp": 119,
+     "dcl": 0,
+     "load": 128
+    },
+    "cpu": 568.6880000000007,
+    "lt": [
+     [
+      "/services/landscape-design",
+      650,
+      70
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      206
+     ],
+     [
+      "other",
+      206
+     ],
+     [
+      "scriptEvaluation",
+      62
+     ],
+     [
+      "parseHTML",
+      38
+     ],
+     [
+      "paintCompositeRender",
+      31
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ]
+    ],
+    "obs2": {
+     "fp": 119,
+     "si": 235,
+     "lastVisual": 2465
+    },
+    "tti": 2154.5857499999997,
+    "boot": [
+     [
+      "/services/landscape-design",
+      293,
+      11
+     ],
+     [
+      "Unattributable",
+      134,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      89,
+      32
+     ]
+    ]
+   },
+   "tries": 2
+  }
+ ]
+}
