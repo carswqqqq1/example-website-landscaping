@@ -1,0 +1,1824 @@
+{
+ "/process": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.987,
+    "largest-contentful-paint": 2327.974,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1207.987,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.9935,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":327.5681895412434,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1546.4123104587568,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      49
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      53
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      30,
+      55
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      30,
+      39
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      31,
+      51
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      43,
+      58
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      62,
+      71
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      67,
+      80
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      156,
+      159
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      180,
+      188
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      180,
+      190
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      180,
+      190
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      181,
+      190
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 168,
+     "lcp": 168,
+     "dcl": 0,
+     "load": 148
+    },
+    "cpu": 706.7080000000005,
+    "lt": [
+     [
+      "/process",
+      679,
+      73
+     ],
+     [
+      "Unattributable",
+      604,
+      70
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2424,
+      62
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      280
+     ],
+     [
+      "styleLayout",
+      238
+     ],
+     [
+      "scriptEvaluation",
+      85
+     ],
+     [
+      "scriptParseCompile",
+      41
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      26
+     ]
+    ],
+    "obs2": {
+     "fp": 168,
+     "si": 263,
+     "lastVisual": 2505
+    },
+    "tti": 2416.6639250000003,
+    "boot": [
+     [
+      "/process",
+      317,
+      14
+     ],
+     [
+      "Unattributable",
+      183,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      133,
+      60
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1210.3439,
+    "largest-contentful-paint": 2178.5158500000002,
+    "total-blocking-time": 6.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1210.3439,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.17195,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":49.78538962071087,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":438.7612101197359,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1234.7973002595536,\"percent\":\"57%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      36,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      52
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      72
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      40,
+      75
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      40,
+      50
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      43,
+      70
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      43,
+      64
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      55,
+      77
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      84,
+      93
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      87,
+      98
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      177,
+      181
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      198,
+      204
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      199,
+      204
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      199,
+      206
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      199,
+      204
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":605},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 177,
+     "lcp": 177,
+     "dcl": 0,
+     "load": 174
+    },
+    "cpu": 785.7880000000006,
+    "lt": [
+     [
+      "Unattributable",
+      605,
+      101
+     ],
+     [
+      "/process",
+      713,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2431,
+      63
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      366
+     ],
+     [
+      "styleLayout",
+      238
+     ],
+     [
+      "scriptEvaluation",
+      76
+     ],
+     [
+      "scriptParseCompile",
+      46
+     ],
+     [
+      "paintCompositeRender",
+      32
+     ],
+     [
+      "parseHTML",
+      28
+     ]
+    ],
+    "obs2": {
+     "fp": 177,
+     "si": 273,
+     "lastVisual": 2520
+    },
+    "tti": 2424.2043224999998,
+    "boot": [
+     [
+      "/process",
+      342,
+      14
+     ],
+     [
+      "Unattributable",
+      261,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      134,
+      50
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1207.2994,
+    "largest-contentful-paint": 2320.5987999999998,
+    "total-blocking-time": 3,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1207.2994,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.6497,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":33.948914707953236,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":323.0350864145941,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1509.9650988774524,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      46
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      34,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      59
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      35,
+      59
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      36,
+      57
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      38,
+      51
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      49,
+      64
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      67,
+      72
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      71,
+      77
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      157,
+      162
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      189,
+      195
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      190,
+      195
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      190,
+      198
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      190,
+      199
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 173,
+     "lcp": 173,
+     "dcl": 0,
+     "load": 148
+    },
+    "cpu": 745.5280000000005,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      81
+     ],
+     [
+      "/process",
+      692,
+      67
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2422,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      302
+     ],
+     [
+      "styleLayout",
+      242
+     ],
+     [
+      "scriptEvaluation",
+      77
+     ],
+     [
+      "parseHTML",
+      49
+     ],
+     [
+      "paintCompositeRender",
+      39
+     ],
+     [
+      "scriptParseCompile",
+      37
+     ]
+    ],
+    "obs2": {
+     "fp": 173,
+     "si": 269,
+     "lastVisual": 2514
+    },
+    "tti": 2408.7558350000004,
+    "boot": [
+     [
+      "/process",
+      366,
+      15
+     ],
+     [
+      "Unattributable",
+      209,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      122,
+      48
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.2706,
+    "largest-contentful-paint": 2323.5411999999997,
+    "total-blocking-time": 5.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.2706,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.1353,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":40.398092686800055,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":340.69522880641654,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1489.3125785067832,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      32,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      62
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      37,
+      63
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      37,
+      49
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      44,
+      62
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      45,
+      61
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      50,
+      63
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      73,
+      77
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      75,
+      87
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      168,
+      171
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      194,
+      200
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      194,
+      200
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      194,
+      200
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      194,
+      200
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 178,
+     "lcp": 178,
+     "dcl": 0,
+     "load": 159
+    },
+    "cpu": 698.2920000000006,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      75
+     ],
+     [
+      "/process",
+      687,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2419,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      274
+     ],
+     [
+      "styleLayout",
+      251
+     ],
+     [
+      "scriptEvaluation",
+      79
+     ],
+     [
+      "scriptParseCompile",
+      36
+     ],
+     [
+      "paintCompositeRender",
+      33
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 178,
+     "si": 274,
+     "lastVisual": 2517
+    },
+    "tti": 2410.9009149999997,
+    "boot": [
+     [
+      "/process",
+      342,
+      13
+     ],
+     [
+      "Unattributable",
+      194,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      131,
+      54
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1208.7408,
+    "largest-contentful-paint": 2177.1112000000003,
+    "total-blocking-time": 7,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1208.7408,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.3704,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":18.84955261509674,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":378.6241734601357,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1325.2670739247678,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      35,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      36,
+      65
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      36,
+      66
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      36,
+      48
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      37,
+      61
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      39,
+      60
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      51,
+      70
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      71,
+      78
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      77,
+      86
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      173,
+      178
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      189,
+      193
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      190,
+      194
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      191,
+      195
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      191,
+      196
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 172,
+     "lcp": 172,
+     "dcl": 0,
+     "load": 167
+    },
+    "cpu": 778.8960000000006,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      120
+     ],
+     [
+      "/process",
+      733,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2426,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      300
+     ],
+     [
+      "styleLayout",
+      286
+     ],
+     [
+      "scriptEvaluation",
+      86
+     ],
+     [
+      "scriptParseCompile",
+      44
+     ],
+     [
+      "parseHTML",
+      35
+     ],
+     [
+      "paintCompositeRender",
+      28
+     ]
+    ],
+    "obs2": {
+     "fp": 172,
+     "si": 265,
+     "lastVisual": 2510
+    },
+    "tti": 2420.75572,
+    "boot": [
+     [
+      "/process",
+      365,
+      13
+     ],
+     [
+      "Unattributable",
+      219,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      138,
+      51
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1208.4402,
+    "largest-contentful-paint": 2325.8804,
+    "total-blocking-time": 4.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1208.4402,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.2201,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":444.0898421401214,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1427.5704578598786,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      33,
+      49
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      71
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      34,
+      71
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      48
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      72
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      45,
+      62
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      50,
+      72
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      80,
+      87
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      82,
+      90
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      178,
+      180
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      203,
+      210
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      204,
+      209
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      204,
+      211
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      204,
+      210
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":604},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 186,
+     "lcp": 186,
+     "dcl": 0,
+     "load": 168
+    },
+    "cpu": 741.0560000000003,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      90
+     ],
+     [
+      "/process",
+      699,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2425,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      307
+     ],
+     [
+      "styleLayout",
+      225
+     ],
+     [
+      "scriptEvaluation",
+      93
+     ],
+     [
+      "parseHTML",
+      42
+     ],
+     [
+      "scriptParseCompile",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      36
+     ]
+    ],
+    "obs2": {
+     "fp": 186,
+     "si": 282,
+     "lastVisual": 2526
+    },
+    "tti": 2414.921555,
+    "boot": [
+     [
+      "/process",
+      348,
+      20
+     ],
+     [
+      "Unattributable",
+      217,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      138,
+      62
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-88-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.6119,
+    "largest-contentful-paint": 2323.2237999999998,
+    "total-blocking-time": 7,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.6119,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":488,\"left\":0,\"right\":412,\"width\":412,\"height\":488},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide7-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.30595,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":88.75504625418074,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":456.9533357859116,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1325.2094679599074,\"percent\":\"57%\"}]}]}",
+    "req": [
+     [
+      "/process",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      35,
+      54
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      39,
+      55
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "High",
+      16,
+      40,
+      75
+     ],
+     [
+      "/img/projects/slide7-768.avif",
+      "Image",
+      "High",
+      44,
+      40,
+      75
+     ],
+     [
+      "/fonts-home.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      40,
+      56
+     ],
+     [
+      "/styles.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      46,
+      74
+     ],
+     [
+      "/pages.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      49,
+      67
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      55,
+      75
+     ],
+     [
+      "/site-config.js?v=20261129semibold",
+      "Script",
+      "Low",
+      10,
+      82,
+      86
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      "Script",
+      "Low",
+      40,
+      82,
+      92
+     ],
+     [
+      "/fonts-late.min.css?v=20261129semibold",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      165,
+      167
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      192,
+      196
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      194,
+      197
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      195,
+      197
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      195,
+      197
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129semibold\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129semibold\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129semibold\",\"totalBytes\":1091,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 176,
+     "lcp": 176,
+     "dcl": 1,
+     "load": 157
+    },
+    "cpu": 679.5720000000001,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      82
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      2412,
+      64
+     ],
+     [
+      "/process",
+      693,
+      58
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      272
+     ],
+     [
+      "styleLayout",
+      236
+     ],
+     [
+      "scriptEvaluation",
+      82
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "paintCompositeRender",
+      32
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 176,
+     "si": 270,
+     "lastVisual": 2516
+    },
+    "tti": 2408.0297499999997,
+    "boot": [
+     [
+      "/process",
+      322,
+      13
+     ],
+     [
+      "Unattributable",
+      178,
+      5
+     ],
+     [
+      "/script.min.js?v=20261129semibold",
+      137,
+      57
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
