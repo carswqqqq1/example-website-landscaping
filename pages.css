@@ -891,3 +891,8 @@
 @media (min-width: 1001px) {
   .simple-page .fit-lg { max-width: var(--fit-lg); }
 }
+
+/* Phones get the 720px wide copy of the hero photo (set per page as --hero-bg-m) */
+@media (max-width: 700px) {
+  .page-hero__bg { background-image: var(--hero-bg-m) !important; }
+}
