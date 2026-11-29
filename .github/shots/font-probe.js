@@ -65,6 +65,13 @@ const WIDTHS = () => {
   return res;
 };
 
+const FACE = (family, weight, src, adj, asc, desc) => `@font-face{font-family:'${family}';font-style:normal;font-weight:${weight};src:${src};size-adjust:${adj}%;ascent-override:${asc}%;descent-override:${desc}%;line-gap-override:0%}`;
+const SERIF = "local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif')";
+const SANS = "local('Arial'), local('ArialMT'), local('Liberation Sans')";
+const CANDIDATES = [];
+for (const adj of [86.75, 87.0, 87.25, 87.5, 87.75, 88.0, 88.25, 88.5, 88.75, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
+for (const adj of [92.75, 93.25, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
+
 (async () => {
   const server = await serve(siteDir);
   const base = 'http://127.0.0.1:' + server.address().port;
@@ -84,7 +91,33 @@ const WIDTHS = () => {
         await page.waitForTimeout(1200);
         layouts[fonts] = await page.evaluate(COLLECT);
         if (fonts === 'web' && vp.name === '1440') report.widths[pagePath] = await page.evaluate(WIDTHS);
+        if (fonts === 'fallback') {
+          // Try other size-adjust values for the two fallback faces that carry most text.
+          for (const cand of CANDIDATES) {
+            await page.evaluate((css) => {
+              let tag = document.getElementById('__probe_faces');
+              if (!tag) { tag = document.createElement('style'); tag.id = '__probe_faces'; document.head.appendChild(tag); }
+              tag.textContent = css;
+            }, cand.css);
+            await page.evaluate(() => document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))));
+            await page.waitForTimeout(80);
+            const lay = await page.evaluate(COLLECT);
+            cand.score[pagePath + ' ' + vp.name] = { web: null, lay };
+          }
+          await page.evaluate(() => { const t = document.getElementById('__probe_faces'); if (t) t.remove(); });
+        }
         await ctx.close();
+      }
+      for (const cand of CANDIDATES) {
+        const entry = cand.score[pagePath + ' ' + vp.name];
+        let mism = 0, dh = 0, dhView = 0;
+        for (const k of Object.keys(layouts.web)) {
+          const a = entry.lay[k], b = layouts.web[k];
+          if (!a) continue;
+          if (a.lines !== b.lines) mism++;
+          const d = Math.abs(a.h - b.h); dh += d; if (b.top < vp.height) dhView += d;
+        }
+        cand.score[pagePath + ' ' + vp.name] = { mism, dh, dhView };
       }
       const diffs = [];
       for (const k of Object.keys(layouts.web)) {
@@ -95,6 +128,10 @@ const WIDTHS = () => {
       report.pages[pagePath][vp.name] = diffs;
     }
   }
+  report.candidates = CANDIDATES.map((c) => {
+    const vals = Object.values(c.score);
+    return { name: c.name, mism: vals.reduce((a, v) => a + v.mism, 0), dh: vals.reduce((a, v) => a + v.dh, 0), dhView: vals.reduce((a, v) => a + v.dhView, 0), perPage: c.score };
+  });
   await browser.close();
   server.close();
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
