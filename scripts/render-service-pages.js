@@ -8,7 +8,9 @@
    On pages whose head carries the load script that swaps in img[data-src]
    (see holdBack below), the photo band image is written held back until the
    load event, with a noscript copy, the same markup the page had by hand.
-   Run after editing services-data.js or services.js: npm run render:service-pages */
+   Run after editing services-data.js or services.js: npm run render:service-pages
+   npm run check:service-pages (part of check:all) runs the same render without writing
+   and fails if any services/*.html would change. */
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -61,6 +63,8 @@ function holdBack(html) {
   });
 }
 
+const checkOnly = process.argv.includes('--check');
+const stale = [];
 const files = fs.readdirSync(path.join(root, 'services')).filter((name) => name.endsWith('.html'));
 let rendered = 0;
 files.forEach((name) => {
@@ -98,7 +102,23 @@ files.forEach((name) => {
     page = page.slice(0, at) + '\n\n    <!-- service-band -->\n' + lines(band, 4) + '\n    <!-- /service-band -->' + page.slice(at);
   }
 
-  fs.writeFileSync(path.join(root, file), page);
   rendered += 1;
+  const committed = read(file);
+  if (page === committed) return;
+  if (!checkOnly) { fs.writeFileSync(path.join(root, file), page); return; }
+  const was = committed.split('\n');
+  const now = page.split('\n');
+  let line = 0;
+  while (line < was.length && was[line] === now[line]) line += 1;
+  stale.push(file + ' (first difference at line ' + (line + 1) + ')');
 });
-console.log('service page markup rendered into ' + rendered + ' pages');
+if (checkOnly) {
+  if (stale.length) {
+    console.error('Service pages differ from what render-service-pages.js would write:\n  ' + stale.join('\n  ') +
+      '\nRun npm run render:service-pages and commit the result, or edit services.js or services-data.js instead of the page.');
+    process.exit(1);
+  }
+  console.log('Service page check passed: ' + rendered + ' pages match render-service-pages.js.');
+} else {
+  console.log('service page markup rendered into ' + rendered + ' pages');
+}
