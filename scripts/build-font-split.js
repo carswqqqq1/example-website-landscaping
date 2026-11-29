@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Splits fonts.css into two sheets for the homepage, so only the two preloaded weights
-// (Alegreya 500 and Source Sans 3 400) can download before the first paint.
+// Splits fonts.css into two sheets, so on the pages that use them only the two preloaded
+// weights (Alegreya 500 and Source Sans 3 400) can download before the first paint.
 //
 //   fonts-home.css  the two preloaded faces, a placeholder for every other web font face,
-//                   and the matched fallback faces. Linked in the homepage head.
-//   fonts-late.css  every other web font face. The homepage adds it after the load event.
+//                   and the matched fallback faces. Linked in the head of the homepage,
+//                   about, portfolio, services and five service pages.
+//   fonts-late.css  every other web font face. Those pages add it after the load event.
 //
 // A placeholder has the same family, weight and style as the face it stands in for, but its
 // unicode-range covers one private use character that the site never prints, so it never
@@ -24,7 +25,7 @@ const ROOT = path.resolve(__dirname, '..');
 const SOURCE = path.join(ROOT, 'fonts.css');
 const LEAD = path.join(ROOT, 'fonts-home.css');
 const LATE = path.join(ROOT, 'fonts-late.css');
-// Must match the two <link rel="preload" as="font"> lines in index.html.
+// Must match the two <link rel="preload" as="font"> lines on every page that links fonts-home.css.
 const PRELOADED = new Set(['Alegreya|normal|500', 'Source Sans 3|normal|400']);
 const PLACEHOLDER_RANGE = 'U+E000';
 const HEADER = '/* Generated from fonts.css by scripts/build-font-split.js. Edit fonts.css and run npm run build:css. */\n';

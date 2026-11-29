@@ -51,7 +51,8 @@
   function extractImageId(item) {
     var image = item ? item.querySelector('img') : null;
     if (!image) return 'portfolio-style';
-    var src = image.currentSrc || image.getAttribute('src') || '';
+    // Grid photos keep their real file in data-src until the load event (see portfolio.html).
+    var src = image.getAttribute('data-src') || image.currentSrc || image.getAttribute('src') || '';
     var file = src.split('/').pop() || 'portfolio-style';
     return file;
   }
@@ -207,7 +208,7 @@
     if (!image) return;
 
     // The grid shows a small file; the preview loads the full-size one.
-    lightboxImg.src = image.getAttribute('src') || image.currentSrc || image.src;
+    lightboxImg.src = image.getAttribute('data-src') || image.getAttribute('src') || image.currentSrc || image.src;
     lightboxImg.alt = image.alt || 'Project image preview';
     lightboxType.textContent = item.dataset.type || 'Landscape Project';
     lightboxLocation.textContent = (item.dataset.location || 'Scottsdale / Phoenix Area') + ' \u00b7 Example project';
@@ -221,7 +222,7 @@
       return heading && /architectural grounds/i.test(heading.textContent || '');
     }) || items.find(function (item) {
       var image = item.querySelector('img');
-      var src = image ? String(image.getAttribute('src') || image.currentSrc || '') : '';
+      var src = image ? String(image.getAttribute('data-src') || image.getAttribute('src') || image.currentSrc || '') : '';
       return src.indexOf('fireplace-1280') >= 0;
     }) || items[0];
   }
