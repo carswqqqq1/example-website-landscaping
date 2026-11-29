@@ -1659,7 +1659,7 @@
       if (!img.hasAttribute('decoding')) {
         img.setAttribute('decoding', 'async');
       }
-      if (!img.hasAttribute('loading') && !img.closest('.nav__logo') && !img.classList.contains('nav__logo-img') && !img.classList.contains('hero__photo')) {
+      if (!img.hasAttribute('loading') && !img.closest('.nav__logo') && !img.classList.contains('nav__logo-img') && !img.classList.contains('hero__photo') && !img.classList.contains('inner-hero__photo')) {
         img.setAttribute('loading', 'lazy');
       }
     });
