@@ -1,0 +1,3631 @@
+{
+ "/services/fire-features": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1509.71325,
+    "largest-contentful-paint": 2866.1887500000003,
+    "total-blocking-time": 22,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1509.71325,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.23775,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":354.3891424131832,\"percent\":\"12%\"},{\"phase\":\"Render Delay\",\"timing\":2058.561857586817,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      22,
+      47
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      48
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      60
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      35,
+      60
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      42,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      47,
+      61
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      49,
+      64
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      49,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      60,
+      69
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      146
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      148
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      136,
+      148
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      153,
+      156
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 169,
+     "lcp": 169,
+     "dcl": 0,
+     "load": 187
+    },
+    "cpu": 805.5240000000001,
+    "lt": [
+     [
+      "/services/fire-features",
+      664,
+      83
+     ],
+     [
+      "/services/fire-features",
+      747,
+      81
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2716,
+      72
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      374
+     ],
+     [
+      "other",
+      202
+     ],
+     [
+      "scriptEvaluation",
+      106
+     ],
+     [
+      "scriptParseCompile",
+      70
+     ],
+     [
+      "parseHTML",
+      28
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 169,
+     "si": 273,
+     "lastVisual": 2495
+    },
+    "tti": 2866.1887500000003,
+    "boot": [
+     [
+      "/services/fire-features",
+      443,
+      11
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      150,
+      49
+     ],
+     [
+      "Unattributable",
+      137,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1900.1982000000003,
+    "largest-contentful-paint": 2868.5946,
+    "total-blocking-time": 63,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1900.1982000000003,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.0991,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":8.404980246656066,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":221.08193530101852,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2186.0085844523255,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      2,
+      5
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      30,
+      45
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      34,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      35,
+      64
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      56
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      36,
+      63
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      45,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      45,
+      61
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      46,
+      64
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      57,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      62,
+      73
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      93,
+      96
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      150
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      144,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      152
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      160,
+      163
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1053},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 193,
+     "lcp": 193,
+     "dcl": 0,
+     "load": 181
+    },
+    "cpu": 738.4080000000002,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2715,
+      113
+     ],
+     [
+      "Unattributable",
+      603,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      286
+     ],
+     [
+      "styleLayout",
+      258
+     ],
+     [
+      "scriptEvaluation",
+      86
+     ],
+     [
+      "parseHTML",
+      49
+     ],
+     [
+      "scriptParseCompile",
+      36
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 193,
+     "si": 317,
+     "lastVisual": 2501
+    },
+    "tti": 2868.5946,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      270,
+      48
+     ],
+     [
+      "/services/fire-features",
+      206,
+      10
+     ],
+     [
+      "Unattributable",
+      188,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1515.4918499999999,
+    "largest-contentful-paint": 2875.8197499999997,
+    "total-blocking-time": 48,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1515.4918499999999,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.16395,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":222.60223603096324,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2198.0535639690365,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      26,
+      43
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      58
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      51
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      33,
+      56
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      42,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      43,
+      63
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      43,
+      63
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      52,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      57,
+      70
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      98,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      145,
+      152
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      160,
+      164
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 185,
+     "lcp": 185,
+     "dcl": 0,
+     "load": 163
+    },
+    "cpu": 750.6840000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2726,
+      98
+     ],
+     [
+      "/services/fire-features",
+      694,
+      79
+     ],
+     [
+      "Unattributable",
+      605,
+      74
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      375
+     ],
+     [
+      "other",
+      232
+     ],
+     [
+      "scriptEvaluation",
+      64
+     ],
+     [
+      "paintCompositeRender",
+      30
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 185,
+     "si": 310,
+     "lastVisual": 2494
+    },
+    "tti": 2875.8197499999997,
+    "boot": [
+     [
+      "/services/fire-features",
+      343,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      206,
+      36
+     ],
+     [
+      "Unattributable",
+      157,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1658.78565,
+    "largest-contentful-paint": 2792.5713,
+    "total-blocking-time": 5.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1658.78565,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.92855,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":88.44856570800675,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":306.7297748294236,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1944.4644094625696,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      28,
+      44
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      29,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      50
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      35,
+      58
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      44,
+      64
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      46,
+      65
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      57,
+      68
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      57,
+      69
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      58,
+      74
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      115,
+      118
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      116,
+      118
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      116,
+      119
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      116,
+      120
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      115,
+      120
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      145,
+      147
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 149,
+     "lcp": 149,
+     "dcl": 0,
+     "load": 175
+    },
+    "cpu": 695.1240000000001,
+    "lt": [
+     [
+      "/services/fire-features",
+      622,
+      97
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2715,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      243
+     ],
+     [
+      "other",
+      235
+     ],
+     [
+      "scriptEvaluation",
+      83
+     ],
+     [
+      "scriptParseCompile",
+      73
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 149,
+     "si": 258,
+     "lastVisual": 2489
+    },
+    "tti": 2800.0713000000005,
+    "boot": [
+     [
+      "/services/fire-features",
+      300,
+      10
+     ],
+     [
+      "Unattributable",
+      166,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      127,
+      47
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1514.48205,
+    "largest-contentful-paint": 2878.9641,
+    "total-blocking-time": 57,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1514.48205,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.82735,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":8.725194876991111,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":203.6722445474648,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":2211.739310575544,\"percent\":\"77%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      30,
+      44
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      60
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      44
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      55
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      32,
+      55
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      44,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      45,
+      64
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      46,
+      65
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      55,
+      66
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      60,
+      71
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      96,
+      99
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      151
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      146,
+      151
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      146,
+      152
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      161,
+      163
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 193,
+     "lcp": 193,
+     "dcl": 0,
+     "load": 162
+    },
+    "cpu": 774.1040000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2724,
+      107
+     ],
+     [
+      "Unattributable",
+      605,
+      80
+     ],
+     [
+      "/services/fire-features",
+      702,
+      65
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      373
+     ],
+     [
+      "other",
+      227
+     ],
+     [
+      "scriptEvaluation",
+      70
+     ],
+     [
+      "parseHTML",
+      38
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "paintCompositeRender",
+      32
+     ]
+    ],
+    "obs2": {
+     "fp": 193,
+     "si": 317,
+     "lastVisual": 2500
+    },
+    "tti": 2878.9641,
+    "boot": [
+     [
+      "/services/fire-features",
+      335,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      222,
+      41
+     ],
+     [
+      "Unattributable",
+      162,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1507.1993999999997,
+    "largest-contentful-paint": 2861.999,
+    "total-blocking-time": 48,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1507.1993999999997,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.3998,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":272.6320163213983,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":2136.9671836786015,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      25,
+      45
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      46
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      56
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      55
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      32,
+      55
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      45,
+      64
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      47,
+      67
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      47,
+      67
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      56,
+      68
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      60,
+      71
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      98,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      150
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      146,
+      153
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      146,
+      153
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      146,
+      153
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      157,
+      160
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 183,
+     "lcp": 183,
+     "dcl": 0,
+     "load": 161
+    },
+    "cpu": 758.1720000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2712,
+      98
+     ],
+     [
+      "/services/fire-features",
+      676,
+      89
+     ],
+     [
+      "Unattributable",
+      602,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      397
+     ],
+     [
+      "other",
+      218
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      27
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 183,
+     "si": 308,
+     "lastVisual": 2491
+    },
+    "tti": 2861.999,
+    "boot": [
+     [
+      "/services/fire-features",
+      362,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      204,
+      40
+     ],
+     [
+      "Unattributable",
+      149,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-109-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1508.3182499999998,
+    "largest-contentful-paint": 2863.8637499999995,
+    "total-blocking-time": 58,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1508.3182499999998,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/firepit-768.avif\\\" width=\\\"1600\\\" height=\\\"900\\\" alt=\\\"Round stone fire pit on a travertine patio beside a pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Round stone fire pit on a travertine patio beside a pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.77275,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":226.70578601530144,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2184.385213984698,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/fire-features",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      28,
+      44
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      48
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      43
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      30,
+      49
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      30,
+      49
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      44,
+      54
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      54
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      44,
+      55
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      50,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      60
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      96,
+      98
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      149
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      151
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      144,
+      152
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "Low",
+      17,
+      157,
+      159
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 187,
+     "lcp": 187,
+     "dcl": 0,
+     "load": 164
+    },
+    "cpu": 775.872,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2714,
+      108
+     ],
+     [
+      "/services/fire-features",
+      693,
+      67
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      351
+     ],
+     [
+      "other",
+      251
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      50
+     ],
+     [
+      "scriptParseCompile",
+      32
+     ],
+     [
+      "paintCompositeRender",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 187,
+     "si": 311,
+     "lastVisual": 2493
+    },
+    "tti": 2863.8637499999995,
+    "boot": [
+     [
+      "/services/fire-features",
+      357,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      226,
+      41
+     ],
+     [
+      "Unattributable",
+      151,
+      4
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ],
+ "/xeriscape-vs-turf-arizona": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.21135,
+    "largest-contentful-paint": 2800.2818,
+    "total-blocking-time": 42,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.21135,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.07045,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":33.12238018397551,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":409.6002580809337,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1905.4887117350909,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      44
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      31,
+      58
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      51
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      37,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      42,
+      53
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      44,
+      61
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      132
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      132
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      128,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      133
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 0,
+     "load": 145
+    },
+    "cpu": 650.916,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2708,
+      92
+     ],
+     [
+      "Unattributable",
+      602,
+      83
+     ],
+     [
+      "/xeriscape-vs-turf-arizona",
+      700,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      296
+     ],
+     [
+      "other",
+      228
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ],
+     [
+      "parseHTML",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 319,
+     "lastVisual": 2498
+    },
+    "tti": 2800.2818000000007,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      272,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      191,
+      43
+     ],
+     [
+      "Unattributable",
+      161,
+      6
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.8505,
+    "largest-contentful-paint": 2790.134,
+    "total-blocking-time": 31,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.8505,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2835,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":464.93961365532357,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1872.9108863446763,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      51
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      26,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      50
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      44
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      31,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      37,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      48,
+      61
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      115,
+      120
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      116,
+      121
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      117,
+      123
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      124
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 175,
+     "lcp": 175,
+     "dcl": 0,
+     "load": 131
+    },
+    "cpu": 617.524,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2709,
+      81
+     ],
+     [
+      "Unattributable",
+      602,
+      66
+     ],
+     [
+      "/xeriscape-vs-turf-arizona",
+      693,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      263
+     ],
+     [
+      "other",
+      209
+     ],
+     [
+      "scriptEvaluation",
+      58
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 175,
+     "si": 309,
+     "lastVisual": 2488
+    },
+    "tti": 2790.134,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      271,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      179,
+      42
+     ],
+     [
+      "Unattributable",
+      142,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1661.1411,
+    "largest-contentful-paint": 2800.8548,
+    "total-blocking-time": 36,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1661.1411,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.7137,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":25.090895782611597,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":296.0165965573426,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":2026.0336076600458,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      51
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      33,
+      53
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      53
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      51
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      47,
+      54
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      51,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      52,
+      62
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      124,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      124,
+      133
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      124,
+      133
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      125,
+      133
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 196,
+     "lcp": 196,
+     "dcl": 0,
+     "load": 140
+    },
+    "cpu": 643.152,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2715,
+      86
+     ],
+     [
+      "Unattributable",
+      604,
+      83
+     ],
+     [
+      "/xeriscape-vs-turf-arizona",
+      698,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      296
+     ],
+     [
+      "other",
+      235
+     ],
+     [
+      "scriptEvaluation",
+      49
+     ],
+     [
+      "paintCompositeRender",
+      23
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "scriptParseCompile",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 196,
+     "si": 332,
+     "lastVisual": 2510
+    },
+    "tti": 2800.8548,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      275,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      181,
+      34
+     ],
+     [
+      "Unattributable",
+      157,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.01305,
+    "largest-contentful-paint": 2806.0174,
+    "total-blocking-time": 48,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.01305,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.00435,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":64.05879975001102,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":423.54515433975314,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1866.409095910236,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      31,
+      45
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      35,
+      64
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      43
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      63
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      36,
+      63
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      43,
+      59
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      45,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      46,
+      65
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      129,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      135
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      135
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      136
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 194,
+     "lcp": 194,
+     "dcl": 0,
+     "load": 142
+    },
+    "cpu": 648.9840000000002,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2708,
+      98
+     ],
+     [
+      "/xeriscape-vs-turf-arizona",
+      659,
+      78
+     ],
+     [
+      "Unattributable",
+      602,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      339
+     ],
+     [
+      "other",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "paintCompositeRender",
+      27
+     ],
+     [
+      "scriptParseCompile",
+      20
+     ],
+     [
+      "parseHTML",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 194,
+     "si": 330,
+     "lastVisual": 2508
+    },
+    "tti": 2806.0174,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      300,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      203,
+      50
+     ],
+     [
+      "Unattributable",
+      121,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1507.2924,
+    "largest-contentful-paint": 2620.1539999999995,
+    "total-blocking-time": 8,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1507.2924,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.4308,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":258.58044883862783,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1909.1427511613717,\"percent\":\"73%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      29
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      23,
+      48
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      28,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      29,
+      51
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      29,
+      56
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      89,
+      94
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      89,
+      94
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      90,
+      94
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      125,
+      128
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":752},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 125,
+     "lcp": 181,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 635.7240000000004,
+    "lt": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      708,
+      73
+     ],
+     [
+      "Unattributable",
+      602,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2562,
+      58
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      235
+     ],
+     [
+      "styleLayout",
+      224
+     ],
+     [
+      "parseHTML",
+      65
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "scriptParseCompile",
+      33
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 125,
+     "si": 289,
+     "lastVisual": 2471
+    },
+    "tti": 2620.1539999999995,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      329,
+      7
+     ],
+     [
+      "Unattributable",
+      149,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      123,
+      44
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.84,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1663.22775,
+    "largest-contentful-paint": 2767.6369999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1663.22775,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.40925,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":67.54087944954273,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":504.7753467550016,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1740.9115237954554,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      29,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      53
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      32,
+      63
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      45
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      35,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      58
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      48,
+      62
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      48,
+      64
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      54,
+      68
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      103,
+      108
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      103,
+      108
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      129,
+      132
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 135,
+     "lcp": 173,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 619.0799999999999,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      84
+     ],
+     [
+      "/xeriscape-vs-turf-arizona",
+      733,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2718,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      270
+     ],
+     [
+      "styleLayout",
+      219
+     ],
+     [
+      "scriptEvaluation",
+      61
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 135,
+     "si": 292,
+     "lastVisual": 2463
+    },
+    "tti": 2767.6369999999997,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      328,
+      7
+     ],
+     [
+      "Unattributable",
+      161,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      106,
+      45
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-87-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1660.7732999999998,
+    "largest-contentful-paint": 2624.3644000000004,
+    "total-blocking-time": 8.204450000000179,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1660.7732999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.5911,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":111.7510953433723,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":392.77219979572124,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1666.2500048609068,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      41
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      32,
+      55
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      32,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      47
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      33,
+      50
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      39,
+      51
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      41,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      62
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      101,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      102,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      111
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      138
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 153,
+     "lcp": 153,
+     "dcl": 0,
+     "load": 150
+    },
+    "cpu": 597.9960000000002,
+    "lt": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      665,
+      79
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2568,
+      60
+     ],
+     [
+      "Unattributable",
+      604,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      234
+     ],
+     [
+      "styleLayout",
+      213
+     ],
+     [
+      "scriptEvaluation",
+      81
+     ],
+     [
+      "scriptParseCompile",
+      33
+     ],
+     [
+      "parseHTML",
+      19
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 153,
+     "si": 291,
+     "lastVisual": 2480
+    },
+    "tti": 2626.3395050000004,
+    "boot": [
+     [
+      "/xeriscape-vs-turf-arizona",
+      274,
+      7
+     ],
+     [
+      "Unattributable",
+      168,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      126,
+      66
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
