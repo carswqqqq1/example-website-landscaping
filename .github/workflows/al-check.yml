@@ -17,7 +17,7 @@ jobs:
       - run: |
           npm install --no-save --no-audit --no-fund playwright@1.61.0
           npx playwright install --with-deps chromium
-      - run: PAGES=/outdoor-kitchen-planning-arizona,/project-planning-checklist,/thank-you node .github/shots/confirm.js . docs/screenshots/after-load/confirm.json
+      - run: node .github/shots/dom-dump.js . docs/screenshots/after-load/dom.json
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
