@@ -97,11 +97,11 @@
         },
         {
           src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          alt: 'Paver patio with a dining set, grill and string lights at dusk',
           width: 1000,
           height: 668,
           chip: 'Outdoor Living',
-          label: 'Pergola & Outdoor Kitchen'
+          label: 'Patio Dining & Grill'
         },
         {
           src: 'img/projects/after-29.jpg',
@@ -232,11 +232,11 @@
         },
         {
           src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          alt: 'Paver patio with a dining set, grill and string lights at dusk',
           width: 1000,
           height: 668,
           chip: 'Patio',
-          label: 'Paver Patio & Kitchen'
+          label: 'Paver Patio & Grill'
         },
         {
           src: 'img/projects/after-30.jpg',
@@ -335,11 +335,11 @@
       gallery: [
         {
           src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          alt: 'Paver patio with a dining set, grill and string lights at dusk',
           width: 1000,
           height: 668,
           chip: 'Kitchen',
-          label: 'Pergola Kitchen'
+          label: 'Grill & Dining Patio'
         },
         {
           src: 'img/projects/fireplace.jpg',
@@ -359,11 +359,11 @@
         },
         {
           src: 'img/projects/fireplace-vertical.jpg',
-          alt: 'Fireplace lounge on a covered travertine patio',
+          alt: 'Patio lounge with a fire pit under an awning at twilight',
           width: 620,
           height: 700,
           chip: 'Lounge',
-          label: 'Fireplace Lounge'
+          label: 'Fire Pit Lounge'
         }
       ]
     },
@@ -462,11 +462,11 @@
         },
         {
           src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          alt: 'Paver patio with a dining set, grill and string lights at dusk',
           width: 1000,
           height: 668,
           chip: 'String Lights',
-          label: 'String-Lit Pergola'
+          label: 'String-Lit Patio'
         },
         {
           src: 'img/projects/slide3.webp',
@@ -480,7 +480,7 @@
     },
     {
       slug: 'pergola-shade',
-      heroImage: 'img/projects/shade-structure.jpg',
+      heroImage: 'img/projects/pergola-lights.jpg',
       path: '/services/pergola-shade',
       navLabel: 'Pergola & Shade',
       title: 'Pergola & Shade Structures',
@@ -556,12 +556,12 @@
       ],
       gallery: [
         {
-          src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          src: 'img/projects/pergola-lights.jpg',
+          alt: 'Wood pergola with string lights over a patio',
           width: 1000,
           height: 668,
           chip: 'Pergola',
-          label: 'Pergola Kitchen & Lounge'
+          label: 'String-Lit Pergola'
         },
         {
           src: 'img/projects/fireplace.jpg',
@@ -573,11 +573,11 @@
         },
         {
           src: 'img/projects/fireplace-vertical.jpg',
-          alt: 'Fireplace lounge on a covered travertine patio',
+          alt: 'Patio lounge with a fire pit under an awning at twilight',
           width: 620,
           height: 700,
           chip: 'Covered Lounge',
-          label: 'Fireplace Lounge'
+          label: 'Fire Pit Lounge'
         },
         {
           src: 'img/projects/slide1.webp',
@@ -683,11 +683,11 @@
         },
         {
           src: 'img/projects/fireplace-vertical.jpg',
-          alt: 'Fireplace lounge on a covered travertine patio',
+          alt: 'Patio lounge with a fire pit under an awning at twilight',
           width: 620,
           height: 700,
           chip: 'Detail',
-          label: 'Fireplace Lounge'
+          label: 'Fire Pit Lounge'
         },
         {
           src: 'img/projects/slide3.webp',
@@ -940,8 +940,8 @@
           label: 'Turf & Gravel Island'
         },
         {
-          src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          src: 'img/projects/turf-patio.jpg',
+          alt: 'Backyard lawn and paver patio with a pergola frame',
           width: 1000,
           height: 668,
           chip: 'Turf',
@@ -1082,8 +1082,8 @@
           label: 'Poolside Planting'
         },
         {
-          src: 'img/projects/shade-structure.jpg',
-          alt: 'Pergola with string lights over an outdoor kitchen, paver patio and turf',
+          src: 'img/projects/turf-patio.jpg',
+          alt: 'Backyard lawn and paver patio with a pergola frame',
           width: 1000,
           height: 668,
           chip: 'Turf',
