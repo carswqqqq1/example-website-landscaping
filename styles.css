@@ -7787,3 +7787,80 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   .cost-expectations__grid .cost-card { grid-template-columns: 1fr; padding: 1rem 0; }
 }
 .reviews__proof { text-align: left; justify-content: flex-start; }
+
+/* De-AI pass 2: labels in sentence case, no wide tracking */
+.eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.btn{text-transform:none;letter-spacing:0;}
+.text-link{text-transform:none;letter-spacing:0;}
+.nav__mobile-call{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.nav__call-label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.nav__cta{text-transform:none;letter-spacing:0;}
+.nav__overlay-kicker{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.nav__overlay-link{text-transform:none;letter-spacing:0;}
+.nav__overlay-action{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.hero__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.hero-stat p{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.hero-stat__cta{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.trust-bar__item h3{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.estimate-route__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.estimate-route__cta{text-transform:none;letter-spacing:0;}
+.about__badge span{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.featured-project__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.before-after__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.portfolio__tag{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.reviews__badge{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.review-card::before{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.review-page-proof__snapshot{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.review-page-proof__stat span{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.areas__local-links a{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.trust-assets__card a{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.recent-project__chip{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.recent-project__cta{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.search-intent__links a{text-transform:none;letter-spacing:0;}
+.fit-card__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.fit-card__action{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.lead-tier__btn{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.cost-card__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.ticket-panel__title{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.response-promise__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.contact__quote strong{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.field-required{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.footer__col .footer__heading{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.footer__bottom .footer__sample-label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.sticky-bar__phone-label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.consult-drawer__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.consult-drawer__trust-row span{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.consult-drawer__details summary{text-transform:none;letter-spacing:0;}
+.consult-drawer__context strong{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.nav__wordmark-sub{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.lead-mail__chrome p{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.lead-mail__tag{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.lead-mail__rows dt{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+
+/* De-AI pass 2: one motion moment (the hero entrance). Content is in place on load. */
+.reveal,
+.reveal[class*="reveal--"] {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  clip-path: none !important;
+  transition: none !important;
+}
+.reveal--sweep, .reveal--mask-up { clip-path: none !important; }
+.scroll-top, .hero__scroll { animation: none !important; }
+.hero__badge, .about__badge, [class*="float"] { animation: none; }
+.btn--solid:hover { animation: none; }
+
+/* De-AI pass 2: no frosted glass on the mobile menu, sticky bar or drawer */
+.nav__overlay,
+.hero__fit-note,
+.hero-stat,
+.sticky-bar,
+.consult-drawer__backdrop {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.nav__overlay { background: rgba(14, 22, 16, .94); }
+.sticky-bar { background: #fff; }
+.consult-drawer__backdrop { background: rgba(8, 12, 10, .72); }
+.lead-mail__chrome { display: none; }

@@ -1102,10 +1102,9 @@
   ];
 
   window.SERVICE_PROOF_ITEMS = [
-    { label: 'Free on-site estimates', icon: 'shield' },
-    { label: 'Outdoor Living Focus', icon: 'projects' },
-    { label: 'Design to Build', icon: 'plan' },
-    { label: 'Reply Within One Business Day', icon: 'clock' }
+    { label: 'Free on-site estimates' },
+    { label: 'Written scope before work starts' },
+    { label: 'Reply within one business day' }
   ];
 
   window.getServiceBySlug = function getServiceBySlug(slug) {

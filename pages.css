@@ -901,3 +901,35 @@
   .topic-list li { grid-template-columns: 1fr; padding: 1rem 0; }
   .topic-list li a { grid-column: 1; }
 }
+
+/* De-AI pass 2: labels in sentence case, no wide tracking */
+.local-proof__label, .local-proof__meta{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.conversion-guide__label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.topic-list li a{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.comparison-table th{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.resource-gate__form .form-field label{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.comparison-table--stack td::before{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+
+/* De-AI pass 2: text-only card trios become ruled rows */
+.page-grid--thirds:not(:has(.page-card__media)) {
+  display: block;
+  border-top: 1px solid #e4d9c8;
+}
+.page-grid > .page-card:not(:has(.page-card__media)) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: .35rem 2.5rem;
+  align-items: baseline;
+  padding: 1.15rem 0;
+  border: 0;
+  border-bottom: 1px solid #e4d9c8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.page-grid > .page-card:not(:has(.page-card__media)) .page-card__body { display: contents; padding: 0; }
+.page-grid > .page-card:not(:has(.page-card__media)) h3 { margin: 0; }
+.page-grid > .page-card:not(:has(.page-card__media)) p { margin: 0; max-width: 62ch; }
+@media (max-width: 700px) {
+  .page-grid > .page-card:not(:has(.page-card__media)) { grid-template-columns: 1fr; padding: 1rem 0; }
+}
