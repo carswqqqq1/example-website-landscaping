@@ -7696,3 +7696,134 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   }
   .hero--split .hero__photo { border-radius: 0; object-position: 50% 60%; }
 }
+
+/* ----- Before and after comparison (homepage, under the hero) ----- */
+.compare-section {
+  background: var(--paper);
+  padding-block: var(--dp-section);
+  border-bottom: 1px solid var(--dp-line);
+}
+.compare-section__header {
+  max-width: 40rem;
+  margin: 0 auto clamp(1.75rem, 3.5vw, 2.5rem);
+  text-align: center;
+}
+.compare-section__header .section-title { margin-top: .25rem; }
+.compare-section__sub {
+  margin-top: .875rem;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--dp-ink-soft);
+}
+.compare { margin: 0 auto; max-width: 980px; }
+.compare__frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--dp-radius);
+  background: #dcc6a6;
+  box-shadow: var(--shadow-md);
+  cursor: ew-resize;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.compare__frame.is-dragging { touch-action: none; }
+.compare__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.compare__before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 50% 0 0);
+  -webkit-clip-path: inset(0 50% 0 0);
+}
+.compare__tag {
+  position: absolute;
+  top: .875rem;
+  z-index: 2;
+  padding: .3rem .6rem;
+  border-radius: 6px;
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--white);
+  pointer-events: none;
+}
+.compare__tag--before { left: .875rem; background: rgba(20,20,20,.78); }
+.compare__tag--after { right: .875rem; background: rgba(16,45,34,.88); }
+.compare__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: 3;
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--white);
+  box-shadow: 0 0 0 1px rgba(0,0,0,.12);
+  pointer-events: none;
+}
+.compare__handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-radius: 50%;
+  background: var(--green-dark);
+  border: 3px solid var(--white);
+  box-shadow: 0 2px 10px rgba(0,0,0,.25);
+}
+.compare__handle::before,
+.compare__handle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 0;
+  height: 0;
+  margin-top: -6px;
+  border-block: 6px solid transparent;
+}
+.compare__handle::before { left: 8px; border-right: 7px solid var(--white); }
+.compare__handle::after { right: 8px; border-left: 7px solid var(--white); }
+/* The real control is a native range input: keyboard and screen readers use it, the pointer drags the frame. */
+.compare__range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.compare__frame:has(.compare__range:focus-visible),
+.compare__frame.is-focused {
+  outline: 3px solid var(--green-mid);
+  outline-offset: 3px;
+}
+.compare__frame:has(.compare__range:focus-visible) .compare__handle,
+.compare__frame.is-focused .compare__handle {
+  box-shadow: 0 0 0 4px rgba(255,255,255,.6), 0 0 0 7px var(--green-mid);
+}
+.compare__note {
+  margin-top: .75rem;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  text-align: center;
+}
+@media (max-width: 700px) {
+  .compare__frame { aspect-ratio: 4 / 3; border-radius: 10px; }
+  .compare__tag { top: .625rem; font-size: .75rem; }
+  .compare__tag--before { left: .625rem; }
+  .compare__tag--after { right: .625rem; }
+  .compare-section__sub { font-size: 1rem; }
+}

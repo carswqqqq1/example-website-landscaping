@@ -4169,6 +4169,99 @@
     updateBeforeAfter();
   });
 
+  /* ---- BEFORE / AFTER COMPARE (homepage) ----
+     A native range input is the control for keyboard and screen readers.
+     Mouse and pen drag right away. Touch drags only after a sideways move,
+     so a vertical swipe still scrolls the page. */
+  document.querySelectorAll('[data-compare]').forEach(function (compare) {
+    var frame = compare.querySelector('[data-compare-frame]');
+    var range = compare.querySelector('[data-compare-range]');
+    var before = compare.querySelector('[data-compare-before]');
+    var line = compare.querySelector('[data-compare-line]');
+    if (!frame || !range || !before || !line) return;
+    var pointerId = null;
+    var startX = 0;
+    var startY = 0;
+    var dragging = false;
+
+    function render() {
+      var value = Math.max(0, Math.min(100, Number(range.value)));
+      var clip = 'inset(0 ' + (100 - value) + '% 0 0)';
+      before.style.clipPath = clip;
+      before.style.webkitClipPath = clip;
+      line.style.left = value + '%';
+      range.setAttribute('aria-valuetext', Math.round(value) + ' percent before, ' + Math.round(100 - value) + ' percent after');
+    }
+
+    function setFromX(clientX) {
+      var rect = frame.getBoundingClientRect();
+      if (!rect.width) return;
+      range.value = String(Math.round(((clientX - rect.left) / rect.width) * 100));
+      render();
+    }
+
+    function beginDrag(event) {
+      dragging = true;
+      frame.classList.add('is-dragging');
+      try { frame.setPointerCapture(event.pointerId); } catch (err) {}
+      setFromX(event.clientX);
+    }
+
+    frame.addEventListener('pointerdown', function (event) {
+      if (event.button !== undefined && event.button > 0) return;
+      pointerId = event.pointerId;
+      startX = event.clientX;
+      startY = event.clientY;
+      if (event.pointerType !== 'touch') {
+        event.preventDefault();
+        beginDrag(event);
+      }
+    });
+
+    frame.addEventListener('pointermove', function (event) {
+      if (event.pointerId !== pointerId) return;
+      if (!dragging) {
+        var dx = Math.abs(event.clientX - startX);
+        var dy = Math.abs(event.clientY - startY);
+        if (dx > 8 && dx > dy) beginDrag(event);
+        else if (dy > 8) pointerId = null;
+        return;
+      }
+      event.preventDefault();
+      setFromX(event.clientX);
+    });
+
+    function endDrag(event) {
+      if (event.pointerId !== pointerId) return;
+      if (!dragging && event.type === 'pointerup' && event.pointerType === 'touch') setFromX(event.clientX);
+      dragging = false;
+      pointerId = null;
+      frame.classList.remove('is-dragging');
+    }
+    frame.addEventListener('pointerup', endDrag);
+    frame.addEventListener('pointercancel', endDrag);
+
+    range.addEventListener('keydown', function (event) {
+      var step = event.shiftKey ? 10 : 5;
+      var value = Number(range.value);
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowDown') value -= step;
+      else if (event.key === 'ArrowRight' || event.key === 'ArrowUp') value += step;
+      else return;
+      event.preventDefault();
+      range.value = String(Math.max(0, Math.min(100, value)));
+      render();
+    });
+    range.addEventListener('input', render);
+    range.addEventListener('focus', function () {
+      var visible = true;
+      try { visible = range.matches(':focus-visible'); } catch (err) {}
+      if (visible) frame.classList.add('is-focused');
+    });
+    range.addEventListener('blur', function () { frame.classList.remove('is-focused'); });
+    frame.addEventListener('click', function () { range.focus({ preventScroll: true }); });
+    render();
+  });
+
   /* ---- SCROLL REVEAL ---- */
   function assignRevealVariants() {
     var selectors = [
