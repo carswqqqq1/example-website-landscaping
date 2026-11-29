@@ -4169,6 +4169,49 @@
     updateBeforeAfter();
   });
 
+  /* ---- HOW WE BUILD YOUR YARD ----
+     Static steps by default. With motion allowed, pin one drawing and add a
+     layer for each step that reaches the middle of the screen. */
+  (function () {
+    var build = document.querySelector('[data-build]');
+    if (!build || !('IntersectionObserver' in window)) return;
+    var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var steps = build.querySelectorAll('[data-build-step]');
+    var layers = build.querySelectorAll('[data-build-layer]');
+    var observer = null;
+
+    function show(stage) {
+      layers.forEach(function (layer) {
+        layer.classList.toggle('is-on', Number(layer.getAttribute('data-build-layer')) <= stage);
+      });
+      steps.forEach(function (step) {
+        step.classList.toggle('is-current', Number(step.getAttribute('data-build-step')) === stage);
+      });
+    }
+
+    function start() {
+      build.classList.add('build--live');
+      show(1);
+      observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) show(Number(entry.target.getAttribute('data-build-step')));
+        });
+      }, { rootMargin: '-45% 0px -45% 0px' });
+      steps.forEach(function (step) { observer.observe(step); });
+    }
+
+    function stop() {
+      if (observer) observer.disconnect();
+      observer = null;
+      build.classList.remove('build--live');
+    }
+
+    if (!motion.matches) start();
+    var onChange = function () { if (motion.matches) stop(); else if (!observer) start(); };
+    if (motion.addEventListener) motion.addEventListener('change', onChange);
+    else if (motion.addListener) motion.addListener(onChange);
+  })();
+
   /* ---- SCROLL REVEAL ---- */
   function assignRevealVariants() {
     var selectors = [

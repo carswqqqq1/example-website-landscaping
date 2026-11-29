@@ -228,7 +228,10 @@ htmlFiles.forEach((file) => {
       return;
     }
 
-    if (!alt) failures.push(`${file}: image ${src} is missing alt text`);
+    // An empty alt is allowed only on a layer that is marked decorative on purpose
+    // (role="presentation" with alt=""), like the stacked drawing layers on the homepage.
+    const isDecorative = /\salt=""/i.test(tag) && /\srole="presentation"/i.test(tag);
+    if (!alt && !isDecorative) failures.push(`${file}: image ${src} is missing alt text`);
     if (!width || !height) failures.push(`${file}: image ${src} is missing width/height`);
     if (!localAssetExists(src, file)) failures.push(`${file}: image src points to missing asset ${src}`);
 

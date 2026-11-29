@@ -1,0 +1,40 @@
+name: Build steps screenshots (temporary)
+
+# Temporary helper: takes 390 and 1440 build steps screenshots with
+# Playwright's Chromium and commits them to docs/screenshots. Removed before review.
+on:
+  push:
+    branches: [claude/project-thread-r551in-build-steps]
+    paths-ignore:
+      - 'docs/screenshots/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-shots-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - name: Take screenshots
+        run: node .github/shots/build-shots.js . docs/screenshots/build-steps
+      - name: Commit screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/build-steps
+          git commit -m "Build screenshots for $(git rev-parse --short HEAD)" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
