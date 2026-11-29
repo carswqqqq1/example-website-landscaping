@@ -1,0 +1,3581 @@
+{
+ "/ahwatukee-landscape-design": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.97,
+     "w": 25,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.8877,
+    "largest-contentful-paint": 2006.7753999999998,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.8877,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.94385,\"percent\":\"23%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":355.63202642122553,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1198.1995235787742,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      30
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      33
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      23,
+      45
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      38
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      45
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      49,
+      54
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      49,
+      57
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      114,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      135,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      141
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      136,
+      142
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      136,
+      142
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 115,
+     "lcp": 115,
+     "dcl": 0,
+     "load": 110
+    },
+    "cpu": 490.3760000000005,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      207
+     ],
+     [
+      "styleLayout",
+      163
+     ],
+     [
+      "scriptEvaluation",
+      61
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ],
+     [
+      "parseHTML",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 115,
+     "si": 235,
+     "lastVisual": 2443
+    },
+    "tti": 2006.7754,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      227,
+      10
+     ],
+     [
+      "Unattributable",
+      137,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      95,
+      44
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1657.99905,
+    "largest-contentful-paint": 2634.33175,
+    "total-blocking-time": 21,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1657.99905,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.66635,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":24.02240998323839,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":422.7745761319782,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1734.8684138847832,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      38
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      28,
+      54
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      53
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      54
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      59,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      60,
+      66
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      114,
+      118
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      134
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      132,
+      135
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      134
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":753},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 159,
+     "lcp": 159,
+     "dcl": 0,
+     "load": 111
+    },
+    "cpu": 488.55600000000067,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2563,
+      71
+     ],
+     [
+      "Unattributable",
+      603,
+      70
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      223
+     ],
+     [
+      "styleLayout",
+      153
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "parseHTML",
+      18
+     ],
+     [
+      "paintCompositeRender",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 159,
+     "si": 277,
+     "lastVisual": 2471
+    },
+    "tti": 2634.33175,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      160,
+      12
+     ],
+     [
+      "Unattributable",
+      156,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      148,
+      38
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1202.3341,
+    "largest-contentful-paint": 2163.50115,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1202.3341,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.16705,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":44.12479755940717,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":225.83479542775672,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1442.3745070128361,\"percent\":\"67%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      33
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      28,
+      41
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      37
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      40
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      43,
+      48
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      45,
+      56
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      122,
+      123
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      142,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      145
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      142,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      142,
+      145
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":301},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":601},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":151}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 125,
+     "lcp": 125,
+     "dcl": 0,
+     "load": 110
+    },
+    "cpu": 483.29200000000014,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2556,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      176
+     ],
+     [
+      "styleLayout",
+      166
+     ],
+     [
+      "scriptEvaluation",
+      79
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ],
+     [
+      "parseHTML",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 125,
+     "si": 241,
+     "lastVisual": 2453
+    },
+    "tti": 2547.2849050000004,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      220,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      125,
+      61
+     ],
+     [
+      "Unattributable",
+      116,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.97,
+     "w": 25,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1206.5406,
+    "largest-contentful-paint": 2007.0811999999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1206.5406,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2703,\"percent\":\"23%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":283.33962864087334,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1270.4712713591266,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      34
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      24,
+      42
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      26,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      48,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      57
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      113,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      133,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      137
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      137
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      134,
+      138
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      138
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 116,
+     "lcp": 116,
+     "dcl": 0,
+     "load": 109
+    },
+    "cpu": 497.48000000000064,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      217
+     ],
+     [
+      "styleLayout",
+      156
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      22
+     ],
+     [
+      "parseHTML",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 116,
+     "si": 232,
+     "lastVisual": 2444
+    },
+    "tti": 2007.0811999999999,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      228,
+      9
+     ],
+     [
+      "Unattributable",
+      151,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      94,
+      43
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.1 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.4205,
+    "largest-contentful-paint": 2143.6307500000003,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.4205,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.21025,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":213.02065961199185,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1478.3998403880084,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      37
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      38
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      43
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      37,
+      50
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      55,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      55,
+      66
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      115,
+      118
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      134,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      134,
+      136
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      136,
+      139
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      137,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      137,
+      141
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 131,
+     "lcp": 131,
+     "dcl": 0,
+     "load": 112
+    },
+    "cpu": 581.7400000000007,
+    "lt": [
+     [
+      "/ahwatukee-landscape-design",
+      671,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      254
+     ],
+     [
+      "styleLayout",
+      192
+     ],
+     [
+      "scriptEvaluation",
+      55
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ],
+     [
+      "scriptParseCompile",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 131,
+     "si": 247,
+     "lastVisual": 2458
+    },
+    "tti": 2143.6307500000003,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      286,
+      10
+     ],
+     [
+      "Unattributable",
+      174,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      81,
+      35
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.97,
+     "w": 25,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.368,
+    "largest-contentful-paint": 2005.7359999999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.368,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.184,\"percent\":\"23%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":391.5090745203159,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1162.042925479684,\"percent\":\"58%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      27
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      19,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      19,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      38
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      20,
+      43
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      38
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      47,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      49,
+      57
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      112,
+      114
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      124,
+      129
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      127,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      127,
+      130
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      127,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      130
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 106,
+     "lcp": 106,
+     "dcl": 0,
+     "load": 110
+    },
+    "cpu": 511.6800000000006,
+    "lt": [
+     [
+      "/ahwatukee-landscape-design",
+      655,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      188
+     ],
+     [
+      "styleLayout",
+      186
+     ],
+     [
+      "scriptEvaluation",
+      54
+     ],
+     [
+      "parseHTML",
+      35
+     ],
+     [
+      "scriptParseCompile",
+      31
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 106,
+     "si": 223,
+     "lastVisual": 2436
+    },
+    "tti": 2005.7359999999999,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      250,
+      9
+     ],
+     [
+      "Unattributable",
+      132,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      99,
+      36
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.89,
+     "w": 10,
+     "dv": "1.8 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-93-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1808.9205,
+    "largest-contentful-paint": 2640.8675,
+    "total-blocking-time": 26,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1808.9205,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.9735,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":26.84430032583026,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":269.3422077115905,\"percent\":\"10%\"},{\"phase\":\"Render Delay\",\"timing\":1891.707491962579,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      35
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      27,
+      43
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      34,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      51,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      51,
+      60
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      110,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      127,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      127,
+      130
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      130
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      128,
+      131
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      128,
+      131
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 154,
+     "lcp": 154,
+     "dcl": 9,
+     "load": 109
+    },
+    "cpu": 522.1400000000008,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      77
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2565,
+      76
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      236
+     ],
+     [
+      "styleLayout",
+      152
+     ],
+     [
+      "scriptEvaluation",
+      52
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "parseHTML",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      22
+     ]
+    ],
+    "obs2": {
+     "fp": 154,
+     "si": 272,
+     "lastVisual": 2468
+    },
+    "tti": 2640.8675000000003,
+    "boot": [
+     [
+      "Unattributable",
+      172,
+      3
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      158,
+      33
+     ],
+     [
+      "/ahwatukee-landscape-design",
+      151,
+      9
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/reviews": [
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1202.9264,
+    "largest-contentful-paint": 2153.316,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1202.9264,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.4632,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":397.65701591044336,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1304.1957840895566,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      36
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      24,
+      52
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      44
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      26,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      56,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      57,
+      64
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      128,
+      130
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      149,
+      154
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      154
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      154
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      150,
+      154
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      154
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      152,
+      155
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":301},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":601},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":151}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 133,
+     "lcp": 133,
+     "dcl": 0,
+     "load": 124
+    },
+    "cpu": 527.5920000000007,
+    "lt": [
+     [
+      "/reviews",
+      606,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      191
+     ],
+     [
+      "styleLayout",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      69
+     ],
+     [
+      "scriptParseCompile",
+      33
+     ],
+     [
+      "paintCompositeRender",
+      29
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 133,
+     "si": 227,
+     "lastVisual": 2475
+    },
+    "tti": 2153.316,
+    "boot": [
+     [
+      "/reviews",
+      265,
+      10
+     ],
+     [
+      "Unattributable",
+      122,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      101,
+      47
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1205.0673,
+    "largest-contentful-paint": 2164.66825,
+    "total-blocking-time": 1,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1205.0673,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.53365,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":308.0189927374078,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1404.1156072625922,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      19,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      19,
+      26
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      19,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      35
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      20,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      25,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      45,
+      49
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      47,
+      54
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      114,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      134,
+      139
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      139
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      135,
+      139
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      137,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      137,
+      141
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      138,
+      139
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":603},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 118,
+     "lcp": 118,
+     "dcl": 0,
+     "load": 112
+    },
+    "cpu": 530.2160000000005,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2565,
+      52
+     ],
+     [
+      "Unattributable",
+      603,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      221
+     ],
+     [
+      "styleLayout",
+      153
+     ],
+     [
+      "scriptEvaluation",
+      80
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "parseHTML",
+      25
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 118,
+     "si": 211,
+     "lastVisual": 2443
+    },
+    "tti": 2546.2814725000003,
+    "boot": [
+     [
+      "/reviews",
+      219,
+      11
+     ],
+     [
+      "Unattributable",
+      154,
+      10
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      110,
+      55
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1202.5942,
+    "largest-contentful-paint": 2300.1884,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1202.5942,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.2971,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":195.02853369439322,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":1653.8627663056068,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      26
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      20,
+      35
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      32
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      31
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      26,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      47,
+      53
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      47,
+      58
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      122,
+      124
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      142,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      147
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      148
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      143,
+      148
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      149
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      143,
+      149
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":301},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":601},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":151}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 126,
+     "lcp": 126,
+     "dcl": 0,
+     "load": 111
+    },
+    "cpu": 540.9840000000006,
+    "lt": [
+     [
+      "/reviews",
+      609,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      219
+     ],
+     [
+      "styleLayout",
+      177
+     ],
+     [
+      "scriptEvaluation",
+      77
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      22
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 126,
+     "si": 221,
+     "lastVisual": 2453
+    },
+    "tti": 2300.1884,
+    "boot": [
+     [
+      "/reviews",
+      249,
+      11
+     ],
+     [
+      "Unattributable",
+      118,
+      15
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      96,
+      47
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.3361,
+    "largest-contentful-paint": 2306.6722,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.3361,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.16805,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":257.84630278479904,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1596.657847215201,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      24
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      21,
+      38
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      23
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      21,
+      34
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      36
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      24,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      47
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      47,
+      57
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      122,
+      124
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      147,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      148,
+      153
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      148,
+      153
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      148,
+      153
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 127,
+     "lcp": 127,
+     "dcl": 0,
+     "load": 109
+    },
+    "cpu": 519.9200000000005,
+    "lt": [
+     [
+      "/reviews",
+      607,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      191
+     ],
+     [
+      "styleLayout",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      74
+     ],
+     [
+      "parseHTML",
+      34
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 127,
+     "si": 220,
+     "lastVisual": 2455
+    },
+    "tti": 2306.6722,
+    "boot": [
+     [
+      "/reviews",
+      249,
+      10
+     ],
+     [
+      "Unattributable",
+      127,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      111,
+      52
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1203.3226,
+    "largest-contentful-paint": 2152.3064999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1203.3226,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.6613,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":26.11532560051694,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":399.9129398575167,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1274.6169345419662,\"percent\":\"59%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      45
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      27,
+      51
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      45
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      31,
+      44
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      39,
+      51
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      53,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      55,
+      64
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      125,
+      128
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      144,
+      146
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      144,
+      148
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      148
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      145,
+      148
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      145,
+      149
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      145,
+      148
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 126,
+     "lcp": 126,
+     "dcl": 0,
+     "load": 118
+    },
+    "cpu": 537.1280000000004,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      58
+     ],
+     [
+      "/reviews",
+      665,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      219
+     ],
+     [
+      "styleLayout",
+      186
+     ],
+     [
+      "scriptEvaluation",
+      68
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "paintCompositeRender",
+      21
+     ],
+     [
+      "parseHTML",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 126,
+     "si": 219,
+     "lastVisual": 2456
+    },
+    "tti": 2152.3064999999997,
+    "boot": [
+     [
+      "/reviews",
+      253,
+      10
+     ],
+     [
+      "Unattributable",
+      164,
+      6
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      97,
+      48
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 25,
+     "dv": "2.2 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1204.6564,
+    "largest-contentful-paint": 2156.641,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1204.6564,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.3282,\"percent\":\"21%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":345.6668918858565,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1358.6459081141436,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      33
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      23,
+      44
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      43
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      24,
+      41
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      34,
+      46
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      57,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      58,
+      64
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      127,
+      128
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      139,
+      141
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      144
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      139,
+      144
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      140,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      145
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      140,
+      142
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":602},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 120,
+     "lcp": 120,
+     "dcl": 0,
+     "load": 121
+    },
+    "cpu": 509.4320000000004,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      204
+     ],
+     [
+      "styleLayout",
+      166
+     ],
+     [
+      "scriptEvaluation",
+      62
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 120,
+     "si": 213,
+     "lastVisual": 2450
+    },
+    "tti": 2156.6410000000005,
+    "boot": [
+     [
+      "/reviews",
+      230,
+      10
+     ],
+     [
+      "Unattributable",
+      142,
+      6
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      95,
+      42
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "1.2 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-84-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1202.586,
+    "largest-contentful-paint": 2304.1720000000005,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1202.586,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":485,\"left\":0,\"right\":412,\"width\":412,\"height\":485},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/firepit-1280.avif'); --hero-bg-m: url('/img/pro…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.293,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":256.38068008823814,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1596.4983199117623,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/reviews",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      32
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      32
+     ],
+     [
+      "/img/projects/firepit-768.avif",
+      "Image",
+      "High",
+      23,
+      25,
+      40
+     ],
+     [
+      "/fonts-home.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      40
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      26,
+      39
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      40
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      51
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      44,
+      59
+     ],
+     [
+      "/fonts-late.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      130,
+      132
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      148,
+      149
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      151
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      149,
+      152
+     ],
+     [
+      "/fonts/alegreya-latin-400.woff2",
+      "Font",
+      "VeryHigh",
+      23,
+      150,
+      152
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      150,
+      153
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      0,
+      150,
+      151
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":601},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":301},{\"url\":\"http://127.0.0.1:8080/fonts-home.min.css?v=20261129bandgen\",\"totalBytes\":1089,\"wastedMs\":151}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 132,
+     "lcp": 132,
+     "dcl": 0,
+     "load": 118
+    },
+    "cpu": 568.3400000000007,
+    "lt": [
+     [
+      "Unattributable",
+      601,
+      71
+     ],
+     [
+      "/reviews",
+      680,
+      64
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      230
+     ],
+     [
+      "styleLayout",
+      205
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 132,
+     "si": 225,
+     "lastVisual": 2460
+    },
+    "tti": 2304.1720000000005,
+    "boot": [
+     [
+      "/reviews",
+      269,
+      11
+     ],
+     [
+      "Unattributable",
+      170,
+      6
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      104,
+      45
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ]
+}
