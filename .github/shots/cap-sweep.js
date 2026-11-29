@@ -18,14 +18,14 @@ function serve() {
   return new Promise((r) => s.listen(0, () => r(s)));
 }
 const probe = ([sel, caps]) => {
-  const el = [...document.querySelectorAll(sel)].find((e) => /Read homeowner feedback/.test(e.textContent));
+  const el = [...document.querySelectorAll(sel)].find((e) => /Read homeowner feedback/.test(e.textContent) && e.getClientRects().length);
   const lh = parseFloat(getComputedStyle(el).lineHeight);
-  const o = { natural: null, avail: el.parentElement.clientWidth, current: Math.round(el.getBoundingClientRect().height / lh), caps: {} };
-  el.style.whiteSpace = 'nowrap'; el.style.maxWidth = 'none'; el.style.width = 'max-content';
+  const lines = () => { const r = document.createRange(); r.selectNodeContents(el); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size; };
+  const o = { avail: el.parentElement.clientWidth, lh, current: lines(), h: el.getBoundingClientRect().height, w: el.getBoundingClientRect().width, caps: {}, dbg: {} };
+  for (const c of caps) { el.style.maxWidth = c + 'px'; void el.offsetHeight; o.caps[c] = lines(); o.dbg[c] = [Math.round(el.getBoundingClientRect().width), Math.round(el.getBoundingClientRect().height * 10) / 10, getComputedStyle(el).maxWidth]; }
+  el.style.maxWidth = ''; el.style.whiteSpace = 'nowrap'; el.style.width = 'max-content';
   o.natural = Math.round(el.getBoundingClientRect().width * 10) / 10;
   el.style.whiteSpace = ''; el.style.width = '';
-  for (const c of caps) { el.style.maxWidth = c + 'px'; o.caps[c] = Math.round(el.getBoundingClientRect().height / lh); }
-  el.style.maxWidth = '';
   return o;
 };
 (async () => {
