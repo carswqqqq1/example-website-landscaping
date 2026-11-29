@@ -1,4 +1,4 @@
-name: All pages mobile Lighthouse (temporary)
+name: Fixed pages mobile Lighthouse (temporary)
 on:
   push:
     branches: [claude/project-thread-r551in-home-perf-scratch]
@@ -16,29 +16,38 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [6]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: mkdir -p /tmp/lh && cd /tmp/lh && npm init -y >/dev/null && npm install --no-audit --no-fund lighthouse@12.6.0 chrome-launcher@1.2.0
+      - run: mkdir -p /tmp/lh && cd /tmp/lh && npm init -y >/dev/null && npm install --no-audit --no-fund lighthouse@12.6.0 chrome-launcher@1.2.0 playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null
       - run: |
           export CHROME_PATH=$(which google-chrome || which google-chrome-stable)
-          cp .github/shots/lh.js /tmp/lh/
+          cp .github/shots/lh.js .github/shots/pages-check.js /tmp/lh/
           D=docs/screenshots/lighthouse-pages/${TAG}; mkdir -p $D
+          PAGES=$(echo "$ALL" | tr ' ' '\n' | grep . | awk -v s=${{ matrix.shard }} 'NR % 15 == s' | paste -sd, -)
+          echo "shard ${{ matrix.shard }}: $PAGES"
           for spec in $LH_REFS; do
             name=${spec%%=*}; ref=${spec#*=}
             W=/tmp/w-$name; git worktree add -f $W $ref
             (cd $W && node scripts/build-cloudflare-pages.js >/dev/null)
-            PAGES=$( (cd $W && ls *.html | sed 's/\.html$//; s|^index$||; s|^|/|'; ls services/*.html | sed 's/\.html$//; s|^|/|') | sort | awk -v s=${{ matrix.shard }} 'NR % 18 == s' | paste -sd, -)
-            echo "shard ${{ matrix.shard }} $name: $PAGES"
+          done
+          for spec in $LH_REFS; do
+            name=${spec%%=*}; W=/tmp/w-$name
             LH_PAGES="$PAGES" node /tmp/lh/lh.js "$W/dist" "/tmp/out-$name" "$W"
             cp /tmp/out-$name/report.json $D/shard${{ matrix.shard }}-$name.json
           done
+          for p in $(echo $PAGES | tr ',' ' '); do
+            SLUG=$(echo "$p" | sed 's|^/||; s|/|-|g')
+            node /tmp/lh/pages-check.js docs/screenshots/lighthouse-pages/${TAG}-check/$SLUG "$p" master=/tmp/w-master/dist head=/tmp/w-head/dist
+            rm -f docs/screenshots/lighthouse-pages/${TAG}-check/$SLUG/*.jpg
+          done
         env:
-          TAG: sweep54
-          LH_REFS: 'master=origin/master'
+          TAG: fix30
+          ALL: '/yard-maintenance /services/outdoor-lighting /tempe-landscaping /resources /reviews /services/fire-features /services/hardscaping /services/landscape-design /scottsdale-landscaping /mesa-artificial-turf /phoenix-outdoor-kitchens /faq /financing /process /tempe-pergola-shade /fountain-hills-landscaping /gilbert-landscaping /warranty /glendale-hardscaping /scottsdale-hardscaping /xeriscape-vs-turf-arizona /mesa-landscaping /ahwatukee-landscape-design /outdoor-kitchen-planning-arizona /arcadia-landscaping /paradise-valley-landscaping /paradise-valley-outdoor-lighting /cave-creek-landscaping /pavers-vs-concrete-arizona /peoria-artificial-turf '
+          LH_REFS: 'master=origin/master head=origin/claude/project-thread-r551in-sweep97'
           LH_RUNS: '7'
           LH_WARMUP: '1'
           LH_DIAG: '1'
@@ -46,5 +55,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/screenshots/lighthouse-pages
-          git commit -m "Lighthouse sweep shard ${{ matrix.shard }}" || exit 0
+          git commit -m "Lighthouse fix30 shard ${{ matrix.shard }}" || exit 0
           for i in $(seq 1 15); do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5 + RANDOM % 10)); done; exit 1

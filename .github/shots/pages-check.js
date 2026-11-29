@@ -3,7 +3,7 @@
 // For each build and width: which font face draws sample text before the late weights arrive,
 // total layout shift through the late font swap, and a screenshot of the photos under the hero.
 const fs = require('fs'); const path = require('path'); const http = require('http');
-const { chromium } = require('playwright');
+const { chromium } = require('playwright'); const crypto = require('crypto');
 const OUT = path.resolve(process.argv[2]); fs.mkdirSync(OUT, { recursive: true });
 const PAGE = process.argv[3];
 const builds = process.argv.slice(4).map((s) => { const [n, d] = s.split('='); return { name: n, dir: path.resolve(d) }; });
@@ -73,6 +73,8 @@ const HELD = { '/portfolio': '#pf-grid img', '/services': '.hub-group__cards img
         await page.waitForTimeout(delay + 3000);
         r['cls' + delay] = await page.evaluate(() => ({ cls: +window.__cls.toFixed(5), shifts: window.__shifts.slice(0, 8), late: [...document.styleSheets].some((s) => /fonts-late/.test(s.href || '')), pending: document.querySelectorAll('img[data-srcset]').length, fontsLoaded: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family + ' ' + f.weight + ' ' + f.style) }));
         if (delay === 0) {
+          await page.waitForTimeout(1500);
+          r.hash = crypto.createHash('sha1').update(await page.screenshot({ fullPage: true })).digest('hex');
           const el = await page.$(SHOT);
           if (el) {
             await el.scrollIntoViewIfNeeded(); await page.waitForTimeout(1500);
