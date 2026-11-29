@@ -34,6 +34,7 @@ const server = http.createServer((req, res) => {
   const only = process.env.LH_PAGES ? process.env.LH_PAGES.split(',') : pages;
   const runs = Number(process.env.LH_RUNS || 1);
   const report = {};
+  if (process.env.LH_WARMUP) { const c = await chromeLauncher.launch({ chromeFlags: ['--headless=new', '--no-sandbox', '--disable-gpu'] }); try { await lighthouse(base + '/', { port: c.port, output: 'json', logLevel: 'error' }); } catch (e) {} await c.kill(); }
   for (const p of only) {
     const res = [];
     for (let i = 0, tries = 0; i < runs; i++) {
