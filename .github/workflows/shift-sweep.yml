@@ -1,0 +1,39 @@
+name: Shift sweep (temporary)
+on:
+  push:
+    branches: [claude/project-thread-r551in-shift-sweep]
+    paths-ignore:
+      - 'docs/sweep/**'
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        hinting: [full, none]
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: 8ee9c4bfec3253a88a1db422c13cf32ac75bbf33, path: site }
+      - uses: actions/checkout@v4
+        with: { path: tools }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          cd tools
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - run: |
+          if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
+          cd tools
+          SHARD=${{ matrix.shard }}/8 RUNS=3 node .github/shots/sweep.js ../site docs/sweep/${{ matrix.hinting }}-${{ matrix.shard }}.json
+      - run: |
+          cd tools
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sweep
+          git commit -m "Shift sweep ${{ matrix.hinting }} shard ${{ matrix.shard }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 7)); done; exit 1
