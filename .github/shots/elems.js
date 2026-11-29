@@ -12,7 +12,7 @@ const NEW_FACES = `
 @font-face{font-family:'Alegreya Fallback';font-style:normal;font-weight:500;src:local('Times New Roman'),local('TimesNewRomanPSMT'),local('Liberation Serif');size-adjust:89%;ascent-override:100%;descent-override:33.71%;line-gap-override:0%}
 @font-face{font-family:'Alegreya Fallback';font-style:normal;font-weight:600 800;src:local('Times New Roman Bold'),local('TimesNewRomanPS-BoldMT'),local('Liberation Serif Bold');size-adjust:84%;ascent-override:105.96%;descent-override:35.72%;line-gap-override:0%}
 @font-face{font-family:'Source Sans 3 Fallback';font-style:normal;font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans');size-adjust:94%;ascent-override:108.51%;descent-override:42.55%;line-gap-override:0%}`;
-const CASES = JSON.parse(process.env.CASES);
+const CASES = JSON.parse(process.env.CASES_FILE ? fs.readFileSync(process.env.CASES_FILE, 'utf8') : process.env.CASES);
 function serve() {
   const s = http.createServer((req, res) => {
     const p = decodeURIComponent(req.url.split('?')[0]); let f = null;

@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         hinting: [full, none]
-        job: [elems, cls]
+        job: [elems]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -31,7 +31,7 @@ jobs:
       - run: |
           D=docs/screenshots/leftover-shifts
           if [ "${{ matrix.job }}" = elems ]; then
-            node .github/shots/elems.js . $D/probe/elems-${{ matrix.hinting }}.json
+            CASES_FILE=.github/shots/cases.json node .github/shots/elems.js . $D/probe/cand-${{ matrix.hinting }}.json
           else
             node .github/shots/sweep.js . $D/cls/before-${{ matrix.hinting }}.json
           fi
