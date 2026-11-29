@@ -1082,12 +1082,12 @@
           label: 'Poolside Planting'
         },
         {
-          src: 'img/projects/turf-patio.jpg',
-          alt: 'Backyard lawn and paver patio with a pergola frame',
-          width: 1000,
-          height: 668,
+          src: 'img/projects/slide10.webp',
+          alt: 'Turf edges, boulders and desert planting around a pool and paver deck below red rock mountains',
+          width: 1630,
+          height: 860,
           chip: 'Turf',
-          label: 'Turf & Patio Edges'
+          label: 'Turf & Desert Edges'
         }
       ]
     }
