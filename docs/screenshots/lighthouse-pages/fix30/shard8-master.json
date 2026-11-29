@@ -1,0 +1,3513 @@
+{
+ "/services/landscape-design": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.81,
+     "w": 25,
+     "dv": "2.9 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1515.31335,
+    "largest-contentful-paint": 2875.52225,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1515.31335,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.10445,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":88.91209256556493,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":150.19853001665535,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":2181.3071774177797,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      24,
+      31
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      37
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      46
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      46
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      28,
+      50
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      31,
+      51
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      37,
+      51
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      46,
+      53
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      47,
+      54
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      51,
+      58
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      98
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      98
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      94,
+      98
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      99
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      93,
+      99
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      100,
+      101
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 132,
+     "lcp": 132,
+     "dcl": 0,
+     "load": 124
+    },
+    "cpu": 481.17200000000037,
+    "lt": [
+     [
+      "/services/landscape-design",
+      677,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      176
+     ],
+     [
+      "styleLayout",
+      159
+     ],
+     [
+      "scriptEvaluation",
+      70
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      25
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 132,
+     "si": 224,
+     "lastVisual": 2445
+    },
+    "tti": 2875.52225,
+    "boot": [
+     [
+      "/services/landscape-design",
+      220,
+      9
+     ],
+     [
+      "Unattributable",
+      122,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      86,
+      38
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1655.5293000000001,
+    "largest-contentful-paint": 2784.2155000000002,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1655.5293000000001,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.8431,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0.6109713682471352,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":213.66840825275062,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2118.0930203790026,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      20,
+      30
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      26
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      45
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      36
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      22,
+      44
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      26,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      26,
+      45
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      30,
+      50
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      36,
+      45
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      45,
+      53
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      100
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      97,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      97,
+      101
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      94,
+      101
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      101,
+      102
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 130,
+     "lcp": 130,
+     "dcl": 0,
+     "load": 128
+    },
+    "cpu": 503.6640000000003,
+    "lt": [
+     [
+      "/services/landscape-design",
+      660,
+      71
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      188
+     ],
+     [
+      "other",
+      180
+     ],
+     [
+      "scriptEvaluation",
+      81
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      17
+     ],
+     [
+      "parseHTML",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 130,
+     "si": 222,
+     "lastVisual": 2443
+    },
+    "tti": 2791.7155000000002,
+    "boot": [
+     [
+      "/services/landscape-design",
+      235,
+      8
+     ],
+     [
+      "Unattributable",
+      132,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      102,
+      53
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1658.1825,
+    "largest-contentful-paint": 2788.6375,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1658.1825,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7275,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":120.8257430458221,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":219.39222139386413,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":1995.6920355603136,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      22,
+      31
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      42
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      40
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      29,
+      41
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      36,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      46
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      42,
+      48
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      43,
+      50
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      44,
+      55
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      90,
+      92
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      90,
+      93
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      90,
+      93
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      91,
+      93
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      87,
+      90
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      97,
+      99
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 113,
+     "lcp": 113,
+     "dcl": 0,
+     "load": 119
+    },
+    "cpu": 473.0680000000001,
+    "lt": [
+     [
+      "/services/landscape-design",
+      666,
+      59
+     ],
+     [
+      "Unattributable",
+      603,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      168
+     ],
+     [
+      "styleLayout",
+      156
+     ],
+     [
+      "scriptEvaluation",
+      62
+     ],
+     [
+      "scriptParseCompile",
+      45
+     ],
+     [
+      "parseHTML",
+      27
+     ],
+     [
+      "paintCompositeRender",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 113,
+     "si": 205,
+     "lastVisual": 2427
+    },
+    "tti": 2796.1375,
+    "boot": [
+     [
+      "/services/landscape-design",
+      209,
+      8
+     ],
+     [
+      "Unattributable",
+      117,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      92,
+      31
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1505.82465,
+    "largest-contentful-paint": 2786.6493,
+    "total-blocking-time": 12.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1505.82465,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.94155,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":11.857751093546995,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":263.453488687334,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":2059.396510219119,\"percent\":\"74%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      8
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      25,
+      40
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      40
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      25,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      39
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      26,
+      39
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      38,
+      42
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      39,
+      43
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      40,
+      45
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      42,
+      47
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      42,
+      50
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      72,
+      73
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      112
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      108,
+      113
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      116,
+      126
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 155,
+     "lcp": 155,
+     "dcl": 0,
+     "load": 118
+    },
+    "cpu": 535.0760000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2710,
+      75
+     ],
+     [
+      "/services/landscape-design",
+      654,
+      58
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      281
+     ],
+     [
+      "other",
+      153
+     ],
+     [
+      "scriptEvaluation",
+      52
+     ],
+     [
+      "scriptParseCompile",
+      17
+     ],
+     [
+      "paintCompositeRender",
+      16
+     ],
+     [
+      "parseHTML",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 155,
+     "si": 270,
+     "lastVisual": 2470
+    },
+    "tti": 2794.1493,
+    "boot": [
+     [
+      "/services/landscape-design",
+      242,
+      9
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      158,
+      29
+     ],
+     [
+      "Unattributable",
+      103,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1508.17605,
+    "largest-contentful-paint": 2791.3521000000005,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1508.17605,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.72535,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":4.854520927907004,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":89.07872128598478,\"percent\":\"3%\"},{\"phase\":\"Render Delay\",\"timing\":2244.693507786109,\"percent\":\"80%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      22,
+      26
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      55
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      26
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      36
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      23,
+      40
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      26,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      26,
+      52
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      27,
+      43
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      37,
+      46
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      40,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      98
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      99
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      99
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      95,
+      103
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      93,
+      99
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      101,
+      103
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 136,
+     "lcp": 136,
+     "dcl": 118,
+     "load": 129
+    },
+    "cpu": 562.8280000000001,
+    "lt": [
+     [
+      "/services/landscape-design",
+      707,
+      63
+     ],
+     [
+      "/services/landscape-design",
+      655,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2714,
+      50
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      273
+     ],
+     [
+      "other",
+      153
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "scriptParseCompile",
+      36
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 136,
+     "si": 228,
+     "lastVisual": 2448
+    },
+    "tti": 2798.852100000001,
+    "boot": [
+     [
+      "/services/landscape-design",
+      318,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      106,
+      40
+     ],
+     [
+      "Unattributable",
+      98,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1508.6451,
+    "largest-contentful-paint": 2789.4085000000005,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1508.6451,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.8817,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":148.68904238271136,\"percent\":\"5%\"},{\"phase\":\"Load Time\",\"timing\":171.4754381190803,\"percent\":\"6%\"},{\"phase\":\"Render Delay\",\"timing\":2016.3623194982088,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      24,
+      31
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      32
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      42
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      30
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      39
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      27,
+      42
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      31,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      32,
+      46
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      42,
+      47
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      43,
+      48
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      43,
+      50
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      81,
+      87
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      82,
+      87
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      82,
+      88
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      82,
+      88
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      81,
+      88
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      90,
+      91
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 117,
+     "lcp": 117,
+     "dcl": 0,
+     "load": 116
+    },
+    "cpu": 458.15200000000016,
+    "lt": [
+     [
+      "/services/landscape-design",
+      661,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      165
+     ],
+     [
+      "other",
+      161
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ],
+     [
+      "parseHTML",
+      23
+     ],
+     [
+      "paintCompositeRender",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 117,
+     "si": 211,
+     "lastVisual": 2430
+    },
+    "tti": 2796.9085000000005,
+    "boot": [
+     [
+      "/services/landscape-design",
+      212,
+      8
+     ],
+     [
+      "Unattributable",
+      117,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      91,
+      36
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.83,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-111-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1505.84115,
+    "largest-contentful-paint": 2786.6822999999995,
+    "total-blocking-time": 15.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1505.84115,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":421,\"bottom\":696,\"left\":0,\"right\":412,\"width\":412,\"height\":275},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/slide3-768.avif\\\" width=\\\"1630\\\" height=\\\"860\\\" alt=\\\"Fire table on a paver patio beside a lit pool\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Fire table on a paver patio beside a lit pool\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.94705,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":259.2166513199362,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":2075.5185986800634,\"percent\":\"74%\"}]}]}",
+    "req": [
+     [
+      "/services/landscape-design",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      3
+     ],
+     [
+      "/img/projects/slide3-768.avif",
+      "Image",
+      "High",
+      17,
+      20,
+      37
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      37
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      39
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      34
+     ],
+     [
+      "/services.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      24,
+      35
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "High",
+      13,
+      34,
+      41
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      36,
+      42
+     ],
+     [
+      "/services-data.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      12,
+      36,
+      43
+     ],
+     [
+      "/services.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      7,
+      39,
+      45
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      40,
+      51
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      69,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      114
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      114
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      114
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      110,
+      114
+     ],
+     [
+      "/img/projects/slide10-768.avif",
+      "Image",
+      "Low",
+      36,
+      121,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129bandgen\",\"totalBytes\":4747,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 146,
+     "lcp": 146,
+     "dcl": 105,
+     "load": 123
+    },
+    "cpu": 573.6760000000003,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2710,
+      81
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      252
+     ],
+     [
+      "other",
+      178
+     ],
+     [
+      "scriptEvaluation",
+      54
+     ],
+     [
+      "parseHTML",
+      51
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 146,
+     "si": 261,
+     "lastVisual": 2461
+    },
+    "tti": 2794.1822999999995,
+    "boot": [
+     [
+      "/services/landscape-design",
+      243,
+      9
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      169,
+      30
+     ],
+     [
+      "Unattributable",
+      121,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/ahwatukee-landscape-design": [
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.88,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.91605,
+    "largest-contentful-paint": 2597.2214,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.91605,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.30535,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":64.8266930521072,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":405.14086907420335,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1674.9484878736894,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      2
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      36
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      20,
+      36
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      20,
+      36
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      20,
+      24
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      20,
+      35
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      21,
+      28
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      28,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      28,
+      39
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      36,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      70,
+      71
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      70,
+      74
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      70,
+      74
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      88,
+      90
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 104,
+     "lcp": 104,
+     "dcl": 0,
+     "load": 96
+    },
+    "cpu": 383.768,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      164
+     ],
+     [
+      "styleLayout",
+      120
+     ],
+     [
+      "scriptEvaluation",
+      56
+     ],
+     [
+      "scriptParseCompile",
+      19
+     ],
+     [
+      "parseHTML",
+      13
+     ],
+     [
+      "paintCompositeRender",
+      12
+     ]
+    ],
+    "obs2": {
+     "fp": 104,
+     "si": 220,
+     "lastVisual": 2417
+    },
+    "tti": 2597.2214000000004,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      164,
+      7
+     ],
+     [
+      "Unattributable",
+      112,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      82,
+      41
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.88,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1872.8821000000003,
+    "largest-contentful-paint": 2655.2052500000004,
+    "total-blocking-time": 16,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1872.8821000000003,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.44105,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":25.866309892895003,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":348.11494494025015,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1827.7829451668554,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      7
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      28
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      22,
+      38
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      38
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      23,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      32,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      32,
+      39
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      32,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      83,
+      86
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      83,
+      86
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      84,
+      87
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      84,
+      87
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1053},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 126,
+     "lcp": 126,
+     "dcl": 0,
+     "load": 96
+    },
+    "cpu": 427.524,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2567,
+      66
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      182
+     ],
+     [
+      "styleLayout",
+      151
+     ],
+     [
+      "scriptEvaluation",
+      46
+     ],
+     [
+      "parseHTML",
+      23
+     ],
+     [
+      "paintCompositeRender",
+      13
+     ],
+     [
+      "scriptParseCompile",
+      12
+     ]
+    ],
+    "obs2": {
+     "fp": 126,
+     "si": 241,
+     "lastVisual": 2438
+    },
+    "tti": 2655.205250000001,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      161,
+      33
+     ],
+     [
+      "/ahwatukee-landscape-design",
+      124,
+      7
+     ],
+     [
+      "Unattributable",
+      121,
+      3
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1509.7026,
+    "largest-contentful-paint": 2312.4051999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1509.7026,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.2342,\"percent\":\"20%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":195.8445956774168,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":1663.326404322583,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      25
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      18,
+      25
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      18,
+      26
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      18,
+      21
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      31
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      23,
+      35
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      23,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      25,
+      36
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      25,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      68,
+      72
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      69,
+      72
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      69,
+      73
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      94,
+      96
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":753},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 96,
+     "lcp": 96,
+     "dcl": 0,
+     "load": 102
+    },
+    "cpu": 422.13200000000023,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      173
+     ],
+     [
+      "styleLayout",
+      134
+     ],
+     [
+      "scriptEvaluation",
+      60
+     ],
+     [
+      "parseHTML",
+      23
+     ],
+     [
+      "scriptParseCompile",
+      20
+     ],
+     [
+      "paintCompositeRender",
+      12
+     ]
+    ],
+    "obs2": {
+     "fp": 96,
+     "si": 212,
+     "lastVisual": 2425
+    },
+    "tti": 2312.4052,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      181,
+      7
+     ],
+     [
+      "Unattributable",
+      107,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      93,
+      46
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1505.6382,
+    "largest-contentful-paint": 2613.5176,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1505.6382,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.8794,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":515.8176899993812,\"percent\":\"20%\"},{\"phase\":\"Render Delay\",\"timing\":1645.820510000619,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      20,
+      28
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      21,
+      29
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      21,
+      47
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      21,
+      27
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      37
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      37
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      28,
+      39
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      28,
+      45
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      30,
+      48
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      83,
+      86
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      83,
+      87
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      84,
+      89
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      84,
+      89
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 130,
+     "lcp": 130,
+     "dcl": 0,
+     "load": 93
+    },
+    "cpu": 443.2040000000002,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2558,
+      56
+     ],
+     [
+      "Unattributable",
+      602,
+      51
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      197
+     ],
+     [
+      "other",
+      160
+     ],
+     [
+      "scriptEvaluation",
+      39
+     ],
+     [
+      "parseHTML",
+      17
+     ],
+     [
+      "paintCompositeRender",
+      17
+     ],
+     [
+      "scriptParseCompile",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 130,
+     "si": 248,
+     "lastVisual": 2445
+    },
+    "tti": 2613.5176,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      190,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      119,
+      26
+     ],
+     [
+      "Unattributable",
+      112,
+      3
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.96,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1508.1843,
+    "largest-contentful-paint": 2451.9124,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1508.1843,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.7281,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":81.80866597521089,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":231.22552255707012,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1686.1501114677192,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      18,
+      19
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      30
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      22,
+      32
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      22,
+      28
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      22,
+      36
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      22,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      23,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      30,
+      39
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      31,
+      46
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      74,
+      78
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      74,
+      78
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      75,
+      78
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      99,
+      102
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 103,
+     "lcp": 103,
+     "dcl": 0,
+     "load": 110
+    },
+    "cpu": 494.052,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      219
+     ],
+     [
+      "other",
+      166
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "scriptParseCompile",
+      26
+     ],
+     [
+      "parseHTML",
+      12
+     ],
+     [
+      "paintCompositeRender",
+      12
+     ]
+    ],
+    "obs2": {
+     "fp": 103,
+     "si": 220,
+     "lastVisual": 2431
+    },
+    "tti": 2451.9124,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      265,
+      7
+     ],
+     [
+      "Unattributable",
+      117,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      88,
+      40
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1657.15515,
+    "largest-contentful-paint": 2452.5402000000004,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1657.15515,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.38505,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":420.7121694715488,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1579.4429805284517,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      17,
+      23
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      17,
+      25
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      17,
+      36
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      18,
+      23
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      19,
+      35
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      19,
+      33
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      23,
+      36
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      26,
+      41
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      26,
+      42
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      67,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      67,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      67,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      89,
+      90
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 102,
+     "lcp": 102,
+     "dcl": 0,
+     "load": 99
+    },
+    "cpu": 445.4880000000001,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      191
+     ],
+     [
+      "other",
+      148
+     ],
+     [
+      "scriptEvaluation",
+      58
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "parseHTML",
+      13
+     ],
+     [
+      "paintCompositeRender",
+      13
+     ]
+    ],
+    "obs2": {
+     "fp": 102,
+     "si": 223,
+     "lastVisual": 2423
+    },
+    "tti": 2452.5402000000004,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      238,
+      7
+     ],
+     [
+      "Unattributable",
+      93,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      92,
+      44
+     ]
+    ]
+   },
+   "tries": 2
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1663.52595,
+    "largest-contentful-paint": 2616.5432500000006,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1663.52595,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.50865,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":97.56197526352264,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":238.44363979051957,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1826.0289849459584,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/ahwatukee-landscape-design",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      27
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      35
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      24,
+      35
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      34
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      41
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      27,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      35,
+      44
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      36,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      71,
+      77
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      72,
+      77
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      73,
+      77
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      100
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 119,
+     "lcp": 119,
+     "dcl": 1,
+     "load": 103
+    },
+    "cpu": 443.2680000000001,
+    "lt": [
+     [
+      "Unattributable",
+      605,
+      72
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      184
+     ],
+     [
+      "styleLayout",
+      132
+     ],
+     [
+      "scriptEvaluation",
+      71
+     ],
+     [
+      "parseHTML",
+      26
+     ],
+     [
+      "scriptParseCompile",
+      16
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 119,
+     "si": 235,
+     "lastVisual": 2433
+    },
+    "tti": 2616.5432500000006,
+    "boot": [
+     [
+      "/ahwatukee-landscape-design",
+      183,
+      7
+     ],
+     [
+      "Unattributable",
+      138,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      95,
+      46
+     ]
+    ]
+   },
+   "tries": 2
+  }
+ ]
+}
