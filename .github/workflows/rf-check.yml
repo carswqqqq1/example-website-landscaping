@@ -13,12 +13,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: [diff, cls]
+        job: [sweep]
         hinting: [full, none]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: { ref: 09ecf7da901f3822866f546c4902da47a6ceeb92, path: .before }
+        with: { ref: 57212f45a59c6ea971b9b4bb634d76b34d35dadc, path: .before }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: |
@@ -27,7 +27,9 @@ jobs:
       - run: |
           if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
           D=docs/screenshots/reviews-font
-          if [ "${{ matrix.job }}" = diff ]; then
+          if [ "${{ matrix.job }}" = sweep ]; then
+            node .github/shots/cap-sweep.js . $D/sweep-${{ matrix.hinting }}.json
+          elif [ "${{ matrix.job }}" = diff ]; then
             export PAGES=$(ls *.html services/*.html | grep -v '^404' | sed 's/\.html$//; s/^index$//; s/^/\//' | paste -sd, -)
             node .github/shots/font-diff.js . $D/diff-${{ matrix.hinting }}.json
           else
