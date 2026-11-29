@@ -8003,10 +8003,10 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
     column-gap: clamp(1.75rem, 4vw, 3rem);
     align-items: end;
   }
-  .inner-hero__heading { grid-column: 1; grid-row: 1; max-width: none; font-size: clamp(2.4rem, 5.4vw, 3.3rem); }
+  .inner-hero__heading { grid-column: 1; grid-row: 1 / span 2; max-width: none; font-size: clamp(2.4rem, 5.4vw, 3.3rem); }
   .inner-hero__sub { grid-column: 2; grid-row: 1; max-width: none; margin-top: 0; }
-  /* Buttons get their own row under both, so two buttons stay side by side. */
-  .inner-hero__actions { grid-column: 1 / -1; grid-row: 2; margin-top: 1.5rem; }
+  /* Buttons sit on the right under the sub, as on services in PR 50. */
+  .inner-hero__actions { grid-column: 2; grid-row: 2; margin-top: 1.25rem; }
   .inner-hero__media { min-height: 0; aspect-ratio: 21 / 9; }
   .inner-hero__photo { border-radius: 6px; }
 }
