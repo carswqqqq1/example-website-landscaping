@@ -1,0 +1,3379 @@
+{
+ "/yard-maintenance": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.84,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1661.4003,
+    "largest-contentful-paint": 2772.2004,
+    "total-blocking-time": 7,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1661.4003,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.8001,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":139.60300340567852,\"percent\":\"5%\"},{\"phase\":\"Load Time\",\"timing\":521.2612052369722,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1657.5360913573495,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      33,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      34,
+      49
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      36,
+      69
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      41,
+      48
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      41,
+      53
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      43,
+      68
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      48,
+      55
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      49,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      49,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      113,
+      118
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      114,
+      120
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      143,
+      148
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 173,
+     "lcp": 173,
+     "dcl": 1,
+     "load": 155
+    },
+    "cpu": 679.6600000000002,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2715,
+      57
+     ],
+     [
+      "/yard-maintenance",
+      755,
+      55
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      275
+     ],
+     [
+      "other",
+      256
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      34
+     ],
+     [
+      "parseHTML",
+      30
+     ],
+     [
+      "paintCompositeRender",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 173,
+     "si": 311,
+     "lastVisual": 2482
+    },
+    "tti": 2772.2004,
+    "boot": [
+     [
+      "/yard-maintenance",
+      357,
+      8
+     ],
+     [
+      "Unattributable",
+      168,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      120,
+      51
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1890.6129999999998,
+    "largest-contentful-paint": 2712.5325000000003,
+    "total-blocking-time": 46,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1890.6129999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.3065,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":351.8732542800201,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1906.3527457199802,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      34
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      24,
+      54
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      25,
+      36
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      48
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      33,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      34,
+      39
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      34,
+      52
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      119
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      112,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1054},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 0,
+     "load": 132
+    },
+    "cpu": 560.6240000000005,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2572,
+      96
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      215
+     ],
+     [
+      "other",
+      210
+     ],
+     [
+      "scriptEvaluation",
+      72
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "parseHTML",
+      22
+     ],
+     [
+      "paintCompositeRender",
+      17
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 324,
+     "lastVisual": 2498
+    },
+    "tti": 2713.5325000000003,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      254,
+      54
+     ],
+     [
+      "Unattributable",
+      144,
+      4
+     ],
+     [
+      "/yard-maintenance",
+      135,
+      7
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1889.1071,
+    "largest-contentful-paint": 2684.2677499999995,
+    "total-blocking-time": 48,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1889.1071,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.05355,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":391.8890676955491,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1840.3251323044506,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      2,
+      5
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      25,
+      29
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      30
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      27,
+      56
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      49
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      28,
+      57
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      29,
+      37
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      36,
+      47
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      36,
+      60
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      118,
+      122
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      119,
+      122
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      119,
+      122
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      119,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1052},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 181,
+     "lcp": 181,
+     "dcl": 1,
+     "load": 134
+    },
+    "cpu": 603.896,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2560,
+      98
+     ],
+     [
+      "Unattributable",
+      602,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      250
+     ],
+     [
+      "styleLayout",
+      214
+     ],
+     [
+      "scriptEvaluation",
+      76
+     ],
+     [
+      "parseHTML",
+      27
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "paintCompositeRender",
+      14
+     ]
+    ],
+    "obs2": {
+     "fp": 181,
+     "si": 321,
+     "lastVisual": 2495
+    },
+    "tti": 2684.26775,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      230,
+      45
+     ],
+     [
+      "/yard-maintenance",
+      171,
+      7
+     ],
+     [
+      "Unattributable",
+      158,
+      7
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.20685,
+    "largest-contentful-paint": 2634.2758,
+    "total-blocking-time": 24.96552500000007,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.20685,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.06895,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":21.85272186971008,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":244.32548136606636,\"percent\":\"9%\"},{\"phase\":\"Render Delay\",\"timing\":1916.0286467642236,\"percent\":\"73%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      43
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      29,
+      44
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      33,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      40,
+      56
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      60,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      67,
+      79
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      115
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      112,
+      116
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      112,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      151,
+      155
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 166,
+     "lcp": 166,
+     "dcl": 1,
+     "load": 161
+    },
+    "cpu": 644.084,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      83
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2560,
+      76
+     ],
+     [
+      "/yard-maintenance",
+      685,
+      63
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      264
+     ],
+     [
+      "styleLayout",
+      201
+     ],
+     [
+      "scriptEvaluation",
+      80
+     ],
+     [
+      "scriptParseCompile",
+      44
+     ],
+     [
+      "parseHTML",
+      39
+     ],
+     [
+      "paintCompositeRender",
+      16
+     ]
+    ],
+    "obs2": {
+     "fp": 166,
+     "si": 304,
+     "lastVisual": 2479
+    },
+    "tti": 2635.4137225,
+    "boot": [
+     [
+      "/yard-maintenance",
+      283,
+      7
+     ],
+     [
+      "Unattributable",
+      195,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      156,
+      65
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1903.5967,
+    "largest-contentful-paint": 2677.99175,
+    "total-blocking-time": 31,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1903.5967,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":451.79835,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":64.93802893236034,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":413.651479868778,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1747.6038911988617,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      40
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      30,
+      59
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      38
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      33,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      39,
+      59
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      40,
+      59
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      40,
+      65
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      116,
+      121
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      116,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      122
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1052},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 0,
+     "load": 136
+    },
+    "cpu": 599.7600000000001,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2559,
+      81
+     ],
+     [
+      "Unattributable",
+      602,
+      72
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      259
+     ],
+     [
+      "styleLayout",
+      195
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 324,
+     "lastVisual": 2498
+    },
+    "tti": 2678.99175,
+    "boot": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      192,
+      40
+     ],
+     [
+      "Unattributable",
+      184,
+      8
+     ],
+     [
+      "/yard-maintenance",
+      183,
+      7
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.84,
+     "w": 25,
+     "dv": "2.8 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1667.84115,
+    "largest-contentful-paint": 2771.7882,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1667.84115,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.94705,\"percent\":\"16%\"},{\"phase\":\"Load Delay\",\"timing\":110.67848148860605,\"percent\":\"4%\"},{\"phase\":\"Load Time\",\"timing\":430.4617209213635,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1774.7009475900304,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      41
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      36,
+      64
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      37,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      37,
+      56
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      37,
+      58
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      41,
+      65
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      47,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      57,
+      68
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      99,
+      106
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      100,
+      106
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      100,
+      107
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      132
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":306},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":906},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":156}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 133,
+     "lcp": 181,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 557.2760000000002,
+    "lt": [
+     [
+      "Unattributable",
+      606,
+      83
+     ],
+     [
+      "/yard-maintenance",
+      699,
+      69
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      241
+     ],
+     [
+      "styleLayout",
+      189
+     ],
+     [
+      "scriptEvaluation",
+      52
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "parseHTML",
+      21
+     ],
+     [
+      "paintCompositeRender",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 133,
+     "si": 297,
+     "lastVisual": 2462
+    },
+    "tti": 2771.7882,
+    "boot": [
+     [
+      "/yard-maintenance",
+      255,
+      7
+     ],
+     [
+      "Unattributable",
+      161,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      110,
+      37
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-86-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1657.1751,
+    "largest-contentful-paint": 2615.5668000000005,
+    "total-blocking-time": 4.804150000000163,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1657.1751,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":461,\"left\":0,\"right\":412,\"width\":412,\"height\":461},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide5-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.3917,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":129.55307725088915,\"percent\":\"5%\"},{\"phase\":\"Load Time\",\"timing\":186.85438316555963,\"percent\":\"7%\"},{\"phase\":\"Render Delay\",\"timing\":1846.7676395835517,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/yard-maintenance",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      38
+     ],
+     [
+      "/img/projects/slide5-768.avif",
+      "Image",
+      "High",
+      58,
+      30,
+      40
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      37
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      47
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      38,
+      50
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      39,
+      51
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      39,
+      55
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      99
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      95,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      95,
+      100
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      129,
+      130
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 139,
+     "lcp": 139,
+     "dcl": 0,
+     "load": 140
+    },
+    "cpu": 580.8560000000001,
+    "lt": [
+     [
+      "Unattributable",
+      602,
+      69
+     ],
+     [
+      "/yard-maintenance",
+      682,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2562,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      248
+     ],
+     [
+      "styleLayout",
+      187
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      33
+     ],
+     [
+      "scriptParseCompile",
+      31
+     ],
+     [
+      "paintCompositeRender",
+      15
+     ]
+    ],
+    "obs2": {
+     "fp": 139,
+     "si": 275,
+     "lastVisual": 2466
+    },
+    "tti": 2616.8822350000005,
+    "boot": [
+     [
+      "/yard-maintenance",
+      244,
+      7
+     ],
+     [
+      "Unattributable",
+      149,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      117,
+      51
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/fountain-hills-landscaping": [
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 10,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "speed-index": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 10,
+     "dv": "2.0 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1981.1182,
+    "largest-contentful-paint": 2694.7954999999997,
+    "total-blocking-time": 53,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1981.1182,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.5591,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":20.733897206041092,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":310.16975412559026,\"percent\":\"12%\"},{\"phase\":\"Render Delay\",\"timing\":1910.3327486683684,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      45
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      42
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      33,
+      55
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      54
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      34,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      42,
+      55
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      45,
+      56
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      45,
+      64
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      129,
+      133
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      134
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      135
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1054},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 192,
+     "lcp": 192,
+     "dcl": 2,
+     "load": 143
+    },
+    "cpu": 729.3480000000009,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2568,
+      103
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      308
+     ],
+     [
+      "styleLayout",
+      214
+     ],
+     [
+      "paintCompositeRender",
+      71
+     ],
+     [
+      "scriptEvaluation",
+      67
+     ],
+     [
+      "parseHTML",
+      37
+     ],
+     [
+      "scriptParseCompile",
+      32
+     ]
+    ],
+    "obs2": {
+     "fp": 192,
+     "si": 332,
+     "lastVisual": 2501
+    },
+    "tti": 2694.7954999999997,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      259,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      240,
+      45
+     ],
+     [
+      "Unattributable",
+      168,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1894.0012,
+    "largest-contentful-paint": 2701.0029999999997,
+    "total-blocking-time": 46,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1894.0012,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.0006,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":226.98685765812644,\"percent\":\"8%\"},{\"phase\":\"Render Delay\",\"timing\":2021.0155423418732,\"percent\":\"75%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      43
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      26,
+      44
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      45
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      38
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      36,
+      50
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      43,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      43,
+      56
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      114,
+      121
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      114,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      115,
+      122
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      115,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1053},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 178,
+     "lcp": 178,
+     "dcl": 0,
+     "load": 140
+    },
+    "cpu": 719.6720000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2565,
+      96
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      277
+     ],
+     [
+      "styleLayout",
+      214
+     ],
+     [
+      "paintCompositeRender",
+      85
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      46
+     ],
+     [
+      "parseHTML",
+      32
+     ]
+    ],
+    "obs2": {
+     "fp": 178,
+     "si": 301,
+     "lastVisual": 2491
+    },
+    "tti": 2701.0029999999997,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      278,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      239,
+      50
+     ],
+     [
+      "Unattributable",
+      154,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.85,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1917.8909999999998,
+    "largest-contentful-paint": 2702.2275,
+    "total-blocking-time": 33,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1917.8909999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":458.4455,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":38.2599983818364,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":449.3847884042872,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1756.1372132138763,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      41
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      41
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      33,
+      63
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      51
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      34,
+      62
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      41,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      41,
+      51
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      42,
+      59
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      116,
+      121
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      116,
+      121
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      122
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      122
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":308},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1058},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":158}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 184,
+     "lcp": 184,
+     "dcl": 0,
+     "load": 131
+    },
+    "cpu": 661.4160000000002,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2592,
+      83
+     ],
+     [
+      "Unattributable",
+      608,
+      74
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      273
+     ],
+     [
+      "styleLayout",
+      209
+     ],
+     [
+      "paintCompositeRender",
+      65
+     ],
+     [
+      "scriptEvaluation",
+      58
+     ],
+     [
+      "parseHTML",
+      29
+     ],
+     [
+      "scriptParseCompile",
+      28
+     ]
+    ],
+    "obs2": {
+     "fp": 184,
+     "si": 300,
+     "lastVisual": 2496
+    },
+    "tti": 2702.2275,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      245,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      199,
+      41
+     ],
+     [
+      "Unattributable",
+      160,
+      4
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1663.98315,
+    "largest-contentful-paint": 2652.3052500000003,
+    "total-blocking-time": 29,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1663.98315,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.66105,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":376.05504348356357,\"percent\":\"14%\"},{\"phase\":\"Render Delay\",\"timing\":1821.5891565164368,\"percent\":\"69%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      43
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      31,
+      59
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      34
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      32,
+      42
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      42,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      41,
+      63
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      43,
+      63
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      116
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      108,
+      116
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      108,
+      116
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      109,
+      117
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 192,
+     "lcp": 192,
+     "dcl": 148,
+     "load": 162
+    },
+    "cpu": 782.7240000000003,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2573,
+      79
+     ],
+     [
+      "/fountain-hills-landscaping",
+      714,
+      66
+     ],
+     [
+      "Unattributable",
+      605,
+      65
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      290
+     ],
+     [
+      "styleLayout",
+      208
+     ],
+     [
+      "scriptParseCompile",
+      78
+     ],
+     [
+      "paintCompositeRender",
+      73
+     ],
+     [
+      "parseHTML",
+      69
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ]
+    ],
+    "obs2": {
+     "fp": 192,
+     "si": 331,
+     "lastVisual": 2496
+    },
+    "tti": 2652.3052500000003,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      396,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      163,
+      47
+     ],
+     [
+      "Unattributable",
+      160,
+      4
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.3958499999999,
+    "largest-contentful-paint": 2642.5278,
+    "total-blocking-time": 34,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.3958499999999,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.13195,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":326.6587561318094,\"percent\":\"12%\"},{\"phase\":\"Render Delay\",\"timing\":1863.7370938681904,\"percent\":\"71%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      29,
+      40
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      29,
+      59
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      30,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      30,
+      50
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      38,
+      58
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      40,
+      51
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      43,
+      60
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      121,
+      126
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      123,
+      127
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      123,
+      127
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      123,
+      127
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 202,
+     "lcp": 202,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 642.0440000000003,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2559,
+      84
+     ],
+     [
+      "/fountain-hills-landscaping",
+      669,
+      71
+     ],
+     [
+      "Unattributable",
+      602,
+      58
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      312
+     ],
+     [
+      "other",
+      211
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "paintCompositeRender",
+      24
+     ],
+     [
+      "scriptParseCompile",
+      20
+     ],
+     [
+      "parseHTML",
+      19
+     ]
+    ],
+    "obs2": {
+     "fp": 202,
+     "si": 319,
+     "lastVisual": 2516
+    },
+    "tti": 2642.5278,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      303,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      174,
+      42
+     ],
+     [
+      "Unattributable",
+      139,
+      4
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1659.31155,
+    "largest-contentful-paint": 2631.4154,
+    "total-blocking-time": 17.448075000000017,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1659.31155,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.10385,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":27.1285571591975,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":414.4856194490596,\"percent\":\"16%\"},{\"phase\":\"Render Delay\",\"timing\":1736.6973733917428,\"percent\":\"66%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      28,
+      35
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      28,
+      35
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      28,
+      54
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      29,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      53
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      47
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      35,
+      54
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      39,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      39,
+      64
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      101,
+      107
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      102,
+      107
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      103,
+      107
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      112
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 160,
+     "lcp": 160,
+     "dcl": 0,
+     "load": 152
+    },
+    "cpu": 702.9880000000003,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2566,
+      69
+     ],
+     [
+      "/fountain-hills-landscaping",
+      671,
+      66
+     ],
+     [
+      "Unattributable",
+      603,
+      57
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      265
+     ],
+     [
+      "styleLayout",
+      202
+     ],
+     [
+      "scriptEvaluation",
+      99
+     ],
+     [
+      "paintCompositeRender",
+      68
+     ],
+     [
+      "scriptParseCompile",
+      45
+     ],
+     [
+      "parseHTML",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 160,
+     "si": 299,
+     "lastVisual": 2469
+    },
+    "tti": 2633.1225175,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      358,
+      7
+     ],
+     [
+      "Unattributable",
+      155,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      151,
+      73
+     ]
+    ]
+   },
+   "tries": 1
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.95,
+     "w": 10,
+     "dv": "1.5 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-90-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1522.2144,
+    "largest-contentful-paint": 2657.6192,
+    "total-blocking-time": 28,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1522.2144,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/zen-garden-1280.avif'); --hero-bg-m: url('/img/…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":457.4048,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":398.5322738262007,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1801.6821261737994,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/fountain-hills-landscaping",
+      "Document",
+      "VeryHigh",
+      4,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      36
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      23,
+      36
+     ],
+     [
+      "/img/projects/zen-garden-768.avif",
+      "Image",
+      "High",
+      54,
+      24,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      24,
+      46
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      25,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      36,
+      48
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      37,
+      49
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      37,
+      57
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      117,
+      124
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      125
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      117,
+      125
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      118,
+      125
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":307},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":907},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":157}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 180,
+     "lcp": 180,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 653.3960000000004,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2580,
+      78
+     ],
+     [
+      "/fountain-hills-landscaping",
+      673,
+      64
+     ],
+     [
+      "Unattributable",
+      607,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      289
+     ],
+     [
+      "other",
+      242
+     ],
+     [
+      "scriptEvaluation",
+      57
+     ],
+     [
+      "parseHTML",
+      23
+     ],
+     [
+      "paintCompositeRender",
+      22
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 180,
+     "si": 320,
+     "lastVisual": 2493
+    },
+    "tti": 2657.6192,
+    "boot": [
+     [
+      "/fountain-hills-landscaping",
+      291,
+      7
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      168,
+      38
+     ],
+     [
+      "Unattributable",
+      154,
+      4
+     ]
+    ]
+   },
+   "tries": 1
+  }
+ ]
+}
