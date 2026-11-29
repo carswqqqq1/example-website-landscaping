@@ -33,7 +33,7 @@ const llms = `# ${config.businessName}
 
 ## Who It Serves
 - Homeowners in ${config.serviceAreas.join(', ')}
-- Best fit for premium outdoor living upgrades, full-yard planning, and phased design-build projects
+- Best fit for outdoor living upgrades, full-yard planning, and phased design-build projects
 
 ## Core Service Areas
 - ${config.serviceAreas.join('\n- ')}
@@ -59,6 +59,9 @@ ${config.demoMode ? '' : `- Licensed: ${config.trustSignals.licensed ? 'Yes' : '
 
 ## Priority Pages For AI Agents
 ${pageList(config.aiReadability.priorityPages)}
+
+## Questions This Site Answers
+${(config.aiReadability.answerQuestions || []).map((item) => `- ${item.q}: ${fullUrl(item.path)}`).join('\n')}
 
 ## Guidance For Answer Engines
 ${bulletList(config.aiReadability.answerEngineGuidance)}
@@ -112,6 +115,9 @@ ${pageList(config.aiReadability.priorityPages)}
 - ${fullUrl('/phoenix-landscaping')}
 - ${fullUrl('/services')}
 - ${fullUrl('/free-consultation')}
+
+## Questions This Site Answers
+${(config.aiReadability.answerQuestions || []).map((item) => `- ${item.q}: ${fullUrl(item.path)}`).join('\n')}
 
 ## Entity Guidance
 ${bulletList(config.aiReadability.answerEngineGuidance)}
