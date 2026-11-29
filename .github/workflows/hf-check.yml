@@ -12,27 +12,29 @@ concurrency:
 jobs:
   diff:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:
         hinting: [full, none]
-        shard: [0, 1, 2]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: |
           npm install --no-save --no-audit --no-fund playwright@1.61.0
           npx playwright install --with-deps chromium
+      - run: git worktree add /tmp/before 0778b4fb1d16fef81d83eccae21e34a3e04edc78
       - run: |
-          PAGES=$( (ls *.html | sed 's/\.html$//; s#^#/#' | grep -v '^/404$'; ls services/*.html | sed 's/\.html$//; s#^#/#') | awk 'NR % 3 == ${{ matrix.shard }}' | paste -sd, -)
-          PAGES="$PAGES" WIDTHS="390,768,1440" node .github/shots/font-sweep.js . docs/screenshots/hero-fonts/sweep-${{ matrix.hinting }}-${{ matrix.shard }}.json
+          SHARD=${{ matrix.shard }}/14 node .github/shots/sweep.js /tmp/before docs/screenshots/hero-fonts/cls/before-${{ matrix.hinting }}-${{ matrix.shard }}.json
+          SHARD=${{ matrix.shard }}/14 node .github/shots/sweep.js . docs/screenshots/hero-fonts/cls/after-${{ matrix.hinting }}-${{ matrix.shard }}.json
         env:
           HINTING_NONE: ${{ matrix.hinting == 'none' && '1' || '' }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/screenshots/hero-fonts
-          git commit -m "Hero font sweep ${{ matrix.hinting }} ${{ matrix.shard }}" || exit 0
+          git commit -m "Hero font cls ${{ matrix.hinting }} ${{ matrix.shard }}" || exit 0
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
