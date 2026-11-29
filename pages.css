@@ -372,6 +372,11 @@
   font-weight: 700;
 }
 
+/* Even out header lines so a narrow column doesn't leave one word on its own line. */
+.comparison-table thead th {
+  text-wrap: balance;
+}
+
 .comparison-table tr:last-child td {
   border-bottom: none;
 }
