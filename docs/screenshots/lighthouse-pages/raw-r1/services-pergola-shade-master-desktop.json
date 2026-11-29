@@ -1,0 +1,789 @@
+{
+ "/services/pergola-shade": [
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-107-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 380.7015,
+    "largest-contentful-paint": 654.5024999999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 380.7015,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":633,\"left\":710,\"right\":1335,\"width\":626,\"height\":465},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/pergola-lights-768.avif\\\" width=\\\"2000\\\" height=\\\"1336\\\" alt=\\\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy at du…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":126.9005,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":30.020697537788436,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":497.5813024622115,\"percent\":\"76%\"}]}]}",
+    "req": [
+     [
+      "/services/pergola-shade",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      6
+     ],
+     [
+      "/img/projects/pergola-lights-768.avif",
+      "Image",
+      "High",
+      39,
+      25,
+      43
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      30,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      30,
+      49
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      39
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      31,
+      49
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      31,
+      49
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      39,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      59,
+      62
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      60,
+      66
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      70,
+      72
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      70,
+      81
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      145
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      133,
+      145
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      133,
+      146
+     ],
+     [
+      "/img/projects/slide4-1280.avif",
+      "Image",
+      "Low",
+      211,
+      127,
+      150
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      130,
+      153
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      146,
+      153
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":87},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":167},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 183,
+     "lcp": 183,
+     "dcl": 0,
+     "load": 206
+    },
+    "cpu": 224.15000000000012,
+    "lt": [],
+    "mwb": [
+     [
+      "styleLayout",
+      89
+     ],
+     [
+      "other",
+      84
+     ],
+     [
+      "scriptEvaluation",
+      26
+     ],
+     [
+      "scriptParseCompile",
+      9
+     ],
+     [
+      "parseHTML",
+      7
+     ],
+     [
+      "paintCompositeRender",
+      7
+     ],
+     [
+      "garbageCollection",
+      2
+     ]
+    ],
+    "obs2": {
+     "fp": 183,
+     "si": 213,
+     "lastVisual": 503
+    },
+    "tti": 656.5025,
+    "boot": [
+     [
+      "/services/pergola-shade",
+      90,
+      3
+     ],
+     [
+      "Unattributable",
+      68,
+      1
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      56,
+      17
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-107-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 376.04805,
+    "largest-contentful-paint": 646.74675,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 376.04805,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":633,\"left\":710,\"right\":1335,\"width\":626,\"height\":465},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/pergola-lights-768.avif\\\" width=\\\"2000\\\" height=\\\"1336\\\" alt=\\\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy at du…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":125.34935,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":521.3974000000001,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/pergola-shade",
+      "Document",
+      "VeryHigh",
+      7,
+      2,
+      5
+     ],
+     [
+      "/img/projects/pergola-lights-768.avif",
+      "Image",
+      "High",
+      39,
+      21,
+      34
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      36
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      47
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      31
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      26,
+      41
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      28,
+      44
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      35,
+      47
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      51,
+      55
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      57,
+      62
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      67,
+      69
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      70,
+      84
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      140,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      156
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      141,
+      156
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      141,
+      157
+     ],
+     [
+      "/img/projects/slide4-1280.avif",
+      "Image",
+      "Low",
+      211,
+      138,
+      167
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      138,
+      166
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      160,
+      167
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":165},{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":85},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 199,
+     "lcp": 199,
+     "dcl": 0,
+     "load": 204
+    },
+    "cpu": 231.66900000000012,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      89
+     ],
+     [
+      "styleLayout",
+      81
+     ],
+     [
+      "scriptEvaluation",
+      32
+     ],
+     [
+      "parseHTML",
+      11
+     ],
+     [
+      "scriptParseCompile",
+      10
+     ],
+     [
+      "paintCompositeRender",
+      6
+     ],
+     [
+      "garbageCollection",
+      2
+     ]
+    ],
+    "obs2": {
+     "fp": 199,
+     "si": 219,
+     "lastVisual": 496
+    },
+    "tti": 648.74675,
+    "boot": [
+     [
+      "/services/pergola-shade",
+      108,
+      4
+     ],
+     [
+      "Unattributable",
+      66,
+      1
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.99,
+     "w": 25,
+     "dv": "0.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-107-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"heigh"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 377.7165,
+    "largest-contentful-paint": 649.5274999999999,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.0001795734316983044,
+    "speed-index": 377.7165,
+    "lcpEl": "<img class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV,1,FIGURE,0,PICTURE,1,IMG\",\"selector\":\"div.inner-hero__inner > figure.inner-hero__media > picture > img.inner-hero__photo\",\"boundingRect\":{\"top\":168,\"bottom\":633,\"left\":710,\"right\":1335,\"width\":626,\"height\":465},\"snippet\":\"<img class=\\\"inner-hero__photo\\\" src=\\\"http://127.0.0.1:8080/img/projects/pergola-lights-768.avif\\\" width=\\\"2000\\\" height=\\\"1336\\\" alt=\\\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy …\\\" fetchpriority=\\\"high\\\" decoding=\\\"async\\\">\",\"nodeLabel\":\"Wood pergola posts strung with warm bulb lights under a leafy tree canopy at du…\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":125.9055,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Render Delay\",\"timing\":523.622,\"percent\":\"81%\"}]}]}",
+    "req": [
+     [
+      "/services/pergola-shade",
+      "Document",
+      "VeryHigh",
+      7,
+      1,
+      4
+     ],
+     [
+      "/img/projects/pergola-lights-768.avif",
+      "Image",
+      "High",
+      39,
+      22,
+      33
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      33
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      55
+     ],
+     [
+      "/fonts.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      23,
+      32
+     ],
+     [
+      "/styles.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      23,
+      55
+     ],
+     [
+      "/services.min.css?v=20261129lighthouse",
+      "Stylesheet",
+      "VeryHigh",
+      5,
+      23,
+      55
+     ],
+     [
+      "/img/logo.png",
+      "Image",
+      "Medium",
+      13,
+      32,
+      55
+     ],
+     [
+      "/site-config.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      10,
+      47,
+      62
+     ],
+     [
+      "/services-data.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      12,
+      47,
+      62
+     ],
+     [
+      "/services.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      7,
+      56,
+      66
+     ],
+     [
+      "/script.min.js?v=20261129lighthouse",
+      "Script",
+      "Low",
+      40,
+      56,
+      75
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      127,
+      140
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      130,
+      140
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      130,
+      143
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      132,
+      146
+     ],
+     [
+      "/img/projects/slide4-1280.avif",
+      "Image",
+      "Low",
+      211,
+      126,
+      151
+     ],
+     [
+      "/img/projects/shade-structure-640.avif",
+      "Image",
+      "Low",
+      190,
+      127,
+      151
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      143,
+      147
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/services.min.css?v=20261129lighthouse\",\"totalBytes\":4747,\"wastedMs\":86},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129lighthouse\",\"totalBytes\":28198,\"wastedMs\":166},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129lighthouse\",\"totalBytes\":1076}]",
+    "vp": {
+     "mobile": false,
+     "width": 1350,
+     "height": 940,
+     "deviceScaleFactor": 1,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 191,
+     "lcp": 191,
+     "dcl": 0,
+     "load": 193
+    },
+    "cpu": 215.27199999999996,
+    "lt": [],
+    "mwb": [
+     [
+      "other",
+      81
+     ],
+     [
+      "styleLayout",
+      80
+     ],
+     [
+      "scriptEvaluation",
+      24
+     ],
+     [
+      "parseHTML",
+      14
+     ],
+     [
+      "scriptParseCompile",
+      9
+     ],
+     [
+      "paintCompositeRender",
+      6
+     ],
+     [
+      "garbageCollection",
+      1
+     ]
+    ],
+    "obs2": {
+     "fp": 191,
+     "si": 210,
+     "lastVisual": 478
+    },
+    "tti": 651.5274999999999,
+    "boot": [
+     [
+      "/services/pergola-shade",
+      91,
+      3
+     ],
+     [
+      "Unattributable",
+      59,
+      1
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
