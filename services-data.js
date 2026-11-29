@@ -924,12 +924,12 @@
           label: 'Turf Around the Pool'
         },
         {
-          src: 'img/projects/turf-patio.jpg',
-          alt: 'Backyard lawn and paver patio with a pergola frame',
-          width: 1000,
-          height: 668,
+          src: 'img/projects/slide3.webp',
+          alt: 'Turf beds beside a lit pool and a fire table between block walls at dusk',
+          width: 1630,
+          height: 860,
           chip: 'Turf',
-          label: 'Turf & Paver Patio'
+          label: 'Turf Around the Fire Table'
         },
         {
           src: 'img/projects/slide10.webp',
