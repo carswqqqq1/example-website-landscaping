@@ -26,7 +26,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Probe
         run: |
-          fc-list | grep -i -E "liberation|times|arial" | head -5
+          fc-list : family style file | grep -i -E "liberation|times|arial" | sort
           node .github/shots/font-probe.js . docs/screenshots/font-swap/probe.json
       - name: Commit results
         run: |

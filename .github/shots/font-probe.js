@@ -82,10 +82,17 @@ const WIDTHS = () => {
 
 const FACE = (family, weight, src, adj, asc, desc) => `@font-face{font-family:'${family}';font-style:normal;font-weight:${weight};src:${src};size-adjust:${adj}%;ascent-override:${asc}%;descent-override:${desc}%;line-gap-override:0%}`;
 const SERIF = "local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif')";
+const SERIF_B = "local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT'), local('Liberation Serif Bold')";
 const SANS = "local('Arial'), local('ArialMT'), local('Liberation Sans')";
+const SANS_B = "local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold')";
+// Each candidate is a complete copy of both fallback families under new names, with one value changed,
+// switched in through the --font-head / --font-body variables (fresh names, so no stale face is reused).
+const headFaces = (fam, a400, a500) => FACE(fam, 400, SERIF, a400, 101.03, 34.05) + FACE(fam, 500, SERIF, a500, 99.99, 33.71) + FACE(fam, '600 800', SERIF_B, 84.44, 105.41, 35.53);
+const bodyFaces = (fam, a400) => FACE(fam, '300 400', SANS, a400, 108.89, 42.7) + FACE(fam, 500, SANS, 94.76, 107.64, 42.21) + FACE(fam, 600, SANS_B, 89.37, 114.14, 44.76) + FACE(fam, '700 800', SANS_B, 92.01, 110.86, 43.47);
 const CANDIDATES = [];
-for (const adj of [86.75, 87.0, 87.25, 87.5, 87.75, 88.0, 88.25, 88.5, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
-for (const adj of [93.0, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
+let n = 0;
+for (const adj of [84.0, 84.5, 85.0, 85.5, 86.0, 86.5, 87.0, 87.5, 88.0, 89.01]) { n++; CANDIDATES.push({ name: 'head500 ' + adj, css: headFaces('PH' + n, 88.1, adj) + bodyFaces('PB' + n, 93.67), head: 'PH' + n, body: 'PB' + n, score: {} }); }
+for (const adj of [93.0, 93.67, 94.25, 94.75, 95.25, 95.75]) { n++; CANDIDATES.push({ name: 'body400 ' + adj, css: headFaces('PH' + n, 88.1, 89.01) + bodyFaces('PB' + n, adj), head: 'PH' + n, body: 'PB' + n, score: {} }); }
 
 (async () => {
   const server = await serve(siteDir);
@@ -106,22 +113,35 @@ for (const adj of [93.0, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATE
         await page.waitForTimeout(1200);
         layouts[fonts] = await page.evaluate(COLLECT);
         if (/landscape-design|irrigation|pergola/.test(pagePath) && vp.name === '390') { report.breaks = report.breaks || {}; report.breaks[pagePath + ' ' + fonts] = await page.evaluate(BREAKS); }
+        if (/landscape-design/.test(pagePath) && vp.name === '390') {
+          await page.addStyleTag({ content: '.inner-hero__heading{text-wrap:wrap !important}', }).then((h) => h.evaluate((e) => { e.id = '__nobal'; }));
+          await page.waitForTimeout(50);
+          report.breaks[pagePath + ' ' + fonts + ' nobalance'] = await page.evaluate(BREAKS);
+          await page.evaluate(() => document.getElementById('__nobal').remove());
+          report.faceCheck = report.faceCheck || {};
+          report.faceCheck[fonts] = await page.evaluate(() => [...document.fonts].filter((f) => /Fallback/.test(f.family)).map((f) => f.family + ' ' + f.weight + ' ' + f.status));
+        }
         if (fonts === 'web' && vp.name === '1440') report.widths[pagePath] = await page.evaluate(WIDTHS);
         if (fonts === 'fallback') {
           // Try other size-adjust values for the two fallback faces that carry most text.
           for (const cand of CANDIDATES) {
-            await page.evaluate((css) => {
+            await page.evaluate(async (c) => {
               let tag = document.getElementById('__probe_faces');
               if (!tag) { tag = document.createElement('style'); tag.id = '__probe_faces'; document.head.appendChild(tag); }
-              tag.textContent = css;
-            }, cand.css);
-            await page.evaluate(() => document.fonts.ready.then(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))));
-            await page.waitForTimeout(80);
+              tag.textContent = c.css;
+              const root = document.documentElement.style;
+              root.setProperty('--font-head', `'${c.head}', Georgia, serif`);
+              root.setProperty('--font-body', `'${c.body}', system-ui, sans-serif`);
+              await Promise.all(['400', '500', '600', '700'].flatMap((w) => [document.fonts.load(w + ' 20px "' + c.head + '"'), document.fonts.load(w + ' 20px "' + c.body + '"')]));
+              await document.fonts.ready;
+              await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+            }, { css: cand.css, head: cand.head, body: cand.body });
+            await page.waitForTimeout(60);
             const lay = await page.evaluate(COLLECT);
             if (/landscape-design|irrigation/.test(pagePath) && vp.name === '390') { report.breaks[pagePath + ' ' + cand.name] = await page.evaluate(BREAKS); }
             cand.score[pagePath + ' ' + vp.name] = { web: null, lay };
           }
-          await page.evaluate(() => { const t = document.getElementById('__probe_faces'); if (t) t.remove(); });
+          await page.evaluate(() => { const t = document.getElementById('__probe_faces'); if (t) t.remove(); document.documentElement.style.removeProperty('--font-head'); document.documentElement.style.removeProperty('--font-body'); });
         }
         await ctx.close();
       }
