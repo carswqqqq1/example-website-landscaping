@@ -17,33 +17,32 @@ function serve() {
   });
   return new Promise((r) => s.listen(0, () => r(s)));
 }
-const probe = ([sel, caps]) => {
-  const el = [...document.querySelectorAll(sel)].find((e) => /Read homeowner feedback/.test(e.textContent) && e.getClientRects().length);
-  el.id = el.id || 'cap-probe';
-  const lh = parseFloat(getComputedStyle(el).lineHeight);
-  const lines = () => { const r = document.createRange(); r.selectNodeContents(el); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size; };
-  const o = { avail: el.parentElement.clientWidth, lh, current: lines(), w: el.getBoundingClientRect().width, caps: {}, dbg: {} };
-  const st = document.createElement('style'); document.head.appendChild(st);
-  for (const c of caps) { st.textContent = '#' + el.id + '{max-width:' + c + 'px !important}'; void el.offsetHeight; o.caps[c] = lines(); o.dbg[c] = Math.round(el.getBoundingClientRect().width); }
-  el.style.maxWidth = '600px'; o.inlineTest = [el.getAttribute('style'), getComputedStyle(el).maxWidth];
-  st.textContent = '#' + el.id + '{max-width:none !important; width:max-content !important; white-space:nowrap !important}';
-  o.natural = Math.round(el.getBoundingClientRect().width * 10) / 10;
-  st.remove();
-  return o;
+const probe = () => {
+  const el = [...document.querySelectorAll('.page-hero p')].find((e) => /Read homeowner feedback/.test(e.textContent) && e.getClientRects().length);
+  const r = document.createRange(); r.selectNodeContents(el);
+  return { lines: new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size, w: Math.round(el.getBoundingClientRect().width), mw: getComputedStyle(el).maxWidth, anims: el.getAnimations().map((a) => a.transitionProperty || a.animationName || '?') };
 };
 (async () => {
   const s = await serve(); const base = 'http://127.0.0.1:' + s.address().port;
+  const html = fs.readFileSync(path.join(root, 'reviews.html'), 'utf8');
   const browser = await chromium.launch({ args: process.env.HINTING_NONE ? ['--font-render-hinting=none'] : [] });
   const res = {};
   for (const w of WIDTHS) {
     for (const face of ['fallback', 'web']) {
       const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, reducedMotion: 'reduce' });
       if (face === 'fallback') await ctx.route('**/*.woff2', (r) => r.abort());
+      let cap = 0;
+      await ctx.route(/\/reviews(\.html)?$/, (r) => r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: cap ? html.replace('</head>', '<style>.page-hero .page-hero__inner > p:not(.page-hero__disclosure){max-width:' + cap + 'px}</style></head>') : html }));
       const pg = await ctx.newPage();
-      await pg.goto(base + '/reviews', { waitUntil: 'networkidle' });
-      if (face === 'web') await pg.evaluate(() => document.fonts.ready);
-      await pg.waitForTimeout(300);
-      res[w + ' ' + face] = await pg.evaluate(probe, [SEL, CAPS]);
+      const o = {};
+      for (const c of [0, ...CAPS]) {
+        cap = c;
+        await pg.goto(base + '/reviews', { waitUntil: 'networkidle' });
+        if (face === 'web') await pg.evaluate(() => document.fonts.ready);
+        await pg.waitForTimeout(150);
+        o[c || 'none'] = await pg.evaluate(probe);
+      }
+      res[w + ' ' + face] = o;
       await ctx.close();
     }
   }
