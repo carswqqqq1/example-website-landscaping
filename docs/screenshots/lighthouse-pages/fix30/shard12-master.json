@@ -1,0 +1,3407 @@
+{
+ "/faq": [
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1666.0533,
+    "largest-contentful-paint": 2480.4044,
+    "total-blocking-time": 4.5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1666.0533,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":455.3511,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":300.2551542834634,\"percent\":\"12%\"},{\"phase\":\"Render Delay\",\"timing\":1724.7981457165365,\"percent\":\"70%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      37
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      25,
+      38
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      26,
+      46
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      35
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      43
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      30,
+      41
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      35,
+      52
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      38,
+      53
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      46,
+      70
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      102,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      105,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      114
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 155,
+     "lcp": 155,
+     "dcl": 0,
+     "load": 154
+    },
+    "cpu": 734.8120000000007,
+    "lt": [
+     [
+      "/faq",
+      664,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2577,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      296
+     ],
+     [
+      "styleLayout",
+      226
+     ],
+     [
+      "paintCompositeRender",
+      78
+     ],
+     [
+      "scriptEvaluation",
+      65
+     ],
+     [
+      "scriptParseCompile",
+      38
+     ],
+     [
+      "parseHTML",
+      31
+     ]
+    ],
+    "obs2": {
+     "fp": 155,
+     "si": 294,
+     "lastVisual": 2483
+    },
+    "tti": 2565.8475050000006,
+    "boot": [
+     [
+      "/faq",
+      404,
+      8
+     ],
+     [
+      "Unattributable",
+      178,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      114,
+      48
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.92,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1674.912,
+    "largest-contentful-paint": 2493.216,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1674.912,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":458.304,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":68.83282908121691,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":442.1969799050921,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1523.8821910136908,\"percent\":\"61%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      31,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      32,
+      49
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      33,
+      61
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      33,
+      43
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      33,
+      55
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      42,
+      66
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      44,
+      55
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      52,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      55,
+      65
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      108,
+      112
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      108,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      119
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      121
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":308},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":908},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":158}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 159,
+     "lcp": 159,
+     "dcl": 0,
+     "load": 155
+    },
+    "cpu": 756.0520000000005,
+    "lt": [
+     [
+      "Unattributable",
+      608,
+      107
+     ],
+     [
+      "/faq",
+      733,
+      74
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2592,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      314
+     ],
+     [
+      "styleLayout",
+      209
+     ],
+     [
+      "paintCompositeRender",
+      83
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      54
+     ],
+     [
+      "parseHTML",
+      30
+     ]
+    ],
+    "obs2": {
+     "fp": 159,
+     "si": 297,
+     "lastVisual": 2488
+    },
+    "tti": 2580.2832,
+    "boot": [
+     [
+      "/faq",
+      393,
+      8
+     ],
+     [
+      "Unattributable",
+      191,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      118,
+      49
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1656.8346,
+    "largest-contentful-paint": 2624.3909999999996,
+    "total-blocking-time": 13,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1656.8346,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2782,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":398.7451704578063,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1773.3676295421933,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      51
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      52
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      27,
+      53
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      27,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      28,
+      50
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      28,
+      46
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      46,
+      53
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      52,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      53,
+      67
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      107
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      104,
+      107
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      108
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      109
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":902},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 166,
+     "lcp": 166,
+     "dcl": 0,
+     "load": 151
+    },
+    "cpu": 763.2760000000005,
+    "lt": [
+     [
+      "/faq",
+      682,
+      90
+     ],
+     [
+      "Unattributable",
+      602,
+      65
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2561,
+      63
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      307
+     ],
+     [
+      "styleLayout",
+      241
+     ],
+     [
+      "paintCompositeRender",
+      77
+     ],
+     [
+      "scriptEvaluation",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      48
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 166,
+     "si": 304,
+     "lastVisual": 2488
+    },
+    "tti": 2624.3909999999996,
+    "boot": [
+     [
+      "/faq",
+      422,
+      9
+     ],
+     [
+      "Unattributable",
+      182,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      120,
+      48
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1664.6367,
+    "largest-contentful-paint": 2630.6367,
+    "total-blocking-time": 13.560549999999921,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1664.6367,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.8789,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":40.109318952056014,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":545.5572563790113,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1590.0912246689327,\"percent\":\"60%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      26,
+      40
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      41
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      27,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      30,
+      39
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      30,
+      46
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      31,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      40,
+      45
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      47
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      42,
+      55
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      110,
+      117
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      118
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      118
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      111,
+      119
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 146,
+     "lcp": 146,
+     "dcl": 0,
+     "load": 153
+    },
+    "cpu": 796.4560000000006,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2570,
+      66
+     ],
+     [
+      "/faq",
+      737,
+      64
+     ],
+     [
+      "/faq",
+      674,
+      63
+     ],
+     [
+      "Unattributable",
+      605,
+      59
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      344
+     ],
+     [
+      "other",
+      246
+     ],
+     [
+      "paintCompositeRender",
+      86
+     ],
+     [
+      "scriptEvaluation",
+      71
+     ],
+     [
+      "scriptParseCompile",
+      27
+     ],
+     [
+      "parseHTML",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 146,
+     "si": 265,
+     "lastVisual": 2473
+    },
+    "tti": 2633.320095,
+    "boot": [
+     [
+      "/faq",
+      514,
+      8
+     ],
+     [
+      "Unattributable",
+      133,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      116,
+      50
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 25,
+     "dv": "2.7 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1892.5517,
+    "largest-contentful-paint": 2690.87925,
+    "total-blocking-time": 47,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1892.5517,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.77585,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":416.27265725025745,\"percent\":\"15%\"},{\"phase\":\"Render Delay\",\"timing\":1819.8307427497425,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      27,
+      38
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      27,
+      39
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      28,
+      56
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      28,
+      36
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      52
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      37,
+      55
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      39,
+      55
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      54,
+      63
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      120,
+      125
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      120,
+      125
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      121,
+      125
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      122,
+      126
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1055},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 176,
+     "lcp": 176,
+     "dcl": 0,
+     "load": 131
+    },
+    "cpu": 671.6280000000007,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2574,
+      97
+     ],
+     [
+      "Unattributable",
+      605,
+      63
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      263
+     ],
+     [
+      "styleLayout",
+      198
+     ],
+     [
+      "paintCompositeRender",
+      97
+     ],
+     [
+      "scriptEvaluation",
+      69
+     ],
+     [
+      "parseHTML",
+      25
+     ],
+     [
+      "scriptParseCompile",
+      21
+     ]
+    ],
+    "obs2": {
+     "fp": 176,
+     "si": 316,
+     "lastVisual": 2488
+    },
+    "tti": 2690.87925,
+    "boot": [
+     [
+      "/faq",
+      275,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      215,
+      52
+     ],
+     [
+      "Unattributable",
+      152,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1658.7587999999998,
+    "largest-contentful-paint": 2471.6784,
+    "total-blocking-time": 5,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1658.7587999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.9196,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":467.17876330313544,\"percent\":\"19%\"},{\"phase\":\"Render Delay\",\"timing\":1551.5800366968642,\"percent\":\"63%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      22,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      43
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      23,
+      60
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      24,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      29,
+      56
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      32,
+      49
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      41,
+      60
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      57
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      49,
+      61
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      107,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      110
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 163,
+     "lcp": 163,
+     "dcl": 0,
+     "load": 155
+    },
+    "cpu": 712.9280000000006,
+    "lt": [
+     [
+      "/faq",
+      661,
+      84
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2565,
+      60
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      269
+     ],
+     [
+      "styleLayout",
+      229
+     ],
+     [
+      "paintCompositeRender",
+      83
+     ],
+     [
+      "scriptEvaluation",
+      78
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "parseHTML",
+      25
+     ]
+    ],
+    "obs2": {
+     "fp": 163,
+     "si": 300,
+     "lastVisual": 2489
+    },
+    "tti": 2555.7841799999997,
+    "boot": [
+     [
+      "/faq",
+      404,
+      8
+     ],
+     [
+      "Unattributable",
+      153,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      124,
+      60
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 25,
+     "dv": "2.6 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-92-META\",\"path\":\"1,HTML,0,HEAD,3,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1660.3112999999998,
+    "largest-contentful-paint": 2634.1854999999996,
+    "total-blocking-time": 17,
+    "cumulative-layout-shift": 0,
+    "speed-index": 1660.3112999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide2-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.4371,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":297.02632405597194,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1883.7220759440277,\"percent\":\"72%\"}]}]}",
+    "req": [
+     [
+      "/faq",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      24,
+      43
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      26,
+      45
+     ],
+     [
+      "/img/projects/slide2-768.avif",
+      "Image",
+      "High",
+      41,
+      27,
+      45
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      31,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      32,
+      57
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      33,
+      67
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      43,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      44,
+      60
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      47,
+      72
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      101,
+      108
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      104,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      114
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      115
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 162,
+     "lcp": 162,
+     "dcl": 0,
+     "load": 149
+    },
+    "cpu": 726.8840000000005,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      67
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2567,
+      67
+     ],
+     [
+      "/faq",
+      698,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      293
+     ],
+     [
+      "styleLayout",
+      208
+     ],
+     [
+      "paintCompositeRender",
+      84
+     ],
+     [
+      "scriptEvaluation",
+      80
+     ],
+     [
+      "parseHTML",
+      40
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 162,
+     "si": 279,
+     "lastVisual": 2471
+    },
+    "tti": 2634.1854999999996,
+    "boot": [
+     [
+      "/faq",
+      389,
+      8
+     ],
+     [
+      "Unattributable",
+      181,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      126,
+      61
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ],
+ "/paradise-valley-outdoor-lighting": [
+  {
+   "cats": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 25,
+     "dv": "2.3 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1658.7996,
+    "largest-contentful-paint": 2325.6659999999997,
+    "total-blocking-time": 5.5,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1658.7996,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.9332,\"percent\":\"19%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":493.773893924987,\"percent\":\"21%\"},{\"phase\":\"Render Delay\",\"timing\":1378.9589060750127,\"percent\":\"59%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      23,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      24,
+      57
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      26,
+      60
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      56
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      27,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      43,
+      61
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      55,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      55,
+      68
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      106,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      112
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      107,
+      113
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 149,
+     "lcp": 149,
+     "dcl": 0,
+     "load": 148
+    },
+    "cpu": 741.0800000000007,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2412,
+      61
+     ],
+     [
+      "/paradise-valley-outdoor-lighting",
+      665,
+      60
+     ],
+     [
+      "/paradise-valley-outdoor-lighting",
+      725,
+      57
+     ],
+     [
+      "Unattributable",
+      612,
+      53
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      291
+     ],
+     [
+      "other",
+      244
+     ],
+     [
+      "scriptEvaluation",
+      82
+     ],
+     [
+      "paintCompositeRender",
+      62
+     ],
+     [
+      "scriptParseCompile",
+      35
+     ],
+     [
+      "parseHTML",
+      26
+     ]
+    ],
+    "obs2": {
+     "fp": 149,
+     "si": 242,
+     "lastVisual": 2462
+    },
+    "tti": 2406.55274,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      450,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      128,
+      64
+     ],
+     [
+      "Unattributable",
+      121,
+      5
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1661.97945,
+    "largest-contentful-paint": 2471.9726,
+    "total-blocking-time": 6,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1661.97945,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.99315,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":21.9105789970651,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":422.92884217753254,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1573.1400288254024,\"percent\":\"64%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      32,
+      47
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      48
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      34,
+      64
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      36,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      39,
+      57
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      39,
+      56
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      47,
+      63
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      48,
+      66
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      48,
+      67
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      109,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      109,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      110,
+      114
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 146,
+     "lcp": 179,
+     "dcl": 0,
+     "load": 150
+    },
+    "cpu": 779.3240000000011,
+    "lt": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      721,
+      77
+     ],
+     [
+      "Unattributable",
+      604,
+      73
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2416,
+      56
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      283
+     ],
+     [
+      "other",
+      280
+     ],
+     [
+      "paintCompositeRender",
+      71
+     ],
+     [
+      "scriptParseCompile",
+      65
+     ],
+     [
+      "scriptEvaluation",
+      58
+     ],
+     [
+      "parseHTML",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 146,
+     "si": 238,
+     "lastVisual": 2460
+    },
+    "tti": 2471.9726,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      445,
+      8
+     ],
+     [
+      "Unattributable",
+      162,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      131,
+      40
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1659.0588,
+    "largest-contentful-paint": 2466.0784,
+    "total-blocking-time": 4,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1659.0588,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":453.0196,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":138.3685548349609,\"percent\":\"6%\"},{\"phase\":\"Load Time\",\"timing\":279.38002492817895,\"percent\":\"11%\"},{\"phase\":\"Render Delay\",\"timing\":1595.31022023686,\"percent\":\"65%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      38,
+      48
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      38,
+      49
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      39,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      39,
+      46
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      39,
+      54
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      39,
+      54
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "High",
+      4,
+      46,
+      61
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      49,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      50,
+      63
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      105,
+      109
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      111
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      106,
+      111
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":303},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":903},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":153}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 164,
+     "lcp": 164,
+     "dcl": 0,
+     "load": 147
+    },
+    "cpu": 751.3960000000008,
+    "lt": [
+     [
+      "Unattributable",
+      603,
+      69
+     ],
+     [
+      "/paradise-valley-outdoor-lighting",
+      679,
+      64
+     ],
+     [
+      "/paradise-valley-outdoor-lighting",
+      743,
+      61
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2412,
+      54
+     ]
+    ],
+    "mwb": [
+     [
+      "styleLayout",
+      310
+     ],
+     [
+      "other",
+      252
+     ],
+     [
+      "scriptEvaluation",
+      72
+     ],
+     [
+      "paintCompositeRender",
+      67
+     ],
+     [
+      "scriptParseCompile",
+      30
+     ],
+     [
+      "parseHTML",
+      20
+     ]
+    ],
+    "obs2": {
+     "fp": 164,
+     "si": 257,
+     "lastVisual": 2486
+    },
+    "tti": 2466.0784,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      466,
+      8
+     ],
+     [
+      "Unattributable",
+      137,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      116,
+      54
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.86,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.89,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1915.4742,
+    "largest-contentful-paint": 2538.1855,
+    "total-blocking-time": 48,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1915.4742,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.2371,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":28.273525655554693,\"percent\":\"1%\"},{\"phase\":\"Load Time\",\"timing\":319.8955384751673,\"percent\":\"13%\"},{\"phase\":\"Render Delay\",\"timing\":1737.779335869278,\"percent\":\"68%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      33,
+      39
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      39
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      34,
+      57
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      41
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      56
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      36,
+      53
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      39,
+      57
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      58
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      42,
+      63
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      120,
+      124
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      121,
+      124
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      121,
+      124
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      121,
+      125
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1052},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 183,
+     "lcp": 183,
+     "dcl": 0,
+     "load": 139
+    },
+    "cpu": 759.4800000000008,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2411,
+      98
+     ],
+     [
+      "Unattributable",
+      602,
+      82
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      319
+     ],
+     [
+      "styleLayout",
+      250
+     ],
+     [
+      "paintCompositeRender",
+      75
+     ],
+     [
+      "scriptEvaluation",
+      59
+     ],
+     [
+      "parseHTML",
+      39
+     ],
+     [
+      "scriptParseCompile",
+      18
+     ]
+    ],
+    "obs2": {
+     "fp": 183,
+     "si": 274,
+     "lastVisual": 2494
+    },
+    "tti": 2538.1855000000005,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      281,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      239,
+      41
+     ],
+     [
+      "Unattributable",
+      197,
+      4
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1663.12095,
+    "largest-contentful-paint": 2483.12095,
+    "total-blocking-time": 15.626350000000002,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1663.12095,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.37365,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":121.69621290970235,\"percent\":\"5%\"},{\"phase\":\"Load Time\",\"timing\":457.4170171052008,\"percent\":\"18%\"},{\"phase\":\"Render Delay\",\"timing\":1449.6340699850969,\"percent\":\"58%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      2,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      32,
+      42
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      33,
+      46
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      34,
+      61
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      34,
+      40
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      34,
+      58
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      35,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      42,
+      62
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      42,
+      62
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      46,
+      64
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      110
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      105,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      110
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      105,
+      116
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":904},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":304},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":154}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 148,
+     "lcp": 148,
+     "dcl": 136,
+     "load": 151
+    },
+    "cpu": 736.1200000000002,
+    "lt": [
+     [
+      "Unattributable",
+      604,
+      87
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      2422,
+      70
+     ],
+     [
+      "/paradise-valley-outdoor-lighting",
+      700,
+      61
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      303
+     ],
+     [
+      "styleLayout",
+      198
+     ],
+     [
+      "scriptEvaluation",
+      83
+     ],
+     [
+      "paintCompositeRender",
+      66
+     ],
+     [
+      "scriptParseCompile",
+      54
+     ],
+     [
+      "parseHTML",
+      33
+     ]
+    ],
+    "obs2": {
+     "fp": 148,
+     "si": 239,
+     "lastVisual": 2472
+    },
+    "tti": 2487.931965,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      337,
+      8
+     ],
+     [
+      "Unattributable",
+      203,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      147,
+      56
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.87,
+     "w": 10,
+     "dv": "1.9 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.89,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1899.9458,
+    "largest-contentful-paint": 2519.3644999999997,
+    "total-blocking-time": 30,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1899.9458,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":452.4729,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":0,\"percent\":\"0%\"},{\"phase\":\"Load Time\",\"timing\":96.52709302216124,\"percent\":\"4%\"},{\"phase\":\"Render Delay\",\"timing\":1970.3645069778386,\"percent\":\"78%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      3
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      21,
+      34
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      22,
+      36
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      22,
+      36
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      26,
+      33
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      27,
+      42
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      29,
+      40
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      34,
+      43
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      40,
+      44
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      40,
+      57
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      103,
+      108
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      103,
+      109
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      109
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      104,
+      110
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":1052},{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":302},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":152}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 170,
+     "lcp": 170,
+     "dcl": 101,
+     "load": 118
+    },
+    "cpu": 658.6680000000007,
+    "lt": [
+     [
+      "/script.min.js?v=20261129bandgen",
+      2412,
+      80
+     ],
+     [
+      "Unattributable",
+      602,
+      68
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      266
+     ],
+     [
+      "styleLayout",
+      196
+     ],
+     [
+      "paintCompositeRender",
+      69
+     ],
+     [
+      "scriptEvaluation",
+      53
+     ],
+     [
+      "parseHTML",
+      51
+     ],
+     [
+      "scriptParseCompile",
+      23
+     ]
+    ],
+    "obs2": {
+     "fp": 170,
+     "si": 262,
+     "lastVisual": 2481
+    },
+    "tti": 2519.3644999999997,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      257,
+      8
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      200,
+      36
+     ],
+     [
+      "Unattributable",
+      169,
+      5
+     ]
+    ]
+   },
+   "tries": 0
+  },
+  {
+   "cats": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 69
+   },
+   "fails": {
+    "first-contentful-paint": {
+     "cat": "performance",
+     "score": 0.93,
+     "w": 10,
+     "dv": "1.7 s",
+     "items": []
+    },
+    "largest-contentful-paint": {
+     "cat": "performance",
+     "score": 0.9,
+     "w": 25,
+     "dv": "2.5 s",
+     "items": []
+    },
+    "is-crawlable": {
+     "cat": "seo",
+     "score": 0,
+     "w": 4.043478260869565,
+     "dv": "",
+     "items": [
+      {
+       "source": "{\"type\":\"node\",\"lhId\":\"1-91-META\",\"path\":\"1,HTML,0,HEAD,4,META\",\"selector\":\"head > meta\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height"
+      }
+     ]
+    }
+   },
+   "m": {
+    "first-contentful-paint": 1664.3375999999998,
+    "largest-contentful-paint": 2472.8959999999997,
+    "total-blocking-time": 0,
+    "cumulative-layout-shift": 0.001489752601118669,
+    "speed-index": 1664.3375999999998,
+    "lcpEl": "<div class=\\"
+   },
+   "warn": [],
+   "diag": {
+    "err": null,
+    "lcp": "{\"type\":\"list\",\"items\":[{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-DIV\",\"path\":\"1,HTML,1,BODY,5,MAIN,0,SECTION,0,DIV\",\"selector\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\",\"boundingRect\":{\"top\":0,\"bottom\":453,\"left\":0,\"right\":412,\"width\":412,\"height\":453},\"snippet\":\"<div class=\\\"page-hero__bg\\\" style=\\\"--hero-bg: url('/img/projects/slide8-1280.avif'); --hero-bg-m: url('/img/proj…;\\\">\",\"nodeLabel\":\"body.simple-page > main#main-content > section.page-hero > div.page-hero__bg\"}}]},{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":454.7792,\"percent\":\"18%\"},{\"phase\":\"Load Delay\",\"timing\":73.003212825596,\"percent\":\"3%\"},{\"phase\":\"Load Time\",\"timing\":410.12155050225033,\"percent\":\"17%\"},{\"phase\":\"Render Delay\",\"timing\":1534.9920366721535,\"percent\":\"62%\"}]}]}",
+    "req": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      "Document",
+      "VeryHigh",
+      5,
+      1,
+      4
+     ],
+     [
+      "/fonts/alegreya-latin-500.woff2",
+      "Font",
+      "High",
+      24,
+      34,
+      44
+     ],
+     [
+      "/fonts/source-sans-3-latin-400.woff2",
+      "Font",
+      "High",
+      16,
+      34,
+      46
+     ],
+     [
+      "/img/projects/slide8-768.avif",
+      "Image",
+      "High",
+      19,
+      35,
+      62
+     ],
+     [
+      "/fonts.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      1,
+      35,
+      42
+     ],
+     [
+      "/styles.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      28,
+      36,
+      48
+     ],
+     [
+      "/pages.min.css?v=20261129bandgen",
+      "Stylesheet",
+      "VeryHigh",
+      4,
+      37,
+      52
+     ],
+     [
+      "/img/logo-160.png",
+      "Image",
+      "Medium",
+      4,
+      43,
+      53
+     ],
+     [
+      "/site-config.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      10,
+      46,
+      52
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      "Script",
+      "Low",
+      40,
+      48,
+      63
+     ],
+     [
+      "/fonts/source-sans-3-latin-600.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      98,
+      109
+     ],
+     [
+      "/fonts/alegreya-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      24,
+      98,
+      111
+     ],
+     [
+      "/fonts/source-sans-3-latin-700.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      100,
+      113
+     ],
+     [
+      "/fonts/source-sans-3-latin-500.woff2",
+      "Font",
+      "VeryHigh",
+      16,
+      101,
+      113
+     ]
+    ],
+    "rb": "[{\"url\":\"http://127.0.0.1:8080/pages.min.css?v=20261129bandgen\",\"totalBytes\":3938,\"wastedMs\":305},{\"url\":\"http://127.0.0.1:8080/styles.min.css?v=20261129bandgen\",\"totalBytes\":28198,\"wastedMs\":905},{\"url\":\"http://127.0.0.1:8080/fonts.min.css?v=20261129bandgen\",\"totalBytes\":1076,\"wastedMs\":155}]",
+    "vp": {
+     "mobile": true,
+     "width": 412,
+     "height": 823,
+     "deviceScaleFactor": 1.75,
+     "disabled": false
+    },
+    "obs": {
+     "fcp": 130,
+     "lcp": 167,
+     "dcl": 0,
+     "load": 141
+    },
+    "cpu": 693.5760000000006,
+    "lt": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      692,
+      78
+     ],
+     [
+      "Unattributable",
+      605,
+      75
+     ]
+    ],
+    "mwb": [
+     [
+      "other",
+      278
+     ],
+     [
+      "styleLayout",
+      220
+     ],
+     [
+      "scriptEvaluation",
+      74
+     ],
+     [
+      "paintCompositeRender",
+      68
+     ],
+     [
+      "parseHTML",
+      28
+     ],
+     [
+      "scriptParseCompile",
+      24
+     ]
+    ],
+    "obs2": {
+     "fp": 130,
+     "si": 238,
+     "lastVisual": 2460
+    },
+    "tti": 2472.8959999999997,
+    "boot": [
+     [
+      "/paradise-valley-outdoor-lighting",
+      370,
+      8
+     ],
+     [
+      "Unattributable",
+      177,
+      4
+     ],
+     [
+      "/script.min.js?v=20261129bandgen",
+      110,
+      57
+     ]
+    ]
+   },
+   "tries": 0
+  }
+ ]
+}
