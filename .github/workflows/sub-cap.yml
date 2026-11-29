@@ -23,7 +23,7 @@ jobs:
           npx playwright install --with-deps chromium
       - run: |
           if [ "${{ matrix.hinting }}" = none ]; then export HINTING_NONE=1; fi
-          node .github/shots/sub-cap.js . docs/screenshots/body-fallback/probe/sub-cap-${{ matrix.hinting }}.json
+          WIDTHS=768 CAPS=14.5,17.2,0.02 node .github/shots/sub-cap.js . docs/screenshots/body-fallback/probe/sub-fine-${{ matrix.hinting }}.json
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

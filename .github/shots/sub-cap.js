@@ -8,8 +8,8 @@ const { chromium } = require('playwright');
 const [siteDir, outFile] = process.argv.slice(2, 4).map((v) => path.resolve(v));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.woff2': 'font/woff2', '.ico': 'image/x-icon' };
 const PAGES = ['/about', '/contact', '/portfolio', '/services', '/services/artificial-turf', '/services/desert-landscaping', '/services/fire-features', '/services/hardscaping', '/services/irrigation', '/services/landscape-design', '/services/outdoor-kitchens', '/services/outdoor-lighting', '/services/pergola-shade'];
-const WIDTHS = [390, 701, 768, 834, 1000, 1440];
-const CAPS = [null]; for (let c = 150; c <= 206; c += 1) CAPS.push(c / 10);
+const WIDTHS = process.env.WIDTHS ? process.env.WIDTHS.split(',').map(Number) : [390, 701, 768, 834, 1000, 1440];
+const CAPS = [null]; if (process.env.CAPS) { const [a, b, s] = process.env.CAPS.split(',').map(Number); for (let c = a; c <= b + 1e-9; c += s) CAPS.push(+c.toFixed(3)); } else { for (let c = 150; c <= 206; c += 1) CAPS.push(c / 10); }
 function serve(root) {
   const server = http.createServer((req, res) => {
     const p = decodeURIComponent(req.url.split('?')[0]); let f = null;
