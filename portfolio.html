@@ -29,9 +29,10 @@
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/portfolio" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerabout3" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innerabout3" />
-  <link rel="stylesheet" href="/portfolio.min.css?v=20261129innerabout3" />
+  <link rel="preload" as="image" href="/img/projects/pergola-lights-1280.avif" type="image/avif" fetchpriority="high" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerportfolio1" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129innerportfolio1" />
+  <link rel="stylesheet" href="/portfolio.min.css?v=20261129innerportfolio1" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -124,16 +125,27 @@
 
   <main id="main-content">
 
-    <!-- PAGE OPENER (5.07: short, type-led, the work starts on the first scroll) -->
-    <section class="pf-hero pf-hero--short">
-      <div class="pf-hero__inner container">
-        <h1 class="pf-hero__title">Project examples</h1>
-        <p class="pf-hero__sub">Pool decks, shade, fire features and desert yards around the Valley. Pick a type, then open any project.</p>
+    <section class="inner-hero" aria-labelledby="portfolio-heading">
+      <div class="inner-hero__inner">
+        <div class="inner-hero__content">
+          <h1 class="inner-hero__heading" id="portfolio-heading">Project examples</h1>
+          <p class="inner-hero__sub">Pool decks, shade, fire features and desert yards around the Valley. Pick a type, then open any project.</p>
+          <div class="inner-hero__actions">
+            <a class="inner-hero__btn" href="#pf-filters">See the projects</a>
+          </div>
+        </div>
+        <figure class="inner-hero__media">
+          <picture>
+            <source type="image/avif" srcset="/img/projects/pergola-lights-1280.avif" />
+            <img class="inner-hero__photo" src="/img/projects/pergola-lights.jpg" width="2000" height="1336" alt="Wood pergola posts strung with warm bulb lights under a leafy tree canopy at dusk, with a tall cactus below" fetchpriority="high" decoding="async" />
+          </picture>
+          <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- FILTER TABS -->
-    <div class="pf-filters container">
+    <div class="pf-filters container" id="pf-filters">
       <div class="pf-filters__inner">
         <button type="button" class="pf-filter is-active" data-filter="all">All Projects <span class="pf-filter__count" aria-hidden="true"></span></button>
         <button type="button" class="pf-filter" data-filter="backyard">Backyard Resort <span class="pf-filter__count" aria-hidden="true"></span></button>
@@ -492,8 +504,8 @@
     </div>
   </div>
 
-  <script src="/site-config.js?v=20261129innerabout3" defer></script>
-  <script src="/script.min.js?v=20261129innerabout3" defer></script>
-  <script src="/portfolio.min.js?v=20261129innerabout3" defer></script>
+  <script src="/site-config.js?v=20261129innerportfolio1" defer></script>
+  <script src="/script.min.js?v=20261129innerportfolio1" defer></script>
+  <script src="/portfolio.min.js?v=20261129innerportfolio1" defer></script>
 </body>
 </html>
