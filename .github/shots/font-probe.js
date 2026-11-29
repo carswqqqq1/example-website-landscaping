@@ -69,8 +69,8 @@ const FACE = (family, weight, src, adj, asc, desc) => `@font-face{font-family:'$
 const SERIF = "local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif')";
 const SANS = "local('Arial'), local('ArialMT'), local('Liberation Sans')";
 const CANDIDATES = [];
-for (const adj of [83.0, 84.0, 85.0, 86.0, 86.5, 87.0, 87.5, 87.75, 88.0, 88.5, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
-for (const adj of [93.67, 94.25, 94.75, 95.0, 95.25, 95.5, 96.0, 96.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
+for (const adj of [86.75, 87.0, 87.25, 87.5, 87.75, 88.0, 88.25, 88.5, 89.01]) CANDIDATES.push({ name: 'head500 ' + adj, css: FACE('Alegreya Fallback', 500, SERIF, adj, 99.99, 33.71), score: {} });
+for (const adj of [93.0, 93.67, 94.0, 94.25, 94.5, 94.75, 95.0, 95.5]) CANDIDATES.push({ name: 'body400 ' + adj, css: FACE('Source Sans 3 Fallback', '300 400', SANS, adj, 108.89, 42.7), score: {} });
 
 (async () => {
   const server = await serve(siteDir);
