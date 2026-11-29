@@ -1,0 +1,28 @@
+name: PR 70 screenshots (temporary, scratch branch)
+on:
+  push:
+    branches: [claude/project-thread-r551in-leftover-shots]
+    paths: ['.github/workflows/ls-shots.yml', '.github/shots/**']
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.61.0
+          npx playwright install --with-deps chromium
+      - run: |
+          git worktree add /tmp/before 5e54e6c
+          node .github/shots/shots.js /tmp/before . docs/screenshots/leftover-shifts/shots
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/leftover-shifts/shots
+          git commit -m "PR 70 screenshots" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i * 5)); done; exit 1
