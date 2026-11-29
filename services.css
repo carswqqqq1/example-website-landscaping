@@ -1245,3 +1245,62 @@ body[data-service-slug="irrigation"] .service-hero__bg {
     background: radial-gradient(closest-side, rgba(18,12,8,.72) 0%, rgba(18,12,8,.64) 55%, rgba(18,12,8,.32) 80%, rgba(18,12,8,0) 100%);
   }
 }
+
+/* De-AI pass 2: labels in sentence case, no wide tracking */
+.services-hub-hero__proof, .service-review-proof{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-breadcrumb{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-proof__item p{text-transform:none;letter-spacing:0;}
+.service-card__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-card__range span{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-gallery__chip{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-story-card__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-story-card__location{text-transform:none;letter-spacing:0;}
+.service-related__links a{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.service-related__eyebrow{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+
+/* De-AI pass 2: proof line without icon tiles, no left-bar cards, no step counters */
+.service-proof-strip { padding-block: 1rem; }
+.service-proof-strip__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 0;
+}
+.service-proof__icon { display: none; }
+.service-proof__item {
+  padding: .35rem 1.25rem;
+  border: 0;
+  border-left: 1px solid #e4d9c8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.service-proof__item:first-child { padding-left: 0; border-left: 0; }
+.service-proof__item p { margin: 0; font-size: .9375rem; font-weight: 500; }
+@media (max-width: 700px) {
+  .service-proof-strip__inner { flex-direction: column; }
+  .service-proof__item { padding: .3rem 0; border-left: 0; }
+}
+.service-proof-blurbs {
+  display: block;
+  border-top: 1px solid #e4d9c8;
+}
+.service-proof-blurbs__item {
+  padding: 1rem 0;
+  border: 0;
+  border-bottom: 1px solid #e4d9c8;
+  border-radius: 0;
+  background: transparent;
+}
+.service-step__num { display: none; }
+.service-steps {
+  display: block;
+  border-top: 1px solid #e4d9c8;
+}
+.service-step {
+  padding: 1rem 0;
+  border: 0;
+  border-bottom: 1px solid #e4d9c8;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}

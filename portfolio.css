@@ -832,3 +832,12 @@ body.has-pf-lightbox-open .scroll-top {
   .pf-hero--short { padding-top: calc(72px + .75rem); padding-bottom: .5rem; }
   .pf-hero--short .pf-hero__title { font-size: 1.8rem; }
 }
+
+/* De-AI pass 2: labels in sentence case, no wide tracking */
+.pf-item__chip{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.pf-item__tag{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.pf-lightbox__chip{text-transform:none;letter-spacing:0;font-size:.8125rem;}
+.pf-item__chip, .pf-lightbox__backdrop, .portfolio-page .nav {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}

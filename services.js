@@ -87,7 +87,6 @@
     return items.map(function (item) {
       return '' +
         '<article class="service-proof__item">' +
-        '  <span class="service-proof__icon">' + iconMarkup(item.icon) + '</span>' +
         '  <p>' + item.label + '</p>' +
         '</article>';
     }).join('');
