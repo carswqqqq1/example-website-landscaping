@@ -23,12 +23,12 @@
   <link rel="manifest" href="/manifest.json" />
   <link rel="canonical" href="https://demo.tryarroyo.com/services/artificial-turf" />
   <link rel="alternate" hreflang="en-us" href="https://demo.tryarroyo.com/services/artificial-turf" />
-  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/slide4-640.avif 1200w, /img/projects/slide4-1280.avif 1620w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/avif" imagesrcset="/img/projects/turf-patio-640.avif 1200w, /img/projects/turf-patio-1280.avif 2000w" imagesizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" fetchpriority="high" />
     <link rel="preload" as="font" href="/fonts/alegreya-latin-500.woff2" type="font/woff2" crossorigin />
   <link rel="preload" as="font" href="/fonts/source-sans-3-latin-400.woff2" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/fonts.min.css?v=20261129innerservice1" />
-  <link rel="stylesheet" href="/styles.min.css?v=20261129innerservice1" />
-  <link rel="stylesheet" href="/services.min.css?v=20261129innerservice1" />
+  <link rel="stylesheet" href="/fonts.min.css?v=20261129servicecls1" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261129servicecls1" />
+  <link rel="stylesheet" href="/services.min.css?v=20261129servicecls1" />
 
   <script type="application/ld+json">
     {
@@ -158,8 +158,8 @@
         </div>
         <figure class="inner-hero__media">
           <picture>
-            <source type="image/avif" srcset="/img/projects/slide4-640.avif 1200w, /img/projects/slide4-1280.avif 1620w" sizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" />
-            <img class="inner-hero__photo" src="/img/projects/slide4.webp" width="1620" height="860" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool" fetchpriority="high" decoding="async" />
+            <source type="image/avif" srcset="/img/projects/turf-patio-640.avif 1200w, /img/projects/turf-patio-1280.avif 2000w" sizes="(max-width: 700px) 100vw, (max-width: 1000px) calc(100vw - 5rem), 48vw" />
+            <img class="inner-hero__photo" src="/img/projects/turf-patio.jpg" width="2000" height="1336" alt="Backyard lawn and paver patio with a pergola frame" fetchpriority="high" decoding="async" />
           </picture>
           <figcaption class="inner-hero__caption">Sample photo, not a past project</figcaption>
         </figure>
@@ -167,7 +167,11 @@
     </section>
 
     <section class="service-proof-strip" aria-label="Trust indicators">
-      <div class="container service-proof-strip__inner" id="service-proof"><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.2 7.8-8 9-4.8-1.2-8-4-8-9V7l8-4z"></path><path d="M9 12l2 2 4-4"></path></svg></span><p>Example: North Scottsdale turf with a paver border, clean seam lines and drainage correction.</p></article><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19h16"></path><path d="M5 19V7l7-4 7 4v12"></path><path d="M9 12h6"></path></svg></span><p>Example: Arcadia backyard with a low-maintenance turf layout planned to stay usable through summer heat.</p></article><article class="service-proof__item"><span class="service-proof__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h10"></path><path d="M17 17l2 2 3-3"></path></svg></span><p>Example: Phoenix front yard with turf and drought-tolerant planting for curb appeal.</p></article></div>
+      <div class="container service-proof-strip__inner" id="service-proof" data-prerendered>
+        <article class="service-proof__item">  <p>Free on-site estimates</p></article>
+        <article class="service-proof__item">  <p>Written scope before work starts</p></article>
+        <article class="service-proof__item">  <p>Reply within one business day</p></article>
+      </div><!-- /service-proof -->
     </section>
 
     <section class="service-block">
@@ -175,9 +179,19 @@
         <header class="service-block__header reveal reveal--left">
           <h2 class="section-title">Scope and Deliverables</h2>
         </header>
-        <ul class="service-checklist reveal reveal--right reveal--d2" id="service-what-you-get"><li>Turf product recommendations for your use case</li><li>Sub-base prep and grading for long-term performance</li><li>Drainage and edge-detail planning</li><li>Seam management for clean visual flow</li><li>Integration with pavers, planters, and landscape beds</li><li>Optional putting green layout planning for backyard use</li><li>Low-maintenance care guidance after install</li></ul>
+        <ul class="service-checklist reveal reveal--right reveal--d2" id="service-what-you-get"><li>Turf product recommendations matched to your use case</li><li>Sub-base prep and grading for long-term performance</li><li>Drainage and edge-detail planning</li><li>Seam management for clean visual flow</li><li>Integration with pavers, planters, and landscape beds</li><li>Optional putting green layout planning for backyard use</li><li>Low-maintenance care guidance after install</li></ul>
+        <!-- service-cards -->
+        <div class="service-range reveal" id="service-typical-range"><div class="service-range__intro">  <h3>Typical Project Range</h3></div><div class="service-range__content">  <p class="service-range__value">$5k-$15k</p>  <p class="service-range__note">Final pricing depends on scope and site conditions.</p></div></div>
+        <div class="service-fit reveal" id="service-fit"><article class="service-fit__panel">  <h3>Good fit if</h3>  <ul><li>You want a tidier lawn look with less water and less weekly maintenance.</li><li>You need turf tied into pavers, borders, planting, or a small play/putting area.</li><li>You care about base prep, drainage, and seams instead of just the cheapest roll of turf.</li></ul></article><article class="service-fit__panel">  <h3>Plan for</h3>  <ul><li>Square footage, base depth, edge complexity, drainage, and turf product drive pricing.</li><li>Heat exposure matters. Layout and product choice should match how the space is used.</li><li>Old grass, rock, concrete, or irrigation may need removal or adjustment first.</li></ul></article></div>
+        <div class="service-quote-guide reveal" id="service-quote-guide"><article class="service-quote-guide__panel service-quote-guide__panel--dark">  <h3>What Changes Artificial Turf Pricing</h3>  <ul><li>Square footage, turf product, base depth, drainage, seams, edge complexity, and removal work.</li><li>Pet use, heat exposure, putting or play areas, and how turf connects to pavers or planting beds.</li><li>Existing grass, rock, irrigation, concrete, grade changes, and access for base material.</li></ul></article><article class="service-quote-guide__panel">  <h3>What Helps Us Respond Faster</h3>  <ul><li>Approximate turf area and photos of edges, gates, slopes, irrigation, and adjacent surfaces.</li><li>How the turf will be used: pets, kids, putting, curb appeal, or low-maintenance green.</li><li>Whether old grass, rock, concrete, or sprinklers need removal or adjustment.</li></ul>  <a class="text-link" href="../free-consultation?service=artificial-turf&source=service_page&autostart=1">Get a Free Quote &rarr;</a></article></div>
+        <div class="service-proof-blurbs reveal"><article class="service-proof-blurbs__item">  <p>Example: North Scottsdale turf with a paver border, clean seam lines and drainage correction.</p></article><article class="service-proof-blurbs__item">  <p>Example: Arcadia backyard with a low-maintenance turf layout planned to stay usable through summer heat.</p></article><article class="service-proof-blurbs__item">  <p>Example: Phoenix front yard with turf and drought-tolerant planting for curb appeal.</p></article></div>
+        <!-- /service-cards -->
       </div>
     </section>
+
+    <!-- service-band -->
+    <section class="service-band" id="service-photo-band" aria-label="Example project photo"><img src="../img/projects/slide7-1280.avif" srcset="../img/projects/slide7-640.avif 640w, ../img/projects/slide7-1280.avif 1280w" sizes="100vw" alt="Turf lawn framed by desert planting" loading="lazy" decoding="async" width="1280" height="675" /><p class="service-band__caption"><strong>Turf lawn framed by desert planting</strong><span>Phoenix, AZ &middot; Example project</span></p></section>
+    <!-- /service-band -->
 
     <section class="service-block service-block--alt">
       <div class="container">
@@ -194,49 +208,14 @@
           <h2 class="section-title">Example Projects</h2>
           <p>Tap any image to request a project like it.</p>
         </header>
-        <div class="service-gallery" id="service-gallery"><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/slide4-640.avif" />
-        <img src="../img/projects/slide4.webp" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1620" height="860" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf & Stepping Pavers</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/slide6-640.avif" />
-        <img src="../img/projects/slide6.webp" alt="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf Around the Pool</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/slide7-640.avif" />
-        <img src="../img/projects/slide7.webp" alt="Backyard with a gravel planting island, palms, turf and a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf & Gravel Island</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/turf-patio-640.avif" />
-        <img src="../img/projects/turf-patio.jpg" alt="Backyard lawn and paver patio with a pergola frame" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1000" height="668" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf by the Pergola</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/zen-garden-640.avif" />
-        <img src="../img/projects/zen-garden.jpg" alt="Side yard with stepping stones, desert plants and a small water feature" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="954" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf Strip in a Side Yard</span>
-    </a><a class="service-gallery__item" href="/portfolio?service=artificial-turf">
-      <picture>
-        <source type="image/avif" srcset="../img/projects/after-30-640.avif" />
-        <img src="../img/projects/after-30.jpg" alt="Linear fire table, landscape lighting and turf at dusk" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="880" height="670" />
-      </picture>
-      <span class="service-gallery__chip">Turf</span>
-      <span class="service-gallery__label">Turf Along the Patio</span>
-    </a></div>
+        <div class="service-gallery" id="service-gallery" data-prerendered>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+%26+Stepping+Pavers&selected_image=img%2Fprojects%2Fslide4.webp" aria-label="Request a project like Turf & Stepping Pavers">  <picture>    <source type="image/avif" srcset="../img/projects/slide4-640.avif" />    <img src="../img/projects/slide4.webp" alt="Paver steps, turf with stepping pavers and lounge seating beside a pool" title="Paver steps, turf with stepping pavers and lounge seating beside a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1620" height="860" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf & Stepping Pavers</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+Around+the+Pool&selected_image=img%2Fprojects%2Fslide6.webp" aria-label="Request a project like Turf Around the Pool">  <picture>    <source type="image/avif" srcset="../img/projects/slide6-640.avif" />    <img src="../img/projects/slide6.webp" alt="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" title="Pool with a rock waterfall, turf and desert planting below Camelback Mountain" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf Around the Pool</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+%26+Gravel+Island&selected_image=img%2Fprojects%2Fslide7.webp" aria-label="Request a project like Turf & Gravel Island">  <picture>    <source type="image/avif" srcset="../img/projects/slide7-640.avif" />    <img src="../img/projects/slide7.webp" alt="Backyard with a gravel planting island, palms, turf and a pool" title="Backyard with a gravel planting island, palms, turf and a pool" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf & Gravel Island</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+by+the+Pool&selected_image=img%2Fprojects%2Fslide10.webp" aria-label="Request a project like Turf by the Pool">  <picture>    <source type="image/avif" srcset="../img/projects/slide10-640.avif" />    <img src="../img/projects/slide10.webp" alt="A backyard pool with a boulder waterfall, two blue umbrellas, turf and desert plants below red rock mountains at sunset" title="A backyard pool with a boulder waterfall, two blue umbrellas, turf and desert plants below red rock mountains at sunset" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1630" height="860" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf by the Pool</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+Strip+in+a+Side+Yard&selected_image=img%2Fprojects%2Fzen-garden.jpg" aria-label="Request a project like Turf Strip in a Side Yard">  <picture>    <source type="image/avif" srcset="../img/projects/zen-garden-640.avif" />    <img src="../img/projects/zen-garden.jpg" alt="Side yard with stepping stones, desert plants and a small water feature" title="Side yard with stepping stones, desert plants and a small water feature" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="1600" height="954" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf Strip in a Side Yard</span></a>
+          <a class="service-gallery__item" href="../free-consultation?service=artificial-turf&source=service_gallery&autostart=1&selected_project_label=Turf+Along+the+Patio&selected_image=img%2Fprojects%2Fafter-30.jpg" aria-label="Request a project like Turf Along the Patio">  <picture>    <source type="image/avif" srcset="../img/projects/after-30-640.avif" />    <img src="../img/projects/after-30.jpg" alt="Linear fire table, landscape lighting and turf at dusk" title="Linear fire table, landscape lighting and turf at dusk" loading="lazy" decoding="async" sizes="(max-width: 768px) 100vw, 33vw" width="880" height="670" />  </picture>  <span class="service-gallery__chip">Turf</span>  <span class="service-gallery__label">Turf Along the Patio</span></a>
+        </div><!-- /service-gallery -->
       </div>
     </section>
 
@@ -394,9 +373,9 @@
     <a href="/free-consultation?service=artificial-turf&source=service_page&autostart=1" class="btn btn--outline-dark" data-service-consultation-link>Get a Free Quote</a>
   </div>
 
-  <script src="/site-config.js?v=20261129innerservice1" defer></script>
-  <script src="/services-data.min.js?v=20261129innerservice1" defer></script>
-  <script src="/services.min.js?v=20261129innerservice1" defer></script>
-  <script src="/script.min.js?v=20261129innerservice1" defer></script>
+  <script src="/site-config.js?v=20261129servicecls1" defer></script>
+  <script src="/services-data.min.js?v=20261129servicecls1" defer></script>
+  <script src="/services.min.js?v=20261129servicecls1" defer></script>
+  <script src="/script.min.js?v=20261129servicecls1" defer></script>
 </body>
 </html>
