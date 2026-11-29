@@ -449,14 +449,19 @@
     form.__serviceTypeEnhanced = true;
     var settings = options || {};
     var prefix = settings.prefix || (form.id || 'lead');
-    var wrapper = document.createElement('div');
-    wrapper.innerHTML = buildServiceTypeChooserHtml(prefix);
-    var chooser = wrapper.firstChild;
-    var chooserAnchor = settings.chooserAnchor || form.querySelector('.form-field');
-    if (chooserAnchor && chooserAnchor.parentNode) {
-      chooserAnchor.parentNode.insertBefore(chooser, chooserAnchor);
-    } else {
-      form.insertBefore(chooser, form.firstChild);
+    // A form can ship the chooser in its HTML (the free consultation quote starter does, with its
+    // project fields already hidden) so nothing moves when this script arrives on a slow connection.
+    var chooser = form.querySelector('[data-service-type-chooser]');
+    if (!chooser) {
+      var wrapper = document.createElement('div');
+      wrapper.innerHTML = buildServiceTypeChooserHtml(prefix);
+      chooser = wrapper.firstChild;
+      var chooserAnchor = settings.chooserAnchor || form.querySelector('.form-field');
+      if (chooserAnchor && chooserAnchor.parentNode) {
+        chooserAnchor.parentNode.insertBefore(chooser, chooserAnchor);
+      } else {
+        form.insertBefore(chooser, form.firstChild);
+      }
     }
     if (!settings.chooserOnly) {
       var groupsWrap = document.createElement('div');
