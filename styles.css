@@ -8009,7 +8009,11 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
     align-items: start;
   }
   .inner-hero__heading { grid-column: 1; grid-row: 1 / span 2; max-width: none; font-size: clamp(2.4rem, 5.4vw, 3.3rem); }
-  .inner-hero__sub { grid-column: 2; grid-row: 1; max-width: none; margin-top: 0; }
+  /* Capped in em so every subtitle breaks onto the same lines in Source Sans 3 and its fallback
+     face at tablet widths. Measured on all 13 inner hero pages: 15.32em to 15.36em is the only
+     range where none of them changes line count when the web font swaps in, with or without font
+     hinting. At this width the box is the same at every width from 701 to 1000px. */
+  .inner-hero__sub { grid-column: 2; grid-row: 1; max-width: 15.34em; margin-top: 0; }
   /* Buttons sit on the right under the sub, as on services in PR 50. */
   .inner-hero__actions { grid-column: 2; grid-row: 2; margin-top: 1.25rem; }
   /* Two buttons (about) would stack in the narrow right column and leave a hole above the heading,
