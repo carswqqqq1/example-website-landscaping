@@ -749,39 +749,6 @@
 /* ============================================================
    6.00 Premium design pass: About page
    ============================================================ */
-.page-hero__bg--about {
-  background-image: image-set(url('img/projects/slide4-1280.avif') type('image/avif'), url('img/projects/slide4.webp') type('image/webp'));
-  background-position: center 60%;
-}
-@media (max-width: 700px) {
-  .page-hero__bg--about {
-    background-image: image-set(url('img/projects/slide4-640.avif') type('image/avif'), url('img/projects/slide4.webp') type('image/webp'));
-  }
-}
-.page-hero--about {
-  min-height: min(78vh, 760px);
-  padding-top: 120px;
-}
-.page-hero--about .page-hero__overlay {
-  background:
-    linear-gradient(90deg, rgba(24,16,10,.42) 0%, rgba(24,16,10,.2) 50%, rgba(24,16,10,0) 80%),
-    linear-gradient(0deg, rgba(20,14,9,.4) 0%, rgba(20,14,9,0) 45%);
-}
-.page-hero--about .page-hero__inner { padding-bottom: clamp(2.75rem, 7vh, 4.5rem); }
-.page-hero--about h1 {
-  font-size: clamp(2.6rem, 5vw, 4.4rem);
-  font-weight: 500;
-  line-height: 1.03;
-  max-width: 16ch;
-}
-.page-hero--about p:not(.eyebrow) {
-  max-width: 54ch;
-  font-size: 1.125rem;
-  line-height: 1.65;
-  color: #fff;
-  text-shadow: 0 1px 12px rgba(0,0,0,.55);
-}
-
 .about-page .page-section { padding-block: clamp(4rem, 8vw, 6.5rem); }
 .about-story__grid {
   display: grid;
@@ -846,34 +813,7 @@
   .topic-list--numbered { grid-template-columns: 1fr; }
 }
 @media (max-width: 700px) {
-  .page-hero--about { min-height: 640px; padding-top: 104px; }
-  .page-hero--about .page-hero__overlay {
-    background: linear-gradient(180deg, rgba(20,14,9,.42) 0%, rgba(20,14,9,.14) 30%, rgba(20,14,9,.5) 100%);
-  }
-  .page-hero--about h1 { font-size: clamp(2.3rem, 10vw, 2.8rem); }
-  .page-hero--about p:not(.eyebrow) { font-size: 1.0625rem; }
   .about-band { height: 72vw; min-height: 280px; }
-}
-
-/* Local text backing: contrast behind the words, the rest of the photo stays bright. */
-.page-hero--about .page-hero__inner { position: relative; isolation: isolate; }
-.page-hero--about .page-hero__inner::before {
-  content: "";
-  position: absolute;
-  left: -18%;
-  right: 6%;
-  top: -18%;
-  bottom: -26%;
-  z-index: -1;
-  background: radial-gradient(closest-side, rgba(18,12,8,.72) 0%, rgba(18,12,8,.64) 55%, rgba(18,12,8,.32) 80%, rgba(18,12,8,0) 100%);
-  pointer-events: none;
-}
-@media (max-width: 768px) {
-  .page-hero--about .page-hero__inner::before {
-    left: -16%;
-    right: -16%;
-    background: radial-gradient(closest-side, rgba(18,12,8,.72) 0%, rgba(18,12,8,.64) 55%, rgba(18,12,8,.32) 80%, rgba(18,12,8,0) 100%);
-  }
 }
 
 /* De-AI pass 1: topic lists are ruled rows, not boxed tiles */
