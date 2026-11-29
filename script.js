@@ -11,7 +11,6 @@
   var PHONE_TRACKING = SITE_CONFIG.phoneTracking || {};
   var REVIEW_SUMMARY = SITE_CONFIG.reviewSummary || {};
   var GOOGLE_REVIEWS = SITE_CONFIG.googleReviews || {};
-  var SERVICE_AREAS = Array.isArray(SITE_CONFIG.serviceAreas) ? SITE_CONFIG.serviceAreas : [];
   var TRUST_ASSETS = SITE_CONFIG.trustAssets || {};
   var LOCATION_PAGES = SITE_CONFIG.locationPages || {};
   var PAGE_CONVERSION_GUIDES = SITE_CONFIG.pageConversionGuides || {};
@@ -32,10 +31,8 @@
   var SITE_PHONE_DISPLAY = PHONE.display || '(480) 555-0142';
   var DETECTED_LEAD_SOURCE = 'website';
   var SITE_EMAIL = SITE_CONFIG.email || 'hello@mesawren.example';
-  var SITE_ADDRESS_LINE1 = ADDRESS.line1 || '';
   var SITE_CITY = ADDRESS.city || 'Scottsdale';
   var SITE_STATE = ADDRESS.state || 'AZ';
-  var SITE_ZIP = ADDRESS.zip || '';
   var REVIEW_RATING = String(REVIEW_SUMMARY.rating || SITE_CONFIG.reviewRating || GOOGLE_REVIEWS.rating || '').trim();
   var REVIEW_COUNT = String(REVIEW_SUMMARY.count || SITE_CONFIG.reviewCount || GOOGLE_REVIEWS.count || '').trim();
   var REVIEW_SOURCE = String(REVIEW_SUMMARY.source || SITE_CONFIG.reviewSource || GOOGLE_REVIEWS.platform || 'Google').trim();
@@ -55,7 +52,6 @@
   var OFFER_SHORT_LABEL = String(PRIMARY_OFFER.shortLabel || 'Project Review').trim();
   var OFFER_FORM_TITLE = String(PRIMARY_OFFER.formTitle || 'Get a Free Quote').trim();
   var OFFER_SUBMIT_LABEL = String(PRIMARY_OFFER.submitLabel || 'Get My Free Quote').trim();
-  var OFFER_PROMISE = String(PRIMARY_OFFER.promise || 'No pressure, no obligation. We reply within one business day.').trim();
 
   function getLeadSubmissionEndpoint() {
     return LEAD_SUBMISSION_ENDPOINT;
@@ -787,12 +783,6 @@
     });
   }
 
-  function setHtml(selector, value) {
-    document.querySelectorAll(selector).forEach(function (el) {
-      el.innerHTML = value;
-    });
-  }
-
   function normalizePhone(rawValue) {
     return String(rawValue || '').replace(/\D/g, '');
   }
@@ -897,10 +887,8 @@
 
     setText('[data-site-email-display]', SITE_EMAIL);
 
-    setText('[data-site-address-line1]', SITE_ADDRESS_LINE1);
     setText('[data-site-city]', SITE_CITY);
     setText('[data-site-state]', SITE_STATE);
-    setText('[data-site-zip]', SITE_ZIP);
     setText('[data-site-name]', SITE_NAME);
     setText('[data-site-year]', String(new Date().getFullYear()));
     document.querySelectorAll('[data-site-name]').forEach(function (el) {
@@ -1128,62 +1116,6 @@
         });
       }
     });
-  }
-
-  function applyProjectFitCards() {
-    var fitGrid = document.querySelector('.project-fit__grid');
-    var configuredFit = SITE_CONFIG.projectFit;
-    if (!fitGrid || !Array.isArray(configuredFit) || !configuredFit.length) return;
-
-    fitGrid.innerHTML = '';
-
-    configuredFit.forEach(function (item) {
-      var article = document.createElement('article');
-      article.className = 'fit-card reveal';
-
-      var label = document.createElement('p');
-      label.className = 'fit-card__label';
-      label.textContent = item.label || 'Project Type';
-
-      var title = document.createElement('h3');
-      title.textContent = item.title || 'Landscape Project';
-
-      var description = document.createElement('p');
-      description.textContent = item.description || 'Tell us what you want to build and we will help you map the next step.';
-
-      var button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'fit-card__action';
-      button.setAttribute('data-service-choice', item.ctaService || item.title || 'Not sure yet');
-      button.textContent = OFFER_LABEL;
-
-      article.appendChild(label);
-      article.appendChild(title);
-      article.appendChild(description);
-      article.appendChild(button);
-      fitGrid.appendChild(article);
-    });
-  }
-
-  function applyBeforeAfterContent() {
-    var data = SITE_CONFIG.beforeAfter || {};
-    var afterImage = document.querySelector('[data-before-after-after-image]');
-    var beforeImage = document.querySelector('[data-before-after-before-image]');
-    var note = document.querySelector('[data-before-after-note]');
-
-    if (afterImage && data.afterImage) {
-      afterImage.setAttribute('src', data.afterImage);
-      if (data.afterAlt) afterImage.setAttribute('alt', data.afterAlt);
-    }
-
-    if (beforeImage && data.beforeImage) {
-      beforeImage.setAttribute('src', data.beforeImage);
-      if (data.beforeAlt) beforeImage.setAttribute('alt', data.beforeAlt);
-    }
-
-    if (note && data.note) {
-      note.textContent = data.note;
-    }
   }
 
   function getReviewState() {
@@ -1593,12 +1525,6 @@
 
       renderFooterMeta();
 
-      if (payload.placeName) {
-        document.querySelectorAll('[data-google-reviews-source-name]').forEach(function (node) {
-          node.textContent = payload.placeName;
-        });
-      }
-
       return true;
     } catch (error) {
       return false;
@@ -1606,20 +1532,6 @@
   }
 
   function applyTrustAssets() {
-    var insuranceCopy = String(TRUST_ASSETS.insuranceStatement || '').trim();
-    var licenseNumbers = Array.isArray(TRUST_ASSETS.licenseNumbers)
-      ? TRUST_ASSETS.licenseNumbers.map(function (value) { return String(value || '').trim(); }).filter(Boolean)
-      : [];
-
-    document.querySelectorAll('[data-license-numbers]').forEach(function (el) {
-      el.textContent = licenseNumbers.length ? 'Arizona ROC license numbers: ' + licenseNumbers.join(' · ') : '';
-      el.hidden = !licenseNumbers.length;
-    });
-
-    if (insuranceCopy) {
-      setText('[data-insurance-statement]', insuranceCopy);
-    }
-
     var responsePromise = String(TRUST_ASSETS.responsePromise || '').trim();
     if (responsePromise) {
       setText('[data-response-promise-copy]', responsePromise);
@@ -1632,15 +1544,6 @@
 
     if (BUSINESS_YEARS) {
       setText('[data-business-years]', BUSINESS_YEARS);
-    }
-
-    var trustHighlights = Array.isArray(TRUST_ASSETS.trustHighlights)
-      ? TRUST_ASSETS.trustHighlights.map(function (item) { return String(item || '').trim(); }).filter(Boolean)
-      : [];
-    if (trustHighlights.length) {
-      setHtml('[data-trust-highlights]', trustHighlights.map(function (item) {
-        return '<li>' + item + '</li>';
-      }).join(''));
     }
   }
 
@@ -2290,8 +2193,6 @@
   renderFooterSocialLinks();
   renderFooterMeta();
   applyContactFormServices();
-  applyProjectFitCards();
-  applyBeforeAfterContent();
   renderReviewCards();
   applyGoogleReviewSnapshot();
   applyTrustAssets();
@@ -4106,67 +4007,6 @@
     }
   }
 
-  /* ---- BEFORE / AFTER SLIDER ---- */
-  document.querySelectorAll('[data-before-after]').forEach(function (slider) {
-    var range = slider.querySelector('[data-before-after-range]');
-    var overlayPanel = slider.querySelector('[data-before-after-overlay]');
-    var divider = slider.querySelector('[data-before-after-divider]');
-    if (!range || !overlayPanel || !divider) return;
-    var activePointerId = null;
-
-    function updateBeforeAfter() {
-      var value = Number(range.value || 50);
-      var insetRight = Math.max(0, Math.min(100, 100 - value));
-      overlayPanel.style.clipPath = 'inset(0 ' + insetRight + '% 0 0)';
-      overlayPanel.style.webkitClipPath = 'inset(0 ' + insetRight + '% 0 0)';
-      divider.style.left = value + '%';
-    }
-
-    function updateFromClientX(clientX) {
-      var rect = slider.getBoundingClientRect();
-      if (!rect.width) return;
-      var value = ((clientX - rect.left) / rect.width) * 100;
-      value = Math.max(0, Math.min(100, value));
-      range.value = String(value);
-      updateBeforeAfter();
-    }
-
-    function startDrag(event) {
-      activePointerId = event.pointerId;
-      slider.classList.add('is-dragging');
-      if (typeof slider.setPointerCapture === 'function' && event.pointerId !== undefined) {
-        slider.setPointerCapture(event.pointerId);
-      }
-      updateFromClientX(event.clientX);
-    }
-
-    function moveDrag(event) {
-      if (activePointerId === null) return;
-      if (event.pointerId !== undefined && event.pointerId !== activePointerId) return;
-      event.preventDefault();
-      updateFromClientX(event.clientX);
-    }
-
-    function endDrag(event) {
-      if (activePointerId === null) return;
-      if (event && event.pointerId !== undefined && event.pointerId !== activePointerId) return;
-      slider.classList.remove('is-dragging');
-      if (event && typeof slider.releasePointerCapture === 'function' && event.pointerId !== undefined) {
-        try { slider.releasePointerCapture(event.pointerId); } catch (err) {}
-      }
-      activePointerId = null;
-    }
-
-    range.addEventListener('input', updateBeforeAfter);
-    range.addEventListener('change', updateBeforeAfter);
-    slider.addEventListener('pointerdown', startDrag);
-    slider.addEventListener('pointermove', moveDrag);
-    slider.addEventListener('pointerup', endDrag);
-    slider.addEventListener('pointercancel', endDrag);
-    slider.addEventListener('pointerleave', endDrag);
-    updateBeforeAfter();
-  });
-
   /* ---- HOW WE BUILD YOUR YARD ----
      Static cards by default. With motion allowed, pin one photo frame and hand
      over to each step as its top crosses a line near the bottom of the screen,
@@ -4395,51 +4235,9 @@
       revealObs.observe(el);
     });
 
-    /* Process connector draw animation */
-    var connectorObs = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-drawn');
-          connectorObs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
-    document.querySelectorAll('.process__connector').forEach(function (c) {
-      connectorObs.observe(c);
-    });
-
-    /* Number counter animation for hero stats */
-    var counterObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var el = entry.target;
-        counterObserver.unobserve(el);
-        var target = parseFloat(el.getAttribute('data-count'));
-        var suffix = el.getAttribute('data-suffix') || '';
-        var isFloat = String(target).indexOf('.') !== -1;
-        var duration = 1200;
-        var start = performance.now();
-        function step(now) {
-          var elapsed = now - start;
-          var progress = Math.min(elapsed / duration, 1);
-          /* ease-out cubic */
-          var eased = 1 - Math.pow(1 - progress, 3);
-          var current = eased * target;
-          el.textContent = (isFloat ? current.toFixed(1) : Math.round(current)) + suffix;
-          if (progress < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.5 });
-    document.querySelectorAll('[data-count]').forEach(function (el) {
-      counterObserver.observe(el);
-    });
   } else {
     document.querySelectorAll('.reveal').forEach(function (el) {
       el.classList.add('is-visible');
-    });
-    document.querySelectorAll('.process__connector').forEach(function (c) {
-      c.classList.add('is-drawn');
     });
   }
 
@@ -4569,7 +4367,6 @@
   var formStartedAtInput = document.getElementById('form-started-at');
   var jsCheckInput = document.getElementById('js-check');
   var messageInput = document.getElementById('message');
-  var ticketReference = document.getElementById('ticket-reference');
   var progressBar = document.querySelector('.ticket-progress__bar');
   var progressFill = document.getElementById('ticket-progress-fill');
   var progressText = document.getElementById('ticket-progress-text');
@@ -5540,8 +5337,8 @@
 
 
 /* ============================================================
-   Footer: the link to the page you are on becomes plain current-page text
-   (keeps one shared footer markup; avoids links that point at themselves)
+   Footer: the link to the page you are on is marked as the current page
+   (keeps one shared footer markup; the href stays so the link is crawlable)
    ============================================================ */
 (function () {
   function normalize(path) {
@@ -5557,7 +5354,6 @@
       if (url.origin !== window.location.origin || url.search || url.hash) continue;
       if (normalize(url.pathname) !== here) continue;
       link.setAttribute('aria-current', 'page');
-      link.removeAttribute('href');
       link.classList.add('is-current');
     }
   }
