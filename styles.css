@@ -7592,7 +7592,10 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   animation: heroSplitIn .6s var(--ease-out) .05s both;
 }
 .hero.hero--split .hero__heading {
-  max-width: 15ch;
+  /* em, not ch: ch comes from the digit 0, which is a different width in the fallback face,
+     so a ch cap made the box itself change width when the web font swapped in.
+     6.84em is 15ch of Alegreya. */
+  max-width: 6.84em;
   margin: 0 0 1.25rem;
   font-size: clamp(2.6rem, 4.7vw, 4.6rem);
   font-weight: 500;
@@ -7604,7 +7607,7 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   animation: none;
 }
 .hero.hero--split .hero__sub {
-  max-width: 40ch;
+  max-width: 19.6em; /* 40ch of Source Sans 3, in em so the fallback face gets the same box */
   margin: 0;
   font-size: clamp(1.05rem, 1.4vw, 1.2rem);
   line-height: 1.55;
@@ -7922,7 +7925,7 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
 }
 .inner-hero__content { max-width: 34rem; }
 .inner-hero__heading {
-  max-width: 16ch;
+  max-width: 7.29em; /* 16ch of Alegreya, in em so the fallback face gets the same box */
   margin: 0;
   font-family: var(--font-head);
   font-size: clamp(2.4rem, 4vw, 3.9rem);
@@ -7933,7 +7936,7 @@ body.has-cookie-banner-visible .sticky-bar { visibility: hidden; }
   text-wrap: balance;
 }
 .inner-hero__sub {
-  max-width: 42ch;
+  max-width: 20.6em; /* 42ch of Source Sans 3, in em so the fallback face gets the same box */
   margin: 1.1rem 0 0;
   font-size: clamp(1.02rem, 1.3vw, 1.15rem);
   line-height: 1.6;

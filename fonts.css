@@ -120,9 +120,13 @@
   font-style: normal;
   font-weight: 500;
   src: local('Times New Roman'), local('TimesNewRomanPSMT'), local('Liberation Serif');
-  size-adjust: 89.01%;
-  ascent-override: 99.99%;
-  descent-override: 33.71%;
+  /* Tuned down from the measured 89.01% so the service page titles (weight 500) break onto
+     the same lines in the fallback as in Alegreya. At 87% and above "Landscape Design & Build
+     in Scottsdale and Phoenix" took 4 lines at 390 instead of 3. Ascent and descent are
+     rescaled so the line box height stays the same. */
+  size-adjust: 86%;
+  ascent-override: 103.49%;
+  descent-override: 34.89%;
   line-gap-override: 0%;
 }
 
