@@ -75,18 +75,20 @@ function isCountable(req,res){
 }
 function capVar(v,def){const n=parseInt(v,10); return n>0?n:def;}
 async function countView(env,slug){
+  let held=null;
   try{
     const kv=env.VIEWS||env.SITE; if(!kv||typeof kv.put!=='function') return;
     const date=phoenixDate();
     if(viewWrites.date!==date) viewWrites={date,n:0};
     if(viewWrites.n>=capVar(env.VIEW_WRITE_CAP,300)) return;
+    held=viewWrites; held.n++; // reserve the write before any await, so overlapping requests cannot pass the cap together
     const key='view:'+slug+':'+date;
     const cur=parseInt(await kv.get(key),10)||0; // read then write, so two opens in the same second can count as one
-    if(cur>=capVar(env.VIEW_SLUG_DAY_CAP,25)) return;
-    viewWrites.n++;
+    if(cur>=capVar(env.VIEW_SLUG_DAY_CAP,25)){held.n--; held=null; return;}
     const c=cur+1;
+    held=null; // the reservation is now spent on this write
     await kv.put(key,String(c),{expirationTtl:VIEW_TTL,metadata:{c}});
-  }catch(e){} // a failed count is dropped, never surfaced
+  }catch(e){if(held) held.n--;} // a failed count is dropped, never surfaced
 }
 function sameSecret(a,b){
   if(typeof a!=='string'||typeof b!=='string'||!a||!b) return false;

@@ -126,6 +126,23 @@ ok('KV put failure, KV get failure, a 1.5 s slow put and a missing ctx all still
 }
 ok('per slug per day cap holds at 25 by default and follows VIEW_SLUG_DAY_CAP');
 
+// 6b. The isolate cap holds when opens overlap: 10 slugs at once with VIEW_WRITE_CAP=3 make 3 writes.
+{
+  const seed = site();
+  for (let i = 0; i < 10; i++) seed[`/p/lead-${i}/index.html`] = `<h1>Lead ${i}</h1>`;
+  const kv = makeKV(seed, { putDelay: 20 });
+  const realGet = kv.get.bind(kv);
+  kv.get = async (k, o) => { if (k.startsWith('view:')) await new Promise((r) => setTimeout(r, 20)); return realGet(k, o); };
+  at('2026-12-09T16:00:00Z'); // a new Phoenix day so the isolate budget starts at 0
+  const e = { SITE: kv, VIEW_WRITE_CAP: '3' };
+  const results = await Promise.all(Array.from({ length: 10 }, (_, i) => hit(e, `/p/lead-${i}`)));
+  results.forEach((x, i) => { assert.equal(x.res.status, 200); assert.equal(x.body, `<h1>Lead ${i}</h1>`); });
+  const written = [...kv.m.keys()].filter((k) => k.startsWith('view:')).length;
+  assert.equal(written, 3, `wrote ${written}`);
+  at('2026-12-07T16:00:00Z');
+}
+ok('isolate write cap holds under 10 overlapping opens (3 writes with VIEW_WRITE_CAP=3), every page still served');
+
 // 7. A separate VIEWS namespace is used when it is bound, and SITE is left alone.
 {
   const e = { SITE: makeKV(site()), VIEWS: makeKV() };
