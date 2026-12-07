@@ -38,3 +38,45 @@ if (p === '/404' || p === '/404.html') {
 
 After deploying, `/services/` should 301 to `/services`, `/404` should return 404, and every
 `/p/<slug>` preview should behave exactly as before.
+
+## Preview open counts (Dec 7, 2026, not deployed)
+
+`worker.js` here now counts opens of the `/p/<slug>` previews. The original request handling is
+unchanged inside `serve()`. The new code only wraps it, so the same wrapper can be pasted around the
+deployed source if that has drifted from this copy.
+
+What counts: a GET of a `/p/<slug>` page that is served as HTML with status 200. Each one adds 1 to
+the KV key `view:<slug>:<YYYY-MM-DD>`, with the date in America/Phoenix. The write runs in
+`ctx.waitUntil` after the page is returned, and every KV error is swallowed.
+
+Not counted: HEAD and other methods, images and other files under `/p/<slug>/`, missing slugs, the
+main demo, requests with `X-Arroyo-Check: 1`, link prefetches (`Sec-Purpose` or `Purpose: prefetch`),
+a missing or very short user agent, and bot, crawler, link preview and script user agents (Googlebot,
+Slackbot, facebookexternalhit, WhatsApp, HeadlessChrome, curl, python and similar). Some email
+security scanners use a normal browser user agent and will still count.
+
+Deploy steps for whoever deploys the Worker:
+1. Optional but recommended: create a KV namespace for counts and bind it as `VIEWS`. Without it the
+   counts go into `SITE` under `view:` keys, which never collide with served paths (those all start
+   with `/`), but a preview sync that deletes unknown keys in `SITE` would wipe them.
+2. Set the secret `VIEWS_KEY` to a long random value (for example `openssl rand -hex 24`). Until it
+   is set, `/__views` answers 404.
+3. Optional vars: `VIEW_SLUG_DAY_CAP` (default 25 counted opens per slug per day) and `VIEW_WRITE_CAP`
+   (default 300 writes per Worker isolate per day).
+4. Upload as a new version first, check the steps below on its preview URL, then promote it.
+
+Reading counts:
+
+```
+curl -s -H "X-Arroyo-Views-Key: $VIEWS_KEY" "https://demo.tryarroyo.com/__views?date=2026-12-07"
+{"ok":true,"date":"2026-12-07","timezone":"America/Phoenix","total":5,"counts":{"some-slug":3,"other-slug":2}}
+```
+
+No `date` means today in Phoenix. Wrong or missing key gives 401, bad date gives 400.
+
+Limits: each counted open costs one KV read and one KV write. The free plan allows about 1,000 writes
+a day for the whole account, shared with the main site's lead form and the preview publishing. The
+per slug cap stops one refresh loop from eating that, and the isolate cap is a rough backstop. KV
+read then write is not atomic, so two opens of the same slug within about a second can count as one.
+
+Local test, no network: `node docs/demo-tryarroyo/test-views.mjs`.
